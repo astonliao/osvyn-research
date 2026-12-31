@@ -1,0 +1,160 @@
+{
+  "baseline": "prior",
+  "delta_ci": [
+    0.185841,
+    0.116071,
+    0.269231
+  ],
+  "development": {
+    "candidate_switches": 8,
+    "changed": 25,
+    "false_positive_switches": 17,
+    "records": 610,
+    "scores": {
+      "bayes": {
+        "candidate_hits": 2,
+        "caught": 4,
+        "false_positive_hits": 2,
+        "missed": 21,
+        "precision": 0.08,
+        "recall": 0.16,
+        "reviewed": 50,
+        "unknown_reviewed": 5
+      },
+      "impact": {
+        "candidate_hits": 0,
+        "caught": 2,
+        "false_positive_hits": 2,
+        "missed": 23,
+        "precision": 0.04,
+        "recall": 0.08,
+        "reviewed": 50,
+        "unknown_reviewed": 10
+      },
+      "long_weak": {
+        "candidate_hits": 0,
+        "caught": 0,
+        "false_positive_hits": 0,
+        "missed": 25,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reviewed": 50,
+        "unknown_reviewed": 48
+      },
+      "prior": {
+        "candidate_hits": 0,
+        "caught": 2,
+        "false_positive_hits": 2,
+        "missed": 23,
+        "precision": 0.04,
+        "recall": 0.08,
+        "reviewed": 50,
+        "unknown_reviewed": 19
+      },
+      "rates": {
+        "candidate_hits": 2,
+        "caught": 5,
+        "false_positive_hits": 3,
+        "missed": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "reviewed": 50,
+        "unknown_reviewed": 9
+      },
+      "weak": {
+        "candidate_hits": 0,
+        "caught": 1,
+        "false_positive_hits": 1,
+        "missed": 24,
+        "precision": 0.02,
+        "recall": 0.04,
+        "reviewed": 50,
+        "unknown_reviewed": 46
+      }
+    },
+    "unknown": 191
+  },
+  "empty_draws": 0,
+  "model": "rates",
+  "omitted": {
+    "dev": 891,
+    "train": 2663
+  },
+  "passed": false,
+  "subgroup_delta": {
+    "candidate": 0.24210526315789474,
+    "false_positive": -0.1111111111111111
+  },
+  "test": {
+    "candidate_switches": 95,
+    "changed": 113,
+    "false_positive_switches": 18,
+    "records": 1474,
+    "scores": {
+      "bayes": {
+        "candidate_hits": 5,
+        "caught": 9,
+        "false_positive_hits": 4,
+        "missed": 104,
+        "precision": 0.064286,
+        "recall": 0.079646,
+        "reviewed": 140,
+        "unknown_reviewed": 4
+      },
+      "impact": {
+        "candidate_hits": 11,
+        "caught": 13,
+        "false_positive_hits": 2,
+        "missed": 100,
+        "precision": 0.092857,
+        "recall": 0.115044,
+        "reviewed": 140,
+        "unknown_reviewed": 10
+      },
+      "long_weak": {
+        "candidate_hits": 6,
+        "caught": 10,
+        "false_positive_hits": 4,
+        "missed": 103,
+        "precision": 0.071429,
+        "recall": 0.088496,
+        "reviewed": 140,
+        "unknown_reviewed": 34
+      },
+      "prior": {
+        "candidate_hits": 0,
+        "caught": 2,
+        "false_positive_hits": 2,
+        "missed": 111,
+        "precision": 0.014286,
+        "recall": 0.017699,
+        "reviewed": 140,
+        "unknown_reviewed": 10
+      },
+      "rates": {
+        "candidate_hits": 23,
+        "caught": 23,
+        "false_positive_hits": 0,
+        "missed": 90,
+        "precision": 0.164286,
+        "recall": 0.20354,
+        "reviewed": 140,
+        "unknown_reviewed": 13
+      },
+      "weak": {
+        "candidate_hits": 2,
+        "caught": 7,
+        "false_positive_hits": 5,
+        "missed": 106,
+        "precision": 0.05,
+        "recall": 0.061947,
+        "reviewed": 140,
+        "unknown_reviewed": 36
+      }
+    },
+    "unknown": 81
+  },
+  "train_changes": 57,
+  "train_unknown": 531,
+  "training": 1757
+}

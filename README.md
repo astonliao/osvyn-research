@@ -9,3 +9,4 @@ Every project runs offline with the Python standard library. Choose a project be
 * [Alert Replay](alert-replay/) measures how alert grouping changes the apparent burden of spacecraft anomalies.
 * [Scan Audit](scan-audit/) reproduces a failed reference check in a public nodule scoring example and tests the effect of an incorrect scan count.
 * [Contour Review](contour-review/) tests whether disagreement on one item helps choose the next item for double review. The proposed rule missed five of eight flags.
+* [Revision Queue](revision-queue/) fits and tests a model across Kepler catalog releases. It caught more revisions overall while missing every change in one subgroup.

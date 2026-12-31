@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the release commit and credit the upstream data described in the README."
+title: "Osvyn Research — Predicting catalog revisions at a fixed review budget"
+authors:
+  - name: Osvyn
+version: 1.0.0
+url: https://github.com/astonliao/osvyn-research/tree/main/revision-queue

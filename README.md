@@ -8,3 +8,4 @@ Every project runs offline with the Python standard library. Choose a project be
 * [Retry Lab](retry-lab/) measures duplicate and missing actions when a review tool times out.
 * [Alert Replay](alert-replay/) measures how alert grouping changes the apparent burden of spacecraft anomalies.
 * [Scan Audit](scan-audit/) reproduces a failed reference check in a public nodule scoring example and tests the effect of an incorrect scan count.
+* [Contour Review](contour-review/) tests whether disagreement on one item helps choose the next item for double review. The proposed rule missed five of eight flags.

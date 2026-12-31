@@ -1,0 +1,179 @@
+{
+  "archive": "85db9c952641eb502e9d1cb9d4c759977a0b4a3f90f7ad3e631891e6f0c32692",
+  "calibration": {
+    "eligible": {
+      "any_ambiguous": 0,
+      "flagged": 42,
+      "from_candidate": 20,
+      "matched": 541,
+      "stars": 1342,
+      "to_candidate": 22
+    },
+    "passes": false,
+    "queues": {
+      "class_percentile": {
+        "any_ambiguous": 0,
+        "difference": 1,
+        "flagged": 30,
+        "from_candidate": 13,
+        "matched": 114,
+        "paired_interval": [
+          -2.0,
+          5.0
+        ],
+        "stars": 134,
+        "to_candidate": 17,
+        "yield": 0.22388059701492538
+      },
+      "disagreement": {
+        "any_ambiguous": 0,
+        "difference": 0,
+        "flagged": 31,
+        "from_candidate": 14,
+        "matched": 123,
+        "paired_interval": [
+          0.0,
+          0.0
+        ],
+        "stars": 134,
+        "to_candidate": 17,
+        "yield": 0.23134328358208955
+      },
+      "uncertainty": {
+        "any_ambiguous": 0,
+        "difference": 13,
+        "flagged": 18,
+        "from_candidate": 10,
+        "matched": 125,
+        "paired_interval": [
+          6.0,
+          21.0
+        ],
+        "stars": 134,
+        "to_candidate": 8,
+        "yield": 0.13432835820895522
+      },
+      "weak_snr": {
+        "any_ambiguous": 0,
+        "difference": 30,
+        "flagged": 1,
+        "from_candidate": 1,
+        "matched": 18,
+        "paired_interval": [
+          21.0,
+          40.0
+        ],
+        "stars": 134,
+        "to_candidate": 0,
+        "yield": 0.007462686567164179
+      }
+    },
+    "union": {
+      "any_ambiguous": 0,
+      "flagged": 34,
+      "from_candidate": 17,
+      "matched": 191,
+      "stars": 326,
+      "to_candidate": 17
+    }
+  },
+  "discovery": {
+    "(0.0001, 0.01)": {
+      "model_agreed_ambiguous": 2,
+      "model_agreed_different_label": 10,
+      "model_agreed_no_match": 987,
+      "model_agreed_same_label": 494,
+      "model_disagreed_different_label": 13,
+      "model_disagreed_no_match": 11,
+      "model_disagreed_same_label": 57
+    },
+    "(0.001, 0.02)": {
+      "model_agreed_ambiguous": 2,
+      "model_agreed_different_label": 10,
+      "model_agreed_no_match": 965,
+      "model_agreed_same_label": 516,
+      "model_disagreed_different_label": 13,
+      "model_disagreed_no_match": 9,
+      "model_disagreed_same_label": 59
+    },
+    "sha256": "85db9c952641eb502e9d1cb9d4c759977a0b4a3f90f7ad3e631891e6f0c32692",
+    "source_rows": 8054
+  },
+  "sensitivity": {
+    "eligible": {
+      "any_ambiguous": 0,
+      "flagged": 45,
+      "from_candidate": 22,
+      "matched": 567,
+      "stars": 1342,
+      "to_candidate": 23
+    },
+    "passes": false,
+    "queues": {
+      "class_percentile": {
+        "any_ambiguous": 0,
+        "difference": 1,
+        "flagged": 32,
+        "from_candidate": 15,
+        "matched": 123,
+        "paired_interval": [
+          -2.0,
+          5.0
+        ],
+        "stars": 134,
+        "to_candidate": 17,
+        "yield": 0.23880597014925373
+      },
+      "disagreement": {
+        "any_ambiguous": 0,
+        "difference": 0,
+        "flagged": 33,
+        "from_candidate": 16,
+        "matched": 129,
+        "paired_interval": [
+          0.0,
+          0.0
+        ],
+        "stars": 134,
+        "to_candidate": 17,
+        "yield": 0.2462686567164179
+      },
+      "uncertainty": {
+        "any_ambiguous": 0,
+        "difference": 15,
+        "flagged": 18,
+        "from_candidate": 10,
+        "matched": 130,
+        "paired_interval": [
+          7.0,
+          23.0
+        ],
+        "stars": 134,
+        "to_candidate": 8,
+        "yield": 0.13432835820895522
+      },
+      "weak_snr": {
+        "any_ambiguous": 0,
+        "difference": 32,
+        "flagged": 1,
+        "from_candidate": 1,
+        "matched": 19,
+        "paired_interval": [
+          22.0,
+          43.0
+        ],
+        "stars": 134,
+        "to_candidate": 0,
+        "yield": 0.007462686567164179
+      }
+    },
+    "union": {
+      "any_ambiguous": 0,
+      "flagged": 36,
+      "from_candidate": 19,
+      "matched": 201,
+      "stars": 326,
+      "to_candidate": 17
+    }
+  }
+}

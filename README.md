@@ -1,8 +1,16 @@
 # Osvyn Research
 
-How can a team tell whether an AI evaluation deserves its trust? These six small experiments let you check the data, reproduce a comparison and see where a claim fails. They build on [Osvyn’s work on private training-data review](https://osvyn.net/solutions/).
+## A new event can still come from a familiar star
 
-**Start with [Split Repair](split-repair/)** if related examples slipped into both sides of a training split. **Start with [Retry Lab](retry-lab/)** if a tool reported success but performed an action twice.
+[Read the Kepler study, inspect the failures or check your own model scores](kepler-review/)
+
+We found different events from **851 of 1,499 test stars** in the archived training files. We trained three light-curve classifiers with every test star excluded, evaluated all 1,574 held-out events and tested a review rule. **The rule failed.** A simpler method required 165 fewer reviews and left 16 fewer mistakes. In a separate controlled comparison, exposing the model to other signals from the same stars changed probability scores but left average accuracy unchanged.
+
+In a separate retrospective audit, ranking by disagreement found 31 of 42 documented label differences with 134 reviews. The best alternative found 30. The gap was inconclusive. The release includes a checker for Osvyn’s public split file, a CSV review tool, an independent score replay and a local viewer for individual light curves. Start with the [study protocol](kepler-review/protocol.md) and [unrounded results](kepler-review/reference.json). The research question comes from [Osvyn’s guidance on independent recordings](https://osvyn.net/solutions/evaluation-splits/). No product integration, mission deployment, adoption or planet discovery is claimed.
+
+## Six earlier pilot experiments
+
+These examples cover specific checks in dataset review. They do not demonstrate end-to-end medical imaging, production reliability or model leadership. The six-project command below runs only these pilots.
 
 | Decision | What we observed | Evidence |
 | --- | --- | --- |
@@ -13,7 +21,7 @@ How can a team tell whether an AI evaluation deserves its trust? These six small
 | [Will two scoring conventions agree?](scan-audit/) | A reference total differed by 5,261 false marks. A different treatment of missing diameters reproduced the count. The planned comparison failed. | Public LUNA16 example, mirrored files |
 | [Can one disagreement guide the next review?](contour-review/) | The proposed ranking found 3 of 8 flags using 49 reviews. The uncertainty was too large to justify switching. | Paired PAPILA annotation measurements |
 
-### Reproduce all six
+### Reproduce the six pilots
 
 Use CPython 3.11.15 with its standard SQLite module. From the repository root run the following command. No extra Python packages, credentials, GPU or network access are needed after checkout.
 

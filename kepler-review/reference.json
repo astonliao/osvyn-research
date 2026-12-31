@@ -1,0 +1,1008 @@
+{
+  "calibration": {
+    "policies": {
+      "bonferroni": {
+        "any_positive": null,
+        "negative_only": 0.5
+      },
+      "empirical": {
+        "any_positive": 0.65,
+        "negative_only": 0.65
+      },
+      "fixed": {
+        "any_positive": 0.95,
+        "negative_only": 0.95
+      },
+      "holm": {
+        "any_positive": null,
+        "negative_only": 0.5
+      },
+      "shared": {
+        "any_positive": null,
+        "negative_only": 0.5
+      }
+    },
+    "tests": [
+      {
+        "action": "negative_only",
+        "bonferroni": 0.01785689249439294,
+        "cut": 0.5,
+        "errors": 29,
+        "holm": 0.00961524980467312,
+        "n": 1002,
+        "p": 0.0006868035574766515
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 4.6828824537500273e-08,
+        "cut": 0.65,
+        "errors": 13,
+        "holm": 2.7016629540865544e-08,
+        "n": 948,
+        "p": 1.8011086360577028e-09
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 3.6366015431760674e-10,
+        "cut": 0.75,
+        "errors": 9,
+        "holm": 2.237908641954503e-10,
+        "n": 922,
+        "p": 1.3986929012215644e-11
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.31487317773591e-10,
+        "cut": 0.8,
+        "errors": 8,
+        "holm": 8.597247700580949e-11,
+        "n": 906,
+        "p": 5.057204529753499e-12
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.0603092700720658e-12,
+        "cut": 0.85,
+        "errors": 5,
+        "holm": 7.74841389668048e-13,
+        "n": 884,
+        "p": 4.078112577200253e-14
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 5.2893369931402626e-14,
+        "cut": 0.9,
+        "errors": 3,
+        "holm": 4.27215680215175e-14,
+        "n": 848,
+        "p": 2.034360381977024e-15
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.0222676457527242e-14,
+        "cut": 0.925,
+        "errors": 2,
+        "holm": 9.436316730025147e-15,
+        "n": 826,
+        "p": 3.931798637510478e-16
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.133439464422894e-15,
+        "cut": 0.95,
+        "errors": 1,
+        "holm": 1.133439464422894e-15,
+        "n": 808,
+        "p": 4.359382555472669e-17
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 3.962570996651678e-15,
+        "cut": 0.965,
+        "errors": 1,
+        "holm": 3.810164419857383e-15,
+        "n": 783,
+        "p": 1.524065767942953e-16
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.0252173559281793e-14,
+        "cut": 0.975,
+        "errors": 1,
+        "holm": 9.436316730025147e-15,
+        "n": 764,
+        "p": 3.9431436766468437e-16
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 4.8288116328579613e-14,
+        "cut": 0.985,
+        "errors": 1,
+        "holm": 4.0859175354951984e-14,
+        "n": 733,
+        "p": 1.8572352434069083e-15
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.3111772311677495e-13,
+        "cut": 0.99,
+        "errors": 1,
+        "holm": 1.008597870129038e-13,
+        "n": 713,
+        "p": 5.04298935064519e-15
+      },
+      {
+        "action": "negative_only",
+        "bonferroni": 1.1200941072841445e-12,
+        "cut": 0.995,
+        "errors": 1,
+        "holm": 7.754497665813307e-13,
+        "n": 670,
+        "p": 4.308054258785171e-14
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.5,
+        "errors": 55,
+        "holm": 1.0,
+        "n": 340,
+        "p": 0.999999999999994
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.65,
+        "errors": 18,
+        "holm": 1.0,
+        "n": 193,
+        "p": 0.996022778972752
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.75,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.8,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.85,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.9,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.925,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.95,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.965,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.975,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.985,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.99,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      },
+      {
+        "action": "any_positive",
+        "bonferroni": 1.0,
+        "cut": 0.995,
+        "errors": 0,
+        "holm": 1.0,
+        "n": 0,
+        "p": 1.0
+      }
+    ]
+  },
+  "diagnostic": {
+    "matched": 10305,
+    "results": {
+      "19": {
+        "accuracy": {
+          "change": [
+            -0.00258732212160414,
+            -0.00646830530401035,
+            0.0
+          ],
+          "clean": 0.9773609314359638,
+          "exposed": 0.9747736093143596
+        },
+        "brier": {
+          "change": [
+            -0.008583686162749802,
+            -0.012070672967304135,
+            -0.0048933139804152705
+          ],
+          "clean": 0.031240558535890958,
+          "exposed": 0.022656872373141155
+        }
+      },
+      "47": {
+        "accuracy": {
+          "change": [
+            -0.0038809831824062097,
+            -0.009055627425614488,
+            0.0
+          ],
+          "clean": 0.9799482535575679,
+          "exposed": 0.9760672703751617
+        },
+        "brier": {
+          "change": [
+            -0.009509253621741114,
+            -0.01260727430935078,
+            -0.006223167889375794
+          ],
+          "clean": 0.02893681853719351,
+          "exposed": 0.019427564915452396
+        }
+      },
+      "83": {
+        "accuracy": {
+          "change": [
+            0.00258732212160414,
+            -0.0038809831824062097,
+            0.01034928848641656
+          ],
+          "clean": 0.9734799482535575,
+          "exposed": 0.9760672703751617
+        },
+        "brier": {
+          "change": [
+            0.0006975470173837701,
+            -0.00036870218584325403,
+            0.0017764453666973615
+          ],
+          "clean": 0.03019954501885214,
+          "exposed": 0.03089709203623591
+        }
+      },
+      "ensemble": {
+        "accuracy": {
+          "change": [
+            0.0,
+            -0.00517464424320828,
+            0.00517464424320828
+          ],
+          "clean": 0.9760672703751617,
+          "exposed": 0.9760672703751617
+        },
+        "brier": {
+          "change": [
+            -0.007547915706408273,
+            -0.009855602380888093,
+            -0.005137811031021256
+          ],
+          "clean": 0.029842967404740576,
+          "exposed": 0.022295051698332305
+        }
+      }
+    },
+    "rows": 815,
+    "stars": 773,
+    "swaps": 1081
+  },
+  "evaluation": {
+    "all_stars": {
+      "false_promotions": 38,
+      "interval": [
+        0.043688626563058365,
+        0.06666330566992154
+      ],
+      "missed_candidates": 43,
+      "n": 1499,
+      "rate": 0.054036024016010674,
+      "wrong": 81
+    },
+    "events": {
+      "19": {
+        "accuracy": 0.9453621346886912,
+        "ap": 0.9321408671409366,
+        "auc": 0.9832120629690646,
+        "brier": 0.057265412140903964,
+        "errors": {
+          "AFP": {
+            "errors": 47,
+            "n": 970,
+            "rate": 0.04845360824742268
+          },
+          "NTP": {
+            "errors": 1,
+            "n": 244,
+            "rate": 0.004098360655737705
+          },
+          "PC": {
+            "errors": 38,
+            "n": 360,
+            "rate": 0.10555555555555556
+          }
+        },
+        "fn": 38,
+        "fp": 48,
+        "tn": 1166,
+        "tp": 322
+      },
+      "47": {
+        "accuracy": 0.9485387547649301,
+        "ap": 0.9373896869854834,
+        "auc": 0.9860024254072853,
+        "brier": 0.052894132810218535,
+        "errors": {
+          "AFP": {
+            "errors": 41,
+            "n": 970,
+            "rate": 0.042268041237113405
+          },
+          "NTP": {
+            "errors": 0,
+            "n": 244,
+            "rate": 0.0
+          },
+          "PC": {
+            "errors": 40,
+            "n": 360,
+            "rate": 0.1111111111111111
+          }
+        },
+        "fn": 40,
+        "fp": 41,
+        "tn": 1173,
+        "tp": 320
+      },
+      "83": {
+        "accuracy": 0.9479034307496823,
+        "ap": 0.926737504933725,
+        "auc": 0.9845917993776313,
+        "brier": 0.05498897598672289,
+        "errors": {
+          "AFP": {
+            "errors": 37,
+            "n": 970,
+            "rate": 0.03814432989690722
+          },
+          "NTP": {
+            "errors": 2,
+            "n": 244,
+            "rate": 0.00819672131147541
+          },
+          "PC": {
+            "errors": 43,
+            "n": 360,
+            "rate": 0.11944444444444445
+          }
+        },
+        "fn": 43,
+        "fp": 39,
+        "tn": 1175,
+        "tp": 317
+      },
+      "center": {
+        "accuracy": 0.4720457433290978,
+        "ap": 0.433873366369504,
+        "auc": 0.782905454878272,
+        "brier": 0.3636966938756087,
+        "errors": {
+          "AFP": {
+            "errors": 698,
+            "n": 970,
+            "rate": 0.7195876288659794
+          },
+          "NTP": {
+            "errors": 132,
+            "n": 244,
+            "rate": 0.5409836065573771
+          },
+          "PC": {
+            "errors": 1,
+            "n": 360,
+            "rate": 0.002777777777777778
+          }
+        },
+        "fn": 1,
+        "fp": 830,
+        "tn": 384,
+        "tp": 359
+      },
+      "ensemble": {
+        "accuracy": 0.9485387547649301,
+        "ap": 0.9405603171451649,
+        "auc": 0.9860390353285741,
+        "brier": 0.0544613511408864,
+        "errors": {
+          "AFP": {
+            "errors": 37,
+            "n": 970,
+            "rate": 0.03814432989690722
+          },
+          "NTP": {
+            "errors": 1,
+            "n": 244,
+            "rate": 0.004098360655737705
+          },
+          "PC": {
+            "errors": 43,
+            "n": 360,
+            "rate": 0.11944444444444445
+          }
+        },
+        "fn": 43,
+        "fp": 38,
+        "tn": 1176,
+        "tp": 317
+      }
+    },
+    "failure_rows": [
+      {
+        "action": "any_positive",
+        "auto": false,
+        "events": 3,
+        "p": 0.5670990347862244,
+        "row": 1078,
+        "truth": "NTP"
+      },
+      {
+        "action": "any_positive",
+        "auto": false,
+        "events": 1,
+        "p": 0.6514578064282736,
+        "row": 295,
+        "truth": "AFP"
+      },
+      {
+        "action": "any_positive",
+        "auto": false,
+        "events": 1,
+        "p": 0.6514578064282736,
+        "row": 317,
+        "truth": "AFP"
+      },
+      {
+        "action": "any_positive",
+        "auto": false,
+        "events": 1,
+        "p": 0.6514578064282736,
+        "row": 451,
+        "truth": "AFP"
+      },
+      {
+        "action": "negative_only",
+        "auto": true,
+        "events": 1,
+        "p": 0.03876302018761635,
+        "row": 1159,
+        "truth": "PC"
+      },
+      {
+        "action": "negative_only",
+        "auto": true,
+        "events": 1,
+        "p": 0.07318237548073132,
+        "row": 864,
+        "truth": "PC"
+      },
+      {
+        "action": "negative_only",
+        "auto": true,
+        "events": 1,
+        "p": 0.13441252708435059,
+        "row": 1020,
+        "truth": "PC"
+      }
+    ],
+    "gates": {
+      "bonferroni": false,
+      "both_actions": false,
+      "classifier": true,
+      "primary": false
+    },
+    "policies": {
+      "bonferroni": {
+        "actions": {
+          "any_positive": {
+            "eligible": 348,
+            "false_promotions": 0,
+            "interval": null,
+            "missed_candidates": 0,
+            "n": 0,
+            "rate": null,
+            "wrong": 0
+          },
+          "negative_only": {
+            "eligible": 1151,
+            "false_promotions": 0,
+            "interval": [
+              0.027108080384023722,
+              0.04895557160020296
+            ],
+            "missed_candidates": 42,
+            "n": 1151,
+            "rate": 0.036490008688097306,
+            "wrong": 42
+          }
+        },
+        "automatic": {
+          "false_promotions": 0,
+          "interval": [
+            0.027108080384023722,
+            0.04895557160020296
+          ],
+          "missed_candidates": 42,
+          "n": 1151,
+          "rate": 0.036490008688097306,
+          "wrong": 42
+        },
+        "coverage": 0.7678452301534356,
+        "holm_minus_this_coverage": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "multiple": {
+          "false_promotions": 0,
+          "interval": [
+            0.0,
+            0.055801531322853974
+          ],
+          "missed_candidates": 0,
+          "n": 65,
+          "rate": 0.0,
+          "wrong": 0
+        },
+        "review": {
+          "false_promotions": 38,
+          "interval": [
+            0.08307195000658071,
+            0.1495369616748653
+          ],
+          "missed_candidates": 1,
+          "n": 348,
+          "rate": 0.11206896551724138,
+          "wrong": 39
+        },
+        "single": {
+          "false_promotions": 0,
+          "interval": [
+            0.02873767446397604,
+            0.05186254321882916
+          ],
+          "missed_candidates": 42,
+          "n": 1086,
+          "rate": 0.03867403314917127,
+          "wrong": 42
+        },
+        "worst_rate": 0.036490008688097306
+      },
+      "empirical": {
+        "actions": {
+          "any_positive": {
+            "eligible": 348,
+            "false_promotions": 8,
+            "interval": [
+              0.01828819548968816,
+              0.0691802017065119
+            ],
+            "missed_candidates": 0,
+            "n": 223,
+            "rate": 0.03587443946188341,
+            "wrong": 8
+          },
+          "negative_only": {
+            "eligible": 1151,
+            "false_promotions": 0,
+            "interval": [
+              0.010442108278294452,
+              0.025881699962443275
+            ],
+            "missed_candidates": 18,
+            "n": 1093,
+            "rate": 0.01646843549862763,
+            "wrong": 18
+          }
+        },
+        "automatic": {
+          "false_promotions": 8,
+          "interval": [
+            0.013517798976004407,
+            0.028791418125411264
+          ],
+          "missed_candidates": 18,
+          "n": 1316,
+          "rate": 0.019756838905775075,
+          "wrong": 26
+        },
+        "coverage": 0.8779186124082722,
+        "holm_minus_this_coverage": [
+          -0.11007338225483655,
+          -0.1314209472981988,
+          -0.08805870580386925
+        ],
+        "multiple": {
+          "false_promotions": 0,
+          "interval": [
+            0.0,
+            0.05347133652006775
+          ],
+          "missed_candidates": 0,
+          "n": 68,
+          "rate": 0.0,
+          "wrong": 0
+        },
+        "review": {
+          "false_promotions": 30,
+          "interval": [
+            0.2387768665123074,
+            0.3705175563595678
+          ],
+          "missed_candidates": 25,
+          "n": 183,
+          "rate": 0.3005464480874317,
+          "wrong": 55
+        },
+        "single": {
+          "false_promotions": 8,
+          "interval": [
+            0.014256347216878133,
+            0.03035110560969605
+          ],
+          "missed_candidates": 18,
+          "n": 1248,
+          "rate": 0.020833333333333332,
+          "wrong": 26
+        },
+        "worst_rate": 0.03587443946188341
+      },
+      "fixed": {
+        "actions": {
+          "any_positive": {
+            "eligible": 348,
+            "false_promotions": 0,
+            "interval": null,
+            "missed_candidates": 0,
+            "n": 0,
+            "rate": null,
+            "wrong": 0
+          },
+          "negative_only": {
+            "eligible": 1151,
+            "false_promotions": 0,
+            "interval": [
+              0.00019169190272132382,
+              0.006124481280239803
+            ],
+            "missed_candidates": 1,
+            "n": 921,
+            "rate": 0.0010857763300760044,
+            "wrong": 1
+          }
+        },
+        "automatic": {
+          "false_promotions": 0,
+          "interval": [
+            0.00019169190272132382,
+            0.006124481280239803
+          ],
+          "missed_candidates": 1,
+          "n": 921,
+          "rate": 0.0010857763300760044,
+          "wrong": 1
+        },
+        "coverage": 0.6144096064042696,
+        "holm_minus_this_coverage": [
+          0.1534356237491661,
+          0.13542361574382922,
+          0.17211474316210806
+        ],
+        "multiple": {
+          "false_promotions": 0,
+          "interval": [
+            0.0,
+            0.065284901117083
+          ],
+          "missed_candidates": 0,
+          "n": 55,
+          "rate": 0.0,
+          "wrong": 0
+        },
+        "review": {
+          "false_promotions": 38,
+          "interval": [
+            0.11263489768611268,
+            0.1689563439431383
+          ],
+          "missed_candidates": 42,
+          "n": 578,
+          "rate": 0.1384083044982699,
+          "wrong": 80
+        },
+        "single": {
+          "false_promotions": 0,
+          "interval": [
+            0.00020386806841027382,
+            0.006511676197108636
+          ],
+          "missed_candidates": 1,
+          "n": 866,
+          "rate": 0.0011547344110854503,
+          "wrong": 1
+        },
+        "worst_rate": 0.0010857763300760044
+      },
+      "holm": {
+        "actions": {
+          "any_positive": {
+            "eligible": 348,
+            "false_promotions": 0,
+            "interval": null,
+            "missed_candidates": 0,
+            "n": 0,
+            "rate": null,
+            "wrong": 0
+          },
+          "negative_only": {
+            "eligible": 1151,
+            "false_promotions": 0,
+            "interval": [
+              0.027108080384023722,
+              0.04895557160020296
+            ],
+            "missed_candidates": 42,
+            "n": 1151,
+            "rate": 0.036490008688097306,
+            "wrong": 42
+          }
+        },
+        "automatic": {
+          "false_promotions": 0,
+          "interval": [
+            0.027108080384023722,
+            0.04895557160020296
+          ],
+          "missed_candidates": 42,
+          "n": 1151,
+          "rate": 0.036490008688097306,
+          "wrong": 42
+        },
+        "coverage": 0.7678452301534356,
+        "holm_minus_this_coverage": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "multiple": {
+          "false_promotions": 0,
+          "interval": [
+            0.0,
+            0.055801531322853974
+          ],
+          "missed_candidates": 0,
+          "n": 65,
+          "rate": 0.0,
+          "wrong": 0
+        },
+        "review": {
+          "false_promotions": 38,
+          "interval": [
+            0.08307195000658071,
+            0.1495369616748653
+          ],
+          "missed_candidates": 1,
+          "n": 348,
+          "rate": 0.11206896551724138,
+          "wrong": 39
+        },
+        "single": {
+          "false_promotions": 0,
+          "interval": [
+            0.02873767446397604,
+            0.05186254321882916
+          ],
+          "missed_candidates": 42,
+          "n": 1086,
+          "rate": 0.03867403314917127,
+          "wrong": 42
+        },
+        "worst_rate": 0.036490008688097306
+      },
+      "shared": {
+        "actions": {
+          "any_positive": {
+            "eligible": 348,
+            "false_promotions": 0,
+            "interval": null,
+            "missed_candidates": 0,
+            "n": 0,
+            "rate": null,
+            "wrong": 0
+          },
+          "negative_only": {
+            "eligible": 1151,
+            "false_promotions": 0,
+            "interval": [
+              0.027108080384023722,
+              0.04895557160020296
+            ],
+            "missed_candidates": 42,
+            "n": 1151,
+            "rate": 0.036490008688097306,
+            "wrong": 42
+          }
+        },
+        "automatic": {
+          "false_promotions": 0,
+          "interval": [
+            0.027108080384023722,
+            0.04895557160020296
+          ],
+          "missed_candidates": 42,
+          "n": 1151,
+          "rate": 0.036490008688097306,
+          "wrong": 42
+        },
+        "coverage": 0.7678452301534356,
+        "holm_minus_this_coverage": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "multiple": {
+          "false_promotions": 0,
+          "interval": [
+            0.0,
+            0.055801531322853974
+          ],
+          "missed_candidates": 0,
+          "n": 65,
+          "rate": 0.0,
+          "wrong": 0
+        },
+        "review": {
+          "false_promotions": 38,
+          "interval": [
+            0.08307195000658071,
+            0.1495369616748653
+          ],
+          "missed_candidates": 1,
+          "n": 348,
+          "rate": 0.11206896551724138,
+          "wrong": 39
+        },
+        "single": {
+          "false_promotions": 0,
+          "interval": [
+            0.02873767446397604,
+            0.05186254321882916
+          ],
+          "missed_candidates": 42,
+          "n": 1086,
+          "rate": 0.03867403314917127,
+          "wrong": 42
+        },
+        "worst_rate": 0.036490008688097306
+      }
+    },
+    "test": {
+      "labels": {
+        "AFP": 970,
+        "NTP": 244,
+        "PC": 360
+      },
+      "n": 1574,
+      "removed": 0,
+      "stars": 1499,
+      "unknown": 0
+    }
+  },
+  "inventory": {
+    "overlap": {
+      "train_test": [
+        851,
+        884
+      ],
+      "train_val": [
+        849,
+        893
+      ],
+      "val_test": [
+        151,
+        156
+      ]
+    },
+    "rows": {
+      "test": 1574,
+      "train": 12589,
+      "val": 1574
+    },
+    "stars": {
+      "test": 1499,
+      "train": 8648,
+      "val": 1493
+    }
+  },
+  "train": {
+    "labels": {
+      "AFP": 5941,
+      "NTP": 1860,
+      "PC": 2504
+    },
+    "n": 10305,
+    "removed": 2284,
+    "stars": 7024,
+    "unknown": 0
+  },
+  "validation": {
+    "labels": {
+      "AFP": 874,
+      "NTP": 223,
+      "PC": 324
+    },
+    "n": 1421,
+    "removed": 153,
+    "stars": 1342,
+    "unknown": 0
+  }
+}

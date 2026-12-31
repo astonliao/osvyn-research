@@ -1,0 +1,5 @@
+# Osvyn Research
+
+Small, reproducible benchmarks for people who curate training data and evaluate AI systems. [Osvyn](https://osvyn.net/) works on private training-data review and independent evaluations.
+
+Every project runs offline with the Python standard library. Choose a project below to see its frozen protocol, data attribution, results and failure cases. Each directory includes citation metadata and a license for its original code. Please report errors as GitHub issues using minimal artificial examples. Keep private data, credentials and identifying information out of reports.

@@ -1,0 +1,2 @@
+# No packages. Tested with CPython 3.11.15 and its SQLite 3.50.4 library.
+# POSIX os.fork and system curl are needed. Run as a standalone CLI.

@@ -1,5 +1,11 @@
 # Osvyn Research
 
+## A new crop can invalidate a pending review
+
+[Check your review queue, simulate a lost reply or inspect an earlier handoff](lineage-handoff/)
+
+A training crop and a test frame can share a recording even if their filenames differ. We built a local tool that checks the whole source group as the request enters the queue. In **192 changed cases per method**, a check limited to requested rows made 48 incorrect entries. Osvyn’s index and a full scan both handled every case correctly. All methods avoided duplicates. The [experiment](lineage-handoff/protocol.md) uses local processes, public recording examples and controlled changes. A separate [transfer check](lineage-handoff/archive-check.md) held back all 851 test stars that also appeared in the original Kepler training files, while allowing 648 other reviews. Source records missing from every snapshot remain invisible.
+
 ## A new event can still come from a familiar star
 
 [Read the Kepler study, inspect the failures or check your own model scores](kepler-review/)

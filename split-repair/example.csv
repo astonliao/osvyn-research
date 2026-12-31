@@ -1,0 +1,6 @@
+id,source,split
+clip1,cam1,train
+clip2,cam1,test
+clip3,cam2,test
+clip4,cam3,train
+clip5,cam4,train

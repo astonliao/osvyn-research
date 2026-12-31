@@ -1,0 +1,46 @@
+{
+  "blocks": 24,
+  "cases": 120,
+  "cases_beating_best": 4,
+  "cases_losing_to_best": 0,
+  "cases_with_overlap": 120,
+  "hosts": 6185,
+  "max_exact_fraction_change": 0.053571,
+  "mean_abs_fraction_change": {
+    "exact": 0.014378,
+    "fresh": 0.083741,
+    "greedy": 0.017163,
+    "majority": 0.082298
+  },
+  "mean_saved_and_95pct_interval": {
+    "best_heuristic": [
+      0.066667,
+      0.0,
+      0.183333
+    ],
+    "fresh": [
+      84.516667,
+      82.783333,
+      86.116667
+    ],
+    "greedy": [
+      0.066667,
+      0.0,
+      0.183333
+    ],
+    "majority": [
+      9.45,
+      8.466667,
+      10.416667
+    ]
+  },
+  "moves": {
+    "best_heuristic": 1522,
+    "exact": 1514,
+    "fresh": 11656,
+    "greedy": 1522,
+    "majority": 2648
+  },
+  "relative_reduction": 0.87011,
+  "rows": 7198
+}

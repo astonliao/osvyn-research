@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software by commit and credit the upstream Telemanom data paper."
+authors:
+  - name: Osvyn Research
+title: "When a telemetry alert actually arrives"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/telemetry-watch"

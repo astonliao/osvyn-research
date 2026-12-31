@@ -8,6 +8,12 @@ We found different events from **851 of 1,499 test stars** in the archived train
 
 In a separate retrospective audit, ranking by disagreement found 31 of 42 documented label differences with 134 reviews. The best alternative found 30. The gap was inconclusive. The release includes a checker for Osvyn’s public split file, a CSV review tool, an independent score replay and a local viewer for individual light curves. Start with the [study protocol](kepler-review/protocol.md) and [unrounded results](kepler-review/reference.json). The research question comes from [Osvyn’s guidance on independent recordings](https://osvyn.net/solutions/evaluation-splits/). No product integration, mission deployment, adoption or planet discovery is claimed.
 
+## Which telemetry alerts reach the operator in time?
+
+[Replay 80 sensor channels, run the streaming detector or inspect the tradeoff](telemetry-watch/)
+
+At 47 of 67 archived SMAP events, our three-predictor rule produced **192 false alerts** vs **952** for the control selected on a different mission. A stronger follow-up control produced **149** with 39 minutes longer mean delay. Removing one group of channels reversed the primary ranking. On one short incident, scoring the peak would have awarded credit even though the alert arrived after the incident ended. The [protocol](telemetry-watch/protocol.md), [results](telemetry-watch/reference.json) and offline viewer expose what changes the decision. These are retrospective comparisons using archived forecasts.
+
 ## Six earlier pilot experiments
 
 These examples cover specific checks in dataset review. They do not demonstrate end-to-end medical imaging, production reliability or model leadership. The six-project command below runs only these pilots.

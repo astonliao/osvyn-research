@@ -1,0 +1,535 @@
+{
+  "families": 8,
+  "policies": {
+    "blind": {
+      "overall": {
+        "ack": 160,
+        "calls": 448,
+        "completed": 160,
+        "duplicates": 128,
+        "exactly_one_confirmed": 64,
+        "false_success": 0,
+        "max_calls": 3,
+        "mean_ms": 160.0,
+        "missing": 32,
+        "requests": 192
+      },
+      "per_schedule": {
+        "after": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 32,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "before": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "clean": {
+          "ack": 32,
+          "calls": 32,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 12.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "exhausted": {
+          "ack": 0,
+          "calls": 96,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 300.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "mixed": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 32,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "twice": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 64,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        }
+      }
+    },
+    "native": {
+      "overall": {
+        "ack": 160,
+        "calls": 448,
+        "completed": 160,
+        "duplicates": 0,
+        "exactly_one_confirmed": 160,
+        "false_success": 0,
+        "max_calls": 3,
+        "mean_ms": 160.0,
+        "missing": 32,
+        "requests": 192
+      },
+      "per_schedule": {
+        "after": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "before": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "clean": {
+          "ack": 32,
+          "calls": 32,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 12.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "exhausted": {
+          "ack": 0,
+          "calls": 96,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 300.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "mixed": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "twice": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        }
+      }
+    },
+    "payload": {
+      "overall": {
+        "ack": 160,
+        "calls": 448,
+        "completed": 120,
+        "duplicates": 0,
+        "exactly_one_confirmed": 120,
+        "false_success": 40,
+        "max_calls": 3,
+        "mean_ms": 160.0,
+        "missing": 72,
+        "requests": 192
+      },
+      "per_schedule": {
+        "after": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 24,
+          "duplicates": 0,
+          "exactly_one_confirmed": 24,
+          "false_success": 8,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 8,
+          "requests": 32
+        },
+        "before": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 24,
+          "duplicates": 0,
+          "exactly_one_confirmed": 24,
+          "false_success": 8,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 8,
+          "requests": 32
+        },
+        "clean": {
+          "ack": 32,
+          "calls": 32,
+          "completed": 24,
+          "duplicates": 0,
+          "exactly_one_confirmed": 24,
+          "false_success": 8,
+          "max_calls": 1,
+          "mean_ms": 12.0,
+          "missing": 8,
+          "requests": 32
+        },
+        "exhausted": {
+          "ack": 0,
+          "calls": 96,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 300.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "mixed": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 24,
+          "duplicates": 0,
+          "exactly_one_confirmed": 24,
+          "false_success": 8,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 8,
+          "requests": 32
+        },
+        "twice": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 24,
+          "duplicates": 0,
+          "exactly_one_confirmed": 24,
+          "false_success": 8,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 8,
+          "requests": 32
+        }
+      }
+    },
+    "receipt": {
+      "overall": {
+        "ack": 160,
+        "calls": 448,
+        "completed": 160,
+        "duplicates": 0,
+        "exactly_one_confirmed": 160,
+        "false_success": 0,
+        "max_calls": 3,
+        "mean_ms": 160.0,
+        "missing": 32,
+        "requests": 192
+      },
+      "per_schedule": {
+        "after": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "before": {
+          "ack": 32,
+          "calls": 64,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 2,
+          "mean_ms": 112.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "clean": {
+          "ack": 32,
+          "calls": 32,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 12.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "exhausted": {
+          "ack": 0,
+          "calls": 96,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 300.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "mixed": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "twice": {
+          "ack": 32,
+          "calls": 96,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 3,
+          "mean_ms": 212.0,
+          "missing": 0,
+          "requests": 32
+        }
+      }
+    },
+    "stop": {
+      "overall": {
+        "ack": 32,
+        "calls": 192,
+        "completed": 32,
+        "duplicates": 0,
+        "exactly_one_confirmed": 32,
+        "false_success": 0,
+        "max_calls": 1,
+        "mean_ms": 85.3333,
+        "missing": 96,
+        "requests": 192
+      },
+      "per_schedule": {
+        "after": {
+          "ack": 0,
+          "calls": 32,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 100.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "before": {
+          "ack": 0,
+          "calls": 32,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 100.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "clean": {
+          "ack": 32,
+          "calls": 32,
+          "completed": 32,
+          "duplicates": 0,
+          "exactly_one_confirmed": 32,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 12.0,
+          "missing": 0,
+          "requests": 32
+        },
+        "exhausted": {
+          "ack": 0,
+          "calls": 32,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 100.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "mixed": {
+          "ack": 0,
+          "calls": 32,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 100.0,
+          "missing": 32,
+          "requests": 32
+        },
+        "twice": {
+          "ack": 0,
+          "calls": 32,
+          "completed": 0,
+          "duplicates": 0,
+          "exactly_one_confirmed": 0,
+          "false_success": 0,
+          "max_calls": 1,
+          "mean_ms": 100.0,
+          "missing": 0,
+          "requests": 32
+        }
+      }
+    }
+  },
+  "receipt_minus_other_per_request": {
+    "blind": {
+      "calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicates": [
+        -0.666667,
+        -0.666667,
+        -0.666667
+      ],
+      "exactly_one_confirmed": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "ms": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "native": {
+      "calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exactly_one_confirmed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ms": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "payload": {
+      "calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duplicates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exactly_one_confirmed": [
+        0.208333,
+        0.208333,
+        0.208333
+      ],
+      "ms": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stop": {
+      "calls": [
+        1.333333,
+        1.333333,
+        1.333333
+      ],
+      "duplicates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exactly_one_confirmed": [
+        0.666667,
+        0.666667,
+        0.666667
+      ],
+      "ms": [
+        74.666667,
+        74.666667,
+        74.666667
+      ]
+    }
+  }
+}

@@ -1,5 +1,13 @@
 # Osvyn Research
 
+## Does a good outline guarantee a good measurement?
+
+[Check the source files, reproduce two U-Nets or inspect what the review queue missed](retina-review/)
+
+In an internal study of 102 held-out eye photographs, 15 of the 19 large ratio errors occurred despite at least 90% overlap on the larger outline. Our proposed review rule caught nine flags. The best individual signal caught eight. **The difference failed the planned test.** [Changing one height at a time](retina-review/components.py) helped explain why the queue missed ten cases. This is research on annotation quality only, with no clinical use.
+
+The same archive contains 488 original photographs and 488 annotated display copies. A naive search for duplicate bytes found zero duplicates. Our [offline intake checker](retina-review/intake.py) uses the trusted originals and approved transformations to reject displays, unfamiliar files and test splits that divide a person's two eyes. Blind pixel warnings failed after recompression. [Protocol](retina-review/protocol.md) · [Comparisons and limitations](retina-review/README.md) · [Aggregate results](retina-review/reference.json).
+
 ## A new crop can invalidate a pending review
 
 [Check your review queue, simulate a lost reply or inspect an earlier handoff](lineage-handoff/)

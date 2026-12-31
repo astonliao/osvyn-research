@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this code and commit. Separately cite the PAPILA data release and source study."
+title: "Retinal image review with paired sources, display copies and two reference outlines"
+version: 1.0.0
+authors:
+  - name: Osvyn Research
+url: "https://github.com/astonliao/osvyn-research/tree/main/retina-review"
+license: MIT

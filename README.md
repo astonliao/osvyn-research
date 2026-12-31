@@ -6,3 +6,4 @@ Every project runs offline with the Python standard library. Choose a project be
 
 * [Split Repair](split-repair/) preserves the exact test size and keeps related examples together. Reproduce 120 draft repairs on Kepler star groups.
 * [Retry Lab](retry-lab/) measures duplicate and missing actions when a review tool times out.
+* [Alert Replay](alert-replay/) measures how alert grouping changes the apparent burden of spacecraft anomalies.

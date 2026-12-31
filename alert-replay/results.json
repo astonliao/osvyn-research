@@ -1,0 +1,106 @@
+{
+  "channels": 53,
+  "clean": {
+    "incident_trials": 67,
+    "policies": {
+      "any": {
+        "changed_events": 0,
+        "delay_sum": 6996,
+        "delayed": 0,
+        "detected": 60,
+        "false": 12,
+        "mean_delay": 116.6,
+        "recall": 0.895522,
+        "repeat": 12,
+        "unmatched_rate": 0.083511,
+        "worst": 3311,
+        "zero_overlap_rate": 0.041756
+      },
+      "missing": {
+        "changed_events": 0,
+        "delay_sum": 6996,
+        "delayed": 0,
+        "detected": 60,
+        "false": 12,
+        "mean_delay": 116.6,
+        "recall": 0.895522,
+        "repeat": 12,
+        "unmatched_rate": 0.083511,
+        "worst": 3311,
+        "zero_overlap_rate": 0.041756
+      },
+      "runs": {
+        "changed_events": 0,
+        "delay_sum": 6996,
+        "delayed": 0,
+        "detected": 60,
+        "false": 12,
+        "mean_delay": 116.6,
+        "recall": 0.895522,
+        "repeat": 12,
+        "unmatched_rate": 0.083511,
+        "worst": 3311,
+        "zero_overlap_rate": 0.041756
+      }
+    },
+    "saved_unmatched_rate_ci": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slot_trials": 413837
+  },
+  "clipped": 10,
+  "outages": {
+    "incident_trials": 335,
+    "policies": {
+      "any": {
+        "changed_events": 0,
+        "delay_sum": 34990,
+        "delayed": 0,
+        "detected": 300,
+        "false": 60,
+        "mean_delay": 116.63333,
+        "recall": 0.895522,
+        "repeat": 60,
+        "unmatched_rate": 0.083511,
+        "worst": 3311,
+        "zero_overlap_rate": 0.041756
+      },
+      "missing": {
+        "changed_events": 0,
+        "delay_sum": 34990,
+        "delayed": 0,
+        "detected": 300,
+        "false": 60,
+        "mean_delay": 116.63333,
+        "recall": 0.895522,
+        "repeat": 60,
+        "unmatched_rate": 0.083511,
+        "worst": 3311,
+        "zero_overlap_rate": 0.041756
+      },
+      "runs": {
+        "changed_events": 0,
+        "delay_sum": 34990,
+        "delayed": 0,
+        "detected": 300,
+        "false": 1202,
+        "mean_delay": 116.63333,
+        "recall": 0.895522,
+        "repeat": 1988,
+        "unmatched_rate": 2.220004,
+        "worst": 3311,
+        "zero_overlap_rate": 0.836503
+      }
+    },
+    "saved_unmatched_rate_ci": [
+      2.136493,
+      1.771514,
+      2.553513
+    ],
+    "slot_trials": 2069185
+  },
+  "outside": 0,
+  "unit": "per nominal day"
+}

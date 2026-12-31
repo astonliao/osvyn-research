@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the release commit and credit the upstream data described in the README."
+title: "Osvyn Research — Replaying alert gaps in archived telemetry predictions"
+authors:
+  - name: Osvyn
+version: 1.0.0
+url: https://github.com/astonliao/osvyn-research/tree/main/alert-replay

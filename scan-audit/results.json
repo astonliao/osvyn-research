@@ -1,0 +1,82 @@
+{
+  "direct_square_fp": 548420,
+  "excluded_unknown": 30513,
+  "exploratory_only": [
+    {
+      "delta_ci": [
+        0.0,
+        0.0,
+        0.0008446
+      ],
+      "fp_per_scan": 0.125,
+      "inferred": 0.0,
+      "roster": 0.0
+    },
+    {
+      "delta_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fp_per_scan": 0.25,
+      "inferred": 0.0008432,
+      "roster": 0.0008432
+    },
+    {
+      "delta_ci": [
+        0.0,
+        0.0,
+        0.0008347
+      ],
+      "fp_per_scan": 0.5,
+      "inferred": 0.0008432,
+      "roster": 0.0008432
+    },
+    {
+      "delta_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fp_per_scan": 1,
+      "inferred": 0.0016863,
+      "roster": 0.0016863
+    },
+    {
+      "delta_ci": [
+        0.0016863,
+        0.0,
+        0.0042626
+      ],
+      "fp_per_scan": 2,
+      "inferred": 0.0025295,
+      "roster": 0.0042159
+    },
+    {
+      "delta_ci": [
+        0.0025295,
+        0.0,
+        0.0058923
+      ],
+      "fp_per_scan": 4,
+      "inferred": 0.005059,
+      "roster": 0.0075885
+    },
+    {
+      "delta_ci": [
+        0.0059022,
+        0.0017857,
+        0.0102477
+      ],
+      "fp_per_scan": 8,
+      "inferred": 0.010118,
+      "roster": 0.0160202
+    }
+  ],
+  "ignore_unknown_fp": 548755,
+  "original_actual": 543159,
+  "original_expected": 548420,
+  "primary_accepted": false,
+  "roster": 888,
+  "with_findings": 601
+}

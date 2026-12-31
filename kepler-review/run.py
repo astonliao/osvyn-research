@@ -28,9 +28,12 @@ def main(folder):
     import report
     import audit
     import scores
-    import activation
+    import followup
     out,cache = folder/'fit',folder/'curves'
-    folder.mkdir(parents=True,exist_ok=False)
+    # Permit a verified input cache only. Never reuse fit, score or report outputs.
+    if folder.exists() and any(p.name!='curves' for p in folder.iterdir()):
+        raise ValueError('Use a fresh destination or one containing only the input cache.')
+    folder.mkdir(parents=True,exist_ok=True)
     train.train(cache,out)
     lineage.kepler(cache,folder/'original-split.csv')
     with (folder/'original-split.csv').open(newline='') as f:
@@ -43,7 +46,9 @@ def main(folder):
     queue = review.batch(out,cache,None,folder/'queue.csv')
     audit.replay(folder)
     report.render(folder)
-    activation.check(folder)
+    followup.run(cache,out)
+    import check_intervention
+    check_intervention.check(folder)
     r = json.loads((out/'results.json').read_text())
     d = json.loads((out/'diagnostic.json').read_text())
     t = json.loads((out/'training.json').read_text())
@@ -57,6 +62,8 @@ def main(folder):
         errors.append('inputs changed')
     if r!=expected['evaluation']:
         errors.append('test metrics differ')
+    if json.loads((out/'followup.json').read_text())!=expected['followup']:
+        errors.append('follow-up differs')
     if d!=expected['diagnostic']:
         errors.append('diagnostic metrics differ')
     if json.loads((out/'calibration.json').read_text())!=expected['calibration']:
@@ -65,7 +72,7 @@ def main(folder):
     print('See',out.resolve())
     if errors:
         raise SystemExit('Replay mismatch. Inspect numerical environment and inputs: '+', '.join(errors))
-    print('Exact reference replay passed. The improvement hypothesis failed.')
+    print('Exact reference replay passed. The primary review policy failed.')
 
 
 if __name__=='__main__':

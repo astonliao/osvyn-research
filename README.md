@@ -12,6 +12,8 @@ A training crop and a test frame can share a recording even if their filenames d
 
 We found different events from **851 of 1,499 test stars** in the archived training files. We trained three light-curve classifiers with every test star excluded, evaluated all 1,574 held-out events and tested a review rule. **The rule failed.** A simpler method required 165 fewer reviews and left 16 fewer mistakes. In a separate controlled comparison, exposing the model to other signals from the same stars changed probability scores but left average accuracy unchanged.
 
+[Inspect hidden score ties](kepler-review/plateau.py) with just Python. In a separate experiment, two individual models shared a maximum on 303 events. Adding a third made every average score unique. The [proposed intervention](kepler-review/followup.md) improved probability estimates, but failed the test for a recurring tie. The tool checks each member and the combined score.
+
 In a separate retrospective audit, ranking by disagreement found 31 of 42 documented label differences with 134 reviews. The best alternative found 30. The gap was inconclusive. The release includes a checker for Osvyn’s public split file, a CSV review tool, an independent score replay and a local viewer for individual light curves. Start with the [study protocol](kepler-review/protocol.md) and [unrounded results](kepler-review/reference.json). The research question comes from [Osvyn’s guidance on independent recordings](https://osvyn.net/solutions/evaluation-splits/). No product integration, mission deployment, adoption or planet discovery is claimed.
 
 ## Which telemetry alerts reach the operator in time?

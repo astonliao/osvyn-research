@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Cite Osvyn Research, the commit and the source DR24 study by Shallue and Vanderburg."
 title: "Kepler review: a grouped evaluation and selective routing benchmark"
-version: 1.0.0
+version: 1.1.0
 authors:
   - name: Osvyn Research
 url: "https://github.com/astonliao/osvyn-research/tree/main/kepler-review"

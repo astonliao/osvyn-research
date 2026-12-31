@@ -957,6 +957,1847 @@
       "unknown": 0
     }
   },
+  "followup": {
+    "activation": {
+      "at_maximum": 208,
+      "both": 208,
+      "maximum": 0.6514578064282736,
+      "positions": [
+        15,
+        31,
+        43
+      ],
+      "silent": 208,
+      "silent_per_model": [
+        239,
+        224,
+        241
+      ]
+    },
+    "arms": {
+      "leaky": {
+        "cuts": {
+          "bonferroni": {
+            "any_positive": null,
+            "negative_only": 0.8
+          },
+          "empirical": {
+            "any_positive": 0.8,
+            "negative_only": 0.8
+          },
+          "fixed": {
+            "any_positive": 0.95,
+            "negative_only": 0.95
+          },
+          "holm": {
+            "any_positive": null,
+            "negative_only": 0.75
+          },
+          "shared": {
+            "any_positive": null,
+            "negative_only": 0.75
+          }
+        },
+        "events": {
+          "accuracy": 0.9263773768893223,
+          "ap": 0.9039095666385392,
+          "auc": 0.9694933172241939,
+          "brier": 0.05688172687058247,
+          "errors": {
+            "AFP": {
+              "errors": 78,
+              "n": 1176,
+              "rate": 0.0663265306122449
+            },
+            "NTP": {
+              "errors": 4,
+              "n": 382,
+              "rate": 0.010471204188481676
+            },
+            "PC": {
+              "errors": 69,
+              "n": 493,
+              "rate": 0.13995943204868155
+            }
+          },
+          "fn": 69,
+          "fp": 82,
+          "tn": 1476,
+          "tp": 424
+        },
+        "policies": {
+          "bonferroni": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.016119687906166254,
+                  0.0380161658997585
+                ],
+                "missed_candidates": 20,
+                "n": 806,
+                "rate": 0.02481389578163772,
+                "wrong": 20
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.016119687906166254,
+                0.0380161658997585
+              ],
+              "missed_candidates": 20,
+              "n": 806,
+              "rate": 0.02481389578163772,
+              "wrong": 20
+            },
+            "coverage": 0.5806916426512968,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009904714241676492
+              ],
+              "missed_candidates": 0,
+              "n": 384,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 82,
+              "interval": [
+                0.189791149975925,
+                0.2571581993374268
+              ],
+              "missed_candidates": 49,
+              "n": 582,
+              "rate": 0.22164948453608246,
+              "wrong": 129
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.030886532053594585,
+                0.07206600559294286
+              ],
+              "missed_candidates": 20,
+              "n": 422,
+              "rate": 0.04739336492890995,
+              "wrong": 20
+            },
+            "worst_rate": 0.02481389578163772
+          },
+          "empirical": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 23,
+                "interval": [
+                  0.07278775276604493,
+                  0.15169995292684751
+                ],
+                "missed_candidates": 3,
+                "n": 236,
+                "rate": 0.1059322033898305,
+                "wrong": 25
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.016119687906166254,
+                  0.0380161658997585
+                ],
+                "missed_candidates": 20,
+                "n": 806,
+                "rate": 0.02481389578163772,
+                "wrong": 20
+              }
+            },
+            "automatic": {
+              "false_promotions": 23,
+              "interval": [
+                0.032430622754693626,
+                0.05729756504014758
+              ],
+              "missed_candidates": 23,
+              "n": 1042,
+              "rate": 0.04318618042226487,
+              "wrong": 45
+            },
+            "coverage": 0.7507204610951008,
+            "multiple": {
+              "false_promotions": 2,
+              "interval": [
+                0.0037185487741757707,
+                0.0242859398436617
+              ],
+              "missed_candidates": 3,
+              "n": 419,
+              "rate": 0.00954653937947494,
+              "wrong": 4
+            },
+            "review": {
+              "false_promotions": 59,
+              "interval": [
+                0.25467154309006457,
+                0.35086406019379357
+              ],
+              "missed_candidates": 46,
+              "n": 346,
+              "rate": 0.30057803468208094,
+              "wrong": 104
+            },
+            "single": {
+              "false_promotions": 21,
+              "interval": [
+                0.04887949337309893,
+                0.08806336133563628
+              ],
+              "missed_candidates": 20,
+              "n": 623,
+              "rate": 0.06581059390048154,
+              "wrong": 41
+            },
+            "worst_rate": 0.1059322033898305
+          },
+          "fixed": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": [
+                  0.0,
+                  0.10426999754244691
+                ],
+                "missed_candidates": 0,
+                "n": 33,
+                "rate": 0.0,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.003517634787342321,
+                  0.019104988477470285
+                ],
+                "missed_candidates": 5,
+                "n": 608,
+                "rate": 0.008223684210526315,
+                "wrong": 5
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.003336296362533255,
+                0.01812860579497939
+              ],
+              "missed_candidates": 5,
+              "n": 641,
+              "rate": 0.0078003120124804995,
+              "wrong": 5
+            },
+            "coverage": 0.4618155619596542,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.011973074910000204
+              ],
+              "missed_candidates": 0,
+              "n": 317,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 82,
+              "interval": [
+                0.1660833237326289,
+                0.22260253716678585
+              ],
+              "missed_candidates": 64,
+              "n": 747,
+              "rate": 0.1927710843373494,
+              "wrong": 144
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.006609214614237448,
+                0.035610762293150015
+              ],
+              "missed_candidates": 5,
+              "n": 324,
+              "rate": 0.015432098765432098,
+              "wrong": 5
+            },
+            "worst_rate": 0.008223684210526315
+          },
+          "holm": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.025963970809825952,
+                  0.051602290989130335
+                ],
+                "missed_candidates": 31,
+                "n": 845,
+                "rate": 0.036686390532544376,
+                "wrong": 31
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.025963970809825952,
+                0.051602290989130335
+              ],
+              "missed_candidates": 31,
+              "n": 845,
+              "rate": 0.036686390532544376,
+              "wrong": 31
+            },
+            "coverage": 0.6087896253602305,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009729117180773064
+              ],
+              "missed_candidates": 0,
+              "n": 391,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 82,
+              "interval": [
+                0.18467376390319237,
+                0.25392037513288335
+              ],
+              "missed_candidates": 38,
+              "n": 543,
+              "rate": 0.21731123388581952,
+              "wrong": 118
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.04851806071085012,
+                0.09529036369503062
+              ],
+              "missed_candidates": 31,
+              "n": 454,
+              "rate": 0.06828193832599119,
+              "wrong": 31
+            },
+            "worst_rate": 0.036686390532544376
+          },
+          "shared": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.025963970809825952,
+                  0.051602290989130335
+                ],
+                "missed_candidates": 31,
+                "n": 845,
+                "rate": 0.036686390532544376,
+                "wrong": 31
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.025963970809825952,
+                0.051602290989130335
+              ],
+              "missed_candidates": 31,
+              "n": 845,
+              "rate": 0.036686390532544376,
+              "wrong": 31
+            },
+            "coverage": 0.6087896253602305,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009729117180773064
+              ],
+              "missed_candidates": 0,
+              "n": 391,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 82,
+              "interval": [
+                0.18467376390319237,
+                0.25392037513288335
+              ],
+              "missed_candidates": 38,
+              "n": 543,
+              "rate": 0.21731123388581952,
+              "wrong": 118
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.04851806071085012,
+                0.09529036369503062
+              ],
+              "missed_candidates": 31,
+              "n": 454,
+              "rate": 0.06828193832599119,
+              "wrong": 31
+            },
+            "worst_rate": 0.036686390532544376
+          }
+        },
+        "scale": null,
+        "seeds": [
+          {
+            "accuracy": 0.9107752315943443,
+            "ap": 0.8606548986963636,
+            "auc": 0.9564050754204563,
+            "brier": 0.06889974583991065,
+            "errors": {
+              "AFP": {
+                "errors": 94,
+                "n": 1176,
+                "rate": 0.07993197278911565
+              },
+              "NTP": {
+                "errors": 6,
+                "n": 382,
+                "rate": 0.015706806282722512
+              },
+              "PC": {
+                "errors": 83,
+                "n": 493,
+                "rate": 0.16835699797160245
+              }
+            },
+            "fn": 83,
+            "fp": 100,
+            "tn": 1458,
+            "tp": 410
+          },
+          {
+            "accuracy": 0.9341784495368113,
+            "ap": 0.9131137130313202,
+            "auc": 0.9739406895510183,
+            "brier": 0.051724658225004376,
+            "errors": {
+              "AFP": {
+                "errors": 69,
+                "n": 1176,
+                "rate": 0.058673469387755105
+              },
+              "NTP": {
+                "errors": 3,
+                "n": 382,
+                "rate": 0.007853403141361256
+              },
+              "PC": {
+                "errors": 63,
+                "n": 493,
+                "rate": 0.12778904665314403
+              }
+            },
+            "fn": 63,
+            "fp": 72,
+            "tn": 1486,
+            "tp": 430
+          },
+          {
+            "accuracy": 0.923939541686982,
+            "ap": 0.8952461627752097,
+            "auc": 0.9689998880345374,
+            "brier": 0.058139967641679384,
+            "errors": {
+              "AFP": {
+                "errors": 85,
+                "n": 1176,
+                "rate": 0.07227891156462585
+              },
+              "NTP": {
+                "errors": 7,
+                "n": 382,
+                "rate": 0.01832460732984293
+              },
+              "PC": {
+                "errors": 64,
+                "n": 493,
+                "rate": 0.12981744421906694
+              }
+            },
+            "fn": 64,
+            "fp": 92,
+            "tn": 1466,
+            "tp": 429
+          }
+        ],
+        "star_brier": 0.07357641856228776,
+        "tie": 1,
+        "tie_share": 0.00048756704046806434
+      },
+      "leaky_scaled": {
+        "cuts": {
+          "bonferroni": {
+            "any_positive": null,
+            "negative_only": 0.8
+          },
+          "empirical": {
+            "any_positive": 0.85,
+            "negative_only": 0.85
+          },
+          "fixed": {
+            "any_positive": 0.95,
+            "negative_only": 0.95
+          },
+          "holm": {
+            "any_positive": null,
+            "negative_only": 0.8
+          },
+          "shared": {
+            "any_positive": null,
+            "negative_only": 0.8
+          }
+        },
+        "events": {
+          "accuracy": 0.9273525109702584,
+          "ap": 0.9039095666385392,
+          "auc": 0.9694933172241939,
+          "brier": 0.056556693955361406,
+          "errors": {
+            "AFP": {
+              "errors": 79,
+              "n": 1176,
+              "rate": 0.06717687074829932
+            },
+            "NTP": {
+              "errors": 4,
+              "n": 382,
+              "rate": 0.010471204188481676
+            },
+            "PC": {
+              "errors": 66,
+              "n": 493,
+              "rate": 0.13387423935091278
+            }
+          },
+          "fn": 66,
+          "fp": 83,
+          "tn": 1475,
+          "tp": 427
+        },
+        "policies": {
+          "bonferroni": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01769672414469716,
+                  0.04009388094150706
+                ],
+                "missed_candidates": 22,
+                "n": 824,
+                "rate": 0.02669902912621359,
+                "wrong": 22
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.01769672414469716,
+                0.04009388094150706
+              ],
+              "missed_candidates": 22,
+              "n": 824,
+              "rate": 0.02669902912621359,
+              "wrong": 22
+            },
+            "coverage": 0.5936599423631124,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009753820311849985
+              ],
+              "missed_candidates": 0,
+              "n": 390,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 83,
+              "interval": [
+                0.18930055672107515,
+                0.25772819554347004
+              ],
+              "missed_candidates": 44,
+              "n": 564,
+              "rate": 0.22163120567375885,
+              "wrong": 125
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.03371104311769549,
+                0.07555558263664197
+              ],
+              "missed_candidates": 22,
+              "n": 434,
+              "rate": 0.05069124423963134,
+              "wrong": 22
+            },
+            "worst_rate": 0.02669902912621359
+          },
+          "empirical": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 21,
+                "interval": [
+                  0.06846830365031271,
+                  0.14744377330206987
+                ],
+                "missed_candidates": 3,
+                "n": 227,
+                "rate": 0.1013215859030837,
+                "wrong": 23
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01351244117552416,
+                  0.03427674490353262
+                ],
+                "missed_candidates": 17,
+                "n": 788,
+                "rate": 0.021573604060913704,
+                "wrong": 17
+              }
+            },
+            "automatic": {
+              "false_promotions": 21,
+              "interval": [
+                0.02907287067172553,
+                0.05321810609883126
+              ],
+              "missed_candidates": 20,
+              "n": 1015,
+              "rate": 0.03940886699507389,
+              "wrong": 40
+            },
+            "coverage": 0.7312680115273775,
+            "multiple": {
+              "false_promotions": 2,
+              "interval": [
+                0.0037818335441661566,
+                0.024694064107491073
+              ],
+              "missed_candidates": 3,
+              "n": 412,
+              "rate": 0.009708737864077669,
+              "wrong": 4
+            },
+            "review": {
+              "false_promotions": 62,
+              "interval": [
+                0.24331833082822132,
+                0.33475357108622733
+              ],
+              "missed_candidates": 46,
+              "n": 373,
+              "rate": 0.2868632707774799,
+              "wrong": 107
+            },
+            "single": {
+              "false_promotions": 19,
+              "interval": [
+                0.04343269067839957,
+                0.0815446946309043
+              ],
+              "missed_candidates": 17,
+              "n": 603,
+              "rate": 0.05970149253731343,
+              "wrong": 36
+            },
+            "worst_rate": 0.1013215859030837
+          },
+          "fixed": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 5,
+                "interval": [
+                  0.0308942170378477,
+                  0.1565541221709502
+                ],
+                "missed_candidates": 0,
+                "n": 70,
+                "rate": 0.07142857142857142,
+                "wrong": 5
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.00516255083040886,
+                  0.021794749264518437
+                ],
+                "missed_candidates": 7,
+                "n": 658,
+                "rate": 0.010638297872340425,
+                "wrong": 7
+              }
+            },
+            "automatic": {
+              "false_promotions": 5,
+              "interval": [
+                0.009453975500356667,
+                0.028589043906549136
+              ],
+              "missed_candidates": 7,
+              "n": 728,
+              "rate": 0.016483516483516484,
+              "wrong": 12
+            },
+            "coverage": 0.5244956772334294,
+            "multiple": {
+              "false_promotions": 1,
+              "interval": [
+                0.0005271334593755089,
+                0.01671237094195887
+              ],
+              "missed_candidates": 0,
+              "n": 335,
+              "rate": 0.0029850746268656717,
+              "wrong": 1
+            },
+            "review": {
+              "false_promotions": 78,
+              "interval": [
+                0.17552310838461316,
+                0.23698722097500508
+              ],
+              "missed_candidates": 59,
+              "n": 660,
+              "rate": 0.20454545454545456,
+              "wrong": 135
+            },
+            "single": {
+              "false_promotions": 4,
+              "interval": [
+                0.01569959557061452,
+                0.04941824493296537
+              ],
+              "missed_candidates": 7,
+              "n": 393,
+              "rate": 0.027989821882951654,
+              "wrong": 11
+            },
+            "worst_rate": 0.07142857142857142
+          },
+          "holm": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01769672414469716,
+                  0.04009388094150706
+                ],
+                "missed_candidates": 22,
+                "n": 824,
+                "rate": 0.02669902912621359,
+                "wrong": 22
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.01769672414469716,
+                0.04009388094150706
+              ],
+              "missed_candidates": 22,
+              "n": 824,
+              "rate": 0.02669902912621359,
+              "wrong": 22
+            },
+            "coverage": 0.5936599423631124,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009753820311849985
+              ],
+              "missed_candidates": 0,
+              "n": 390,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 83,
+              "interval": [
+                0.18930055672107515,
+                0.25772819554347004
+              ],
+              "missed_candidates": 44,
+              "n": 564,
+              "rate": 0.22163120567375885,
+              "wrong": 125
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.03371104311769549,
+                0.07555558263664197
+              ],
+              "missed_candidates": 22,
+              "n": 434,
+              "rate": 0.05069124423963134,
+              "wrong": 22
+            },
+            "worst_rate": 0.02669902912621359
+          },
+          "shared": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01769672414469716,
+                  0.04009388094150706
+                ],
+                "missed_candidates": 22,
+                "n": 824,
+                "rate": 0.02669902912621359,
+                "wrong": 22
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.01769672414469716,
+                0.04009388094150706
+              ],
+              "missed_candidates": 22,
+              "n": 824,
+              "rate": 0.02669902912621359,
+              "wrong": 22
+            },
+            "coverage": 0.5936599423631124,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009753820311849985
+              ],
+              "missed_candidates": 0,
+              "n": 390,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 83,
+              "interval": [
+                0.18930055672107515,
+                0.25772819554347004
+              ],
+              "missed_candidates": 44,
+              "n": 564,
+              "rate": 0.22163120567375885,
+              "wrong": 125
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.03371104311769549,
+                0.07555558263664197
+              ],
+              "missed_candidates": 22,
+              "n": 434,
+              "rate": 0.05069124423963134,
+              "wrong": 22
+            },
+            "worst_rate": 0.02669902912621359
+          }
+        },
+        "scale": [
+          0.016299923525945427,
+          1.1357217441172225
+        ],
+        "star_brier": 0.07348350637824376,
+        "tie": 4,
+        "tie_share": 0.0019502681618722574
+      },
+      "relu": {
+        "cuts": {
+          "bonferroni": {
+            "any_positive": null,
+            "negative_only": 0.75
+          },
+          "empirical": {
+            "any_positive": 0.75,
+            "negative_only": 0.75
+          },
+          "fixed": {
+            "any_positive": 0.95,
+            "negative_only": 0.95
+          },
+          "holm": {
+            "any_positive": null,
+            "negative_only": 0.75
+          },
+          "shared": {
+            "any_positive": null,
+            "negative_only": 0.75
+          }
+        },
+        "events": {
+          "accuracy": 0.9200390053632375,
+          "ap": 0.8851078412528554,
+          "auc": 0.9659065166503058,
+          "brier": 0.07167611137512277,
+          "errors": {
+            "AFP": {
+              "errors": 77,
+              "n": 1176,
+              "rate": 0.06547619047619048
+            },
+            "NTP": {
+              "errors": 4,
+              "n": 382,
+              "rate": 0.010471204188481676
+            },
+            "PC": {
+              "errors": 83,
+              "n": 493,
+              "rate": 0.16835699797160245
+            }
+          },
+          "fn": 83,
+          "fp": 81,
+          "tn": 1477,
+          "tp": 410
+        },
+        "policies": {
+          "bonferroni": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.019483458716912393,
+                  0.04261391111654763
+                ],
+                "missed_candidates": 24,
+                "n": 831,
+                "rate": 0.02888086642599278,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.019483458716912393,
+                0.04261391111654763
+              ],
+              "missed_candidates": 24,
+              "n": 831,
+              "rate": 0.02888086642599278,
+              "wrong": 24
+            },
+            "coverage": 0.5987031700288185,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 81,
+              "interval": [
+                0.21371294118583015,
+                0.2852541990272506
+              ],
+              "missed_candidates": 59,
+              "n": 557,
+              "rate": 0.24775583482944344,
+              "wrong": 138
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037009905891783434,
+                0.08005559867671379
+              ],
+              "missed_candidates": 24,
+              "n": 439,
+              "rate": 0.05466970387243736,
+              "wrong": 24
+            },
+            "worst_rate": 0.02888086642599278
+          },
+          "empirical": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.019483458716912393,
+                  0.04261391111654763
+                ],
+                "missed_candidates": 24,
+                "n": 831,
+                "rate": 0.02888086642599278,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.019483458716912393,
+                0.04261391111654763
+              ],
+              "missed_candidates": 24,
+              "n": 831,
+              "rate": 0.02888086642599278,
+              "wrong": 24
+            },
+            "coverage": 0.5987031700288185,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 81,
+              "interval": [
+                0.21371294118583015,
+                0.2852541990272506
+              ],
+              "missed_candidates": 59,
+              "n": 557,
+              "rate": 0.24775583482944344,
+              "wrong": 138
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037009905891783434,
+                0.08005559867671379
+              ],
+              "missed_candidates": 24,
+              "n": 439,
+              "rate": 0.05466970387243736,
+              "wrong": 24
+            },
+            "worst_rate": 0.02888086642599278
+          },
+          "fixed": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.003494611348091709,
+                  0.018981073947925267
+                ],
+                "missed_candidates": 5,
+                "n": 612,
+                "rate": 0.008169934640522876,
+                "wrong": 5
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.003494611348091709,
+                0.018981073947925267
+              ],
+              "missed_candidates": 5,
+              "n": 612,
+              "rate": 0.008169934640522876,
+              "wrong": 5
+            },
+            "coverage": 0.4409221902017291,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.011935873130733254
+              ],
+              "missed_candidates": 0,
+              "n": 318,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 81,
+              "interval": [
+                0.17555243478125343,
+                0.23201945720477396
+              ],
+              "missed_candidates": 78,
+              "n": 776,
+              "rate": 0.20231958762886598,
+              "wrong": 157
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.0072856101177248556,
+                0.03918696249019649
+              ],
+              "missed_candidates": 5,
+              "n": 294,
+              "rate": 0.017006802721088437,
+              "wrong": 5
+            },
+            "worst_rate": 0.008169934640522876
+          },
+          "holm": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.019483458716912393,
+                  0.04261391111654763
+                ],
+                "missed_candidates": 24,
+                "n": 831,
+                "rate": 0.02888086642599278,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.019483458716912393,
+                0.04261391111654763
+              ],
+              "missed_candidates": 24,
+              "n": 831,
+              "rate": 0.02888086642599278,
+              "wrong": 24
+            },
+            "coverage": 0.5987031700288185,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 81,
+              "interval": [
+                0.21371294118583015,
+                0.2852541990272506
+              ],
+              "missed_candidates": 59,
+              "n": 557,
+              "rate": 0.24775583482944344,
+              "wrong": 138
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037009905891783434,
+                0.08005559867671379
+              ],
+              "missed_candidates": 24,
+              "n": 439,
+              "rate": 0.05466970387243736,
+              "wrong": 24
+            },
+            "worst_rate": 0.02888086642599278
+          },
+          "shared": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.019483458716912393,
+                  0.04261391111654763
+                ],
+                "missed_candidates": 24,
+                "n": 831,
+                "rate": 0.02888086642599278,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.019483458716912393,
+                0.04261391111654763
+              ],
+              "missed_candidates": 24,
+              "n": 831,
+              "rate": 0.02888086642599278,
+              "wrong": 24
+            },
+            "coverage": 0.5987031700288185,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 81,
+              "interval": [
+                0.21371294118583015,
+                0.2852541990272506
+              ],
+              "missed_candidates": 59,
+              "n": 557,
+              "rate": 0.24775583482944344,
+              "wrong": 138
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037009905891783434,
+                0.08005559867671379
+              ],
+              "missed_candidates": 24,
+              "n": 439,
+              "rate": 0.05466970387243736,
+              "wrong": 24
+            },
+            "worst_rate": 0.02888086642599278
+          }
+        },
+        "scale": null,
+        "seeds": [
+          {
+            "accuracy": 0.9073622623110678,
+            "ap": 0.856252153333557,
+            "auc": 0.9552463630753528,
+            "brier": 0.07065968175948702,
+            "errors": {
+              "AFP": {
+                "errors": 99,
+                "n": 1176,
+                "rate": 0.08418367346938775
+              },
+              "NTP": {
+                "errors": 6,
+                "n": 382,
+                "rate": 0.015706806282722512
+              },
+              "PC": {
+                "errors": 85,
+                "n": 493,
+                "rate": 0.1724137931034483
+              }
+            },
+            "fn": 85,
+            "fp": 105,
+            "tn": 1453,
+            "tp": 408
+          },
+          {
+            "accuracy": 0.9195514383227694,
+            "ap": 0.8806642987433758,
+            "auc": 0.9693032363226377,
+            "brier": 0.07516770833317984,
+            "errors": {
+              "AFP": {
+                "errors": 71,
+                "n": 1176,
+                "rate": 0.06037414965986394
+              },
+              "NTP": {
+                "errors": 2,
+                "n": 382,
+                "rate": 0.005235602094240838
+              },
+              "PC": {
+                "errors": 92,
+                "n": 493,
+                "rate": 0.18661257606490872
+              }
+            },
+            "fn": 92,
+            "fp": 73,
+            "tn": 1485,
+            "tp": 401
+          },
+          {
+            "accuracy": 0.9215017064846417,
+            "ap": 0.8808279740692452,
+            "auc": 0.9696391327103193,
+            "brier": 0.08035748166341744,
+            "errors": {
+              "AFP": {
+                "errors": 72,
+                "n": 1176,
+                "rate": 0.061224489795918366
+              },
+              "NTP": {
+                "errors": 4,
+                "n": 382,
+                "rate": 0.010471204188481676
+              },
+              "PC": {
+                "errors": 85,
+                "n": 493,
+                "rate": 0.1724137931034483
+              }
+            },
+            "fn": 85,
+            "fp": 76,
+            "tn": 1482,
+            "tp": 408
+          }
+        ],
+        "star_brier": 0.08988883219865854,
+        "tie": 1,
+        "tie_share": 0.00048756704046806434
+      },
+      "relu_scaled": {
+        "cuts": {
+          "bonferroni": {
+            "any_positive": null,
+            "negative_only": 0.8
+          },
+          "empirical": {
+            "any_positive": 0.85,
+            "negative_only": 0.85
+          },
+          "fixed": {
+            "any_positive": 0.95,
+            "negative_only": 0.95
+          },
+          "holm": {
+            "any_positive": null,
+            "negative_only": 0.75
+          },
+          "shared": {
+            "any_positive": null,
+            "negative_only": 0.75
+          }
+        },
+        "events": {
+          "accuracy": 0.9190638712823013,
+          "ap": 0.8851078412528554,
+          "auc": 0.9659065166503059,
+          "brier": 0.061866930386750854,
+          "errors": {
+            "AFP": {
+              "errors": 107,
+              "n": 1176,
+              "rate": 0.09098639455782313
+            },
+            "NTP": {
+              "errors": 4,
+              "n": 382,
+              "rate": 0.010471204188481676
+            },
+            "PC": {
+              "errors": 55,
+              "n": 493,
+              "rate": 0.11156186612576065
+            }
+          },
+          "fn": 55,
+          "fp": 111,
+          "tn": 1447,
+          "tp": 438
+        },
+        "policies": {
+          "bonferroni": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.017232227735299824,
+                  0.039795757469577975
+                ],
+                "missed_candidates": 21,
+                "n": 800,
+                "rate": 0.02625,
+                "wrong": 21
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.017232227735299824,
+                0.039795757469577975
+              ],
+              "missed_candidates": 21,
+              "n": 800,
+              "rate": 0.02625,
+              "wrong": 21
+            },
+            "coverage": 0.5763688760806917,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.010034072152287675
+              ],
+              "missed_candidates": 0,
+              "n": 379,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 111,
+              "interval": [
+                0.20865267914561408,
+                0.2776962484780914
+              ],
+              "missed_candidates": 34,
+              "n": 588,
+              "rate": 0.24149659863945577,
+              "wrong": 142
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.03285390418542354,
+                0.07504860360641015
+              ],
+              "missed_candidates": 21,
+              "n": 421,
+              "rate": 0.0498812351543943,
+              "wrong": 21
+            },
+            "worst_rate": 0.02625
+          },
+          "empirical": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 4,
+                "interval": [
+                  0.024965618013394697,
+                  0.15219177845306053
+                ],
+                "missed_candidates": 0,
+                "n": 63,
+                "rate": 0.06349206349206349,
+                "wrong": 4
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.014837136266102877,
+                  0.0366481626495314
+                ],
+                "missed_candidates": 18,
+                "n": 770,
+                "rate": 0.023376623376623377,
+                "wrong": 18
+              }
+            },
+            "automatic": {
+              "false_promotions": 4,
+              "interval": [
+                0.017504829659833625,
+                0.0396642533443877
+              ],
+              "missed_candidates": 18,
+              "n": 833,
+              "rate": 0.026410564225690276,
+              "wrong": 22
+            },
+            "coverage": 0.6001440922190202,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.010358763102998424
+              ],
+              "missed_candidates": 0,
+              "n": 367,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 107,
+              "interval": [
+                0.21961230928520245,
+                0.2918770484011375
+              ],
+              "missed_candidates": 37,
+              "n": 555,
+              "rate": 0.25405405405405407,
+              "wrong": 141
+            },
+            "single": {
+              "false_promotions": 4,
+              "interval": [
+                0.0313809035440066,
+                0.07044378204414134
+              ],
+              "missed_candidates": 18,
+              "n": 466,
+              "rate": 0.04721030042918455,
+              "wrong": 22
+            },
+            "worst_rate": 0.06349206349206349
+          },
+          "fixed": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.006937580434328456,
+                  0.024816043225026355
+                ],
+                "missed_candidates": 9,
+                "n": 684,
+                "rate": 0.013157894736842105,
+                "wrong": 9
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.006937580434328456,
+                0.024816043225026355
+              ],
+              "missed_candidates": 9,
+              "n": 684,
+              "rate": 0.013157894736842105,
+              "wrong": 9
+            },
+            "coverage": 0.49279538904899134,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.011303679174472742
+              ],
+              "missed_candidates": 0,
+              "n": 336,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 111,
+              "interval": [
+                0.18978378318742367,
+                0.2507689068743316
+              ],
+              "missed_candidates": 46,
+              "n": 704,
+              "rate": 0.21875,
+              "wrong": 154
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.013664609378991228,
+                0.04841294934277612
+              ],
+              "missed_candidates": 9,
+              "n": 348,
+              "rate": 0.02586206896551724,
+              "wrong": 9
+            },
+            "worst_rate": 0.013157894736842105
+          },
+          "holm": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01955432557037945,
+                  0.04276699572345199
+                ],
+                "missed_candidates": 24,
+                "n": 828,
+                "rate": 0.028985507246376812,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.01955432557037945,
+                0.04276699572345199
+              ],
+              "missed_candidates": 24,
+              "n": 828,
+              "rate": 0.028985507246376812,
+              "wrong": 24
+            },
+            "coverage": 0.5965417867435159,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 111,
+              "interval": [
+                0.21423267832197448,
+                0.2856267314670487
+              ],
+              "missed_candidates": 31,
+              "n": 560,
+              "rate": 0.24821428571428572,
+              "wrong": 139
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037266473836438704,
+                0.08059749232921473
+              ],
+              "missed_candidates": 24,
+              "n": 436,
+              "rate": 0.05504587155963303,
+              "wrong": 24
+            },
+            "worst_rate": 0.028985507246376812
+          },
+          "shared": {
+            "actions": {
+              "any_positive": {
+                "false_promotions": 0,
+                "interval": null,
+                "missed_candidates": 0,
+                "n": 0,
+                "rate": null,
+                "wrong": 0
+              },
+              "negative_only": {
+                "false_promotions": 0,
+                "interval": [
+                  0.01955432557037945,
+                  0.04276699572345199
+                ],
+                "missed_candidates": 24,
+                "n": 828,
+                "rate": 0.028985507246376812,
+                "wrong": 24
+              }
+            },
+            "automatic": {
+              "false_promotions": 0,
+              "interval": [
+                0.01955432557037945,
+                0.04276699572345199
+              ],
+              "missed_candidates": 24,
+              "n": 828,
+              "rate": 0.028985507246376812,
+              "wrong": 24
+            },
+            "coverage": 0.5965417867435159,
+            "multiple": {
+              "false_promotions": 0,
+              "interval": [
+                0.0,
+                0.009704538862954212
+              ],
+              "missed_candidates": 0,
+              "n": 392,
+              "rate": 0.0,
+              "wrong": 0
+            },
+            "review": {
+              "false_promotions": 111,
+              "interval": [
+                0.21423267832197448,
+                0.2856267314670487
+              ],
+              "missed_candidates": 31,
+              "n": 560,
+              "rate": 0.24821428571428572,
+              "wrong": 139
+            },
+            "single": {
+              "false_promotions": 0,
+              "interval": [
+                0.037266473836438704,
+                0.08059749232921473
+              ],
+              "missed_candidates": 24,
+              "n": 436,
+              "rate": 0.05504587155963303,
+              "wrong": 24
+            },
+            "worst_rate": 0.028985507246376812
+          }
+        },
+        "scale": [
+          0.7041145656923639,
+          1.5831610287158657
+        ],
+        "star_brier": 0.07933225872355332,
+        "tie": 11,
+        "tie_share": 0.005363237445148708
+      }
+    },
+    "brier_pass": true,
+    "brier_pass_scaled": true,
+    "challenge": [
+      2051,
+      1388
+    ],
+    "change": [
+      -0.016312413636370763,
+      -0.019992909492713873,
+      -0.012233479443301084
+    ],
+    "change_scaled": [
+      -0.005848752345309552,
+      -0.008618448410093155,
+      -0.003115893246842886
+    ],
+    "fit": [
+      6219,
+      4252
+    ],
+    "fix": false,
+    "over_scaled": false,
+    "validation": [
+      2035,
+      1384
+    ]
+  },
   "inventory": {
     "overlap": {
       "train_test": [

@@ -1,6 +1,6 @@
 # When a test event is new but its star is familiar
 
-**Osvyn Research · Kepler review 1.0** · [Study protocol](protocol.md) · [Full numerical results](reference.json) · [Source files and hashes](sources.json)
+**Osvyn Research · Kepler review 1.1** · [Study protocol](protocol.md) · [Full numerical results](reference.json) · [Source files and hashes](sources.json)
 
 An event-level duplicate check found **zero** shared event IDs between the archived training and test files. Grouping by source found **851 of 1,499 test stars** in training. These are different signals from the same stars. The original benchmark can ask about another event at a known star. An evaluation for previously unseen stars needs a different split.
 
@@ -32,7 +32,7 @@ python3.9 -m venv .venv
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B run.py
 ```
 
-The last command is the full training command. We ran the individual training and evaluation stages locally. Independent score verification is the shorter route above. End-to-end retraining from the public checkout is a separate check. It runs tests, downloads and hashes every shard, checks splits, trains, locks the primary calibration and model hashes, evaluates, fits controls, checks the CSV path, builds the case viewer and checks the original network outputs. It requires exact agreement with the reference, including negative outcomes. A changed file, inaccessible Drive URL, different floating-point kernel or other mismatch may fail reproduction. Inspect the saved JSON before drawing conclusions. Do not relax checks to recover a score. Use `--directory another-run` for another run.
+The last command is the full reproduction command. It runs tests, downloads and hashes every shard, checks splits, trains, locks the primary calibration and model hashes, evaluates, fits controls, checks the CSV path, builds the case viewer and runs a separately identified follow-up. It requires exact agreement with the reference, including negative outcomes. A changed file, inaccessible Drive URL, different floating-point kernel or other mismatch may fail reproduction. Inspect the saved JSON before drawing conclusions. Do not relax checks to recover a score. Use `--directory another-run` for another run. The only existing entry allowed there is `curves`, an input cache. The loader verifies each original file by SHA-256 before use. All model weights and predictions are generated again. Run `.venv/bin/python -B check_intervention.py replay` to audit the follow-up from the saved predictions and original files, including a separate source partition check and scalar checks of both calibration gradients. Run `.venv/bin/python -B activation.py replay` to verify the inactive units against the original model weights.
 
 To inspect identifiers alone after installing dependencies, run `.venv/bin/python -B check_split.py data-cache`. This downloads the same upstream files and intentionally exits with a source-overlap warning for this partition. The two numbers for each pair are overlapping source count and affected events in the second partition.
 
@@ -79,9 +79,26 @@ The proposed policy gained **zero** automatic coverage over both matched control
 
 ## Diagnosis and a separate test
 
-All 208 events tied at the ensemble maximum had every last hidden unit inactive in both orientations across the three networks. Their output depended only on the final biases. That tied set contained 201 candidates and 7 astrophysical false positives. No monotone rescaling of the same scores can separate those cases. The diagnostic was made after inspecting results. To check the tie, run `.venv/bin/python -B activation.py replay` after full training. Whether a different activation fixes this behavior is a separate open question.
+All 208 events tied at the ensemble maximum had every last hidden unit inactive in both orientations across the three networks. Their output depended only on the final biases. That tied set contained 201 candidates and 7 astrophysical false positives. No monotone rescaling of the same scores can separate those cases. See the [follow-up design](followup.md). This diagnosis was made after inspecting results.
 
+**Why did the tie disappear without the intervention?** On a new internal split, the original network trained with seed 19 produced a distinct probability for every event. Seeds 47 and 83 assigned their respective maximum to 317 and 374 events. Average just those two models and **303 of 2,051 events share the maximum**. Average all three and every score is different. Looking only at the average would miss both individual failures. This leave-one-out check is exploratory. Tied model outputs alone cannot establish which units were inactive.
 
+You can check the original test with **no packages or downloads** after checkout. Run `python3 -I -B plateau.py`. The three networks assign their maximum to 239, 224 and 241 events respectively. Exactly 208 reach all three maxima. Run `python3 -B test_plateau.py` to check six cases including ties caused by cancellation. To check your own ensemble, run `python3 -I -B plateau.py --csv predictions.csv`. Supply 2 to 32 distinct column names and one numeric probability column per model, with observations in the same order. Keep the original precision and omit identifiers and labels. The tool reports only counts. Element *j* of `simultaneous_maxima` counts rows where exactly *j* members reach their individual maximum. `without` recomputes the mean after dropping each member. Quantized, rounded or deliberately clipped scores can produce legitimate ties. This is an inspection aid, with no automatic pass threshold. Results use exact equality in binary64. It cannot check row alignment. Runtime grows quadratically with the number of models. Use `.venv/bin/python -B plateau.py --replay replay` after the full fit to repeat the leave-one-out analysis.
+
+### Did changing the activation help?
+
+We retrained from scratch on the original training pool only. We assigned 4,252 stars to fitting, 1,384 to calibration and 1,388 to the internal challenge. Each arm used the same three seeds and 10 passes. The only training change was replacing the penultimate ReLU with LeakyReLU. We also tested a fitted rescaling on each arm. All 2,051 challenge events came from the training pool of the earlier study. This is a follow-up prompted by the original failure.
+
+| Challenge scores | Per-star Brier ↓ | Average precision | Misses / 493 | False promotions / 1,558 | Review slots | Wrong auto routes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original activation | .08989 | .88511 | 83 | 81 | 557 | 24 |
+| Changed activation | .07358 | .90391 | 69 | 82 | 543 | 31 |
+| Original, rescaled | .07933 | .88511 | 55 | 111 | 560 | 24 |
+| Changed, rescaled | .07348 | .90391 | 66 | 83 | 564 | 22 |
+
+Misses and promotions use the event cutoff of 0.5. The last two columns use the original Holm review rule across whole stars. ROC AUC was .96591 vs .96949. The change in average squared probability error per star was −.01631 [−.01999, −.01223] before rescaling and −.00585 [−.00862, −.00312] after, with 5,000 paired whole-star resamples. These intervals condition on the fitted models. A better probability score came with **seven more wrong automatic decisions** before rescaling. After rescaling the revised model missed 11 more candidates at the event cutoff.
+
+**The intervention failed its declared test.** The original ensemble needed a tie of at least 5% to demonstrate a recurring problem. Its largest tie was one event, just like the modified ensemble. The per-model finding above is a reason to inspect individual members. It does not rescue the original hypothesis or show a reliable fix on another survey. The initial calibration run raised numerical warnings during matrix products. We checked equivalent dot products and scalar derivatives, and require the entire rerun to reproduce the original results exactly.
 
 ## A different decision · which labels deserve another look?
 

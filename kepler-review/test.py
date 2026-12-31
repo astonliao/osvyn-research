@@ -103,6 +103,46 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 data.fetch(folder,'shard',{'sha256':'0'*64})
 
+    def test_calibration_preserves_ties(self):
+        import followup
+        p = np.array([.01,.15,.33,.64,.64,.64,.64,.64])
+        labels = np.array([0,1,0,1,0,1,1,1])
+        w = followup.platt(p,labels)
+        after = followup.sigmoid(np.dot(followup.design(p),w))
+        self.assertGreater(w[1],0.)
+        self.assertEqual(followup.tie(after),5)
+        self.assertTrue(np.all(np.diff(after)>=0))
+
+    def test_calibration_products(self):
+        import followup
+        import warnings
+        p = np.linspace(.01,.96,2035)
+        y = (np.arange(len(p))%4==0)|(p>.4)
+        with warnings.catch_warnings():
+            warnings.simplefilter('error',RuntimeWarning)
+            w = followup.platt(p,y)
+            q = followup.sigmoid(np.dot(followup.design(p),w))
+        self.assertTrue(np.isfinite(q).all())
+        self.assertGreater(w[1],0.)
+        self.assertLess(abs(math.fsum(q-y)),1e-5)
+        logs = [math.log(t/(1.-t)) for t in p]
+        self.assertLess(abs(math.fsum(d*x for d,x in zip(q-y,logs))),1e-5)
+
+    def test_miscalibrated_fit_is_rejected(self):
+        import check_intervention as audit
+        observations = [(None,False),(None,True)]*100
+        self.assertEqual(audit.check_fit(observations,[.5]*200,0.,1.),0.)
+        with self.assertRaisesRegex(ValueError,'gradient'):
+            audit.check_fit(observations,[.5]*200,.03,1.)
+
+    def test_silent_head_reproducer(self):
+        import torch
+        features = torch.tensor([[-3.,-1.],[-1.,-2.]])
+        deactivated = torch.nn.ReLU()(features)
+        changed = torch.nn.LeakyReLU(.1)(features)
+        self.assertEqual(len(deactivated.sum(1).unique()),1)
+        self.assertEqual(len(changed.sum(1).unique()),2)
+
     def test_gate_with_no_promotions(self):
         g = route.group([(str(i),'e',.05,0) for i in range(300)])
         stats = ev.compare(g,route.calibrate(g)['policies'])

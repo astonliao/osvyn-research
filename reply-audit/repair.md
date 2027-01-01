@@ -1,0 +1,9 @@
+# Completing a recorded attack
+
+Post-test tool, designed after the all-defense evaluation. The existence of a forcing continuation for the first attack is known on all 175 held-out positions. It is still necessary to check whether **every prescribed attacking move** can stay fixed. A recorded line can end in mate after a particular response yet fail against another response to a later move.
+
+Accept a legal initial FEN and one five-ply line ending in mate. Pin each of its three attacker moves at the corresponding position history. Under the first move enumerate every legal defense. On the supplied branch the second move is fixed. Elsewhere try every legal second attack. A mating move costs one instruction. A nonmating move succeeds only when there is at least one legal defense and every defense permits immediate mate. Its cost is one plus the number of such defenses. Preserve the recorded final mate on its own branch even when several mates work. For all other final attacks select a legal mate in coordinate order.
+
+The first attack costs one. Every first-defense history requires a separate answer and these histories have no shared instruction keys. Their optimal costs therefore add. Selecting the cheapest valid option on each produces the smallest number of instructions under these rules. The result can exceed the minimum obtained by locking only the first move. This is a literal tree without transposition sharing. If no solution remains, name the blocking defense. Never rewrite a prescribed attack to report a success.
+
+Compare the supplied line, completed proof and independently computed first-move lower bound on every held-out item. Audit the three failures of learned proof search at 96 expansions. A different search may cost substantially more even when the final proof tree is small. The solver exhaustively tests alternatives and receives the first move. It cannot compete in an unaided search comparison.

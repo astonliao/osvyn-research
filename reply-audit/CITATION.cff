@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Cover every reply. Proof availability in five-ply chess puzzles"
+message: "Please cite Osvyn Research, the exact commit, Lichess and Google DeepMind ChessBench."
+authors:
+  - name: Osvyn Research
+version: 1.0.0
+license: GPL-3.0-or-later
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/reply-audit"

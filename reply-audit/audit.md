@@ -1,0 +1,9 @@
+# Checking the comparison after testing
+
+The 96-visit policy hypothesis and the prediction that solvers fail against an unrecorded defense both failed. A separate comparison of initial proof availability passed against four prespecified rivals. Three principal positions remained unproved by the learned proof-aware method at the limit. All three prescribed first attacks were quiet. No stronger claim about these attacks being unique is warranted.
+
+A code review found that the frozen proof-number control initializes an expanded node with costs (1,1) until its next visit. It then uses minimum and sum at every backup. This delayed initialization is a variant. A conventional implementation assigns the sums at expansion. Keep the original reports. Add corrected immediate initialization with each of fixed and learned priority tie breaking, and check against the same stored predictions and limits. All proofs must verify independently. Keep depth-first rivals and test for a change to the strongest comparator. This is a sensitivity analysis on already visible data.
+
+Diagnose the three missing proofs with two controls. First, hold that first move fixed at the supplied answer, and attempt the remaining proof from the original tree with the original budget minus one expansion. Count the root action scan. Apply to all main and transfer positions including successes. This uses answers and cannot compete as a player. Second, without supplying any answer, increase the same search to 384 and 1,536 expansions for each previously unsuccessful attempt. Report rescue and remaining failures. Neither changes any original score.
+
+Record whether an eight-expansion limit would produce a different choice than the 96-budget average. Examine changes from the strongest alternative even when they weaken the learned result. All diagnostic conclusions are confined to this corpus.

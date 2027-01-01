@@ -1,0 +1,119 @@
+[
+  {
+    "model": "21c3b49ef42ee5ceeed4c6cfa65e0d15b0222d9e15a865b2368c72b602973e38",
+    "rounds": [
+      {
+        "accepted_wins": 155,
+        "episodes": 512,
+        "examples": 1091,
+        "excluded": 0,
+        "visits": 35424,
+        "wins": 155
+      },
+      {
+        "accepted_wins": 168,
+        "episodes": 512,
+        "examples": 1099,
+        "excluded": 0,
+        "visits": 35680,
+        "wins": 168
+      },
+      {
+        "accepted_wins": 171,
+        "episodes": 512,
+        "examples": 1087,
+        "excluded": 0,
+        "visits": 35296,
+        "wins": 171
+      },
+      {
+        "accepted_wins": 150,
+        "episodes": 512,
+        "examples": 1071,
+        "excluded": 0,
+        "visits": 34784,
+        "wins": 150
+      }
+    ],
+    "seed": 13,
+    "trace": "2ac19fb768e3a7efa641179043ef8096c162d104d7e6e478d5bf0122bf3c9bdc"
+  },
+  {
+    "model": "7ba7f6a3aa65ffbab43526bf98c053d5466f04a361a9822cec294761ef409c25",
+    "rounds": [
+      {
+        "accepted_wins": 161,
+        "episodes": 512,
+        "examples": 1086,
+        "excluded": 0,
+        "visits": 35264,
+        "wins": 161
+      },
+      {
+        "accepted_wins": 156,
+        "episodes": 512,
+        "examples": 1085,
+        "excluded": 0,
+        "visits": 35232,
+        "wins": 156
+      },
+      {
+        "accepted_wins": 154,
+        "episodes": 512,
+        "examples": 1096,
+        "excluded": 0,
+        "visits": 35584,
+        "wins": 154
+      },
+      {
+        "accepted_wins": 175,
+        "episodes": 512,
+        "examples": 1078,
+        "excluded": 0,
+        "visits": 35008,
+        "wins": 175
+      }
+    ],
+    "seed": 59,
+    "trace": "f630d90e9b526bd2195487ad124049f14269c6b78aeab115b5f29c972e7b7b46"
+  },
+  {
+    "model": "bf210157c0c5e1355cdc83c52d9c8107e622fd57edeee4419c5487a513a0430b",
+    "rounds": [
+      {
+        "accepted_wins": 144,
+        "episodes": 512,
+        "examples": 1095,
+        "excluded": 0,
+        "visits": 35552,
+        "wins": 144
+      },
+      {
+        "accepted_wins": 164,
+        "episodes": 512,
+        "examples": 1098,
+        "excluded": 0,
+        "visits": 35648,
+        "wins": 164
+      },
+      {
+        "accepted_wins": 162,
+        "episodes": 512,
+        "examples": 1081,
+        "excluded": 0,
+        "visits": 35104,
+        "wins": 162
+      },
+      {
+        "accepted_wins": 159,
+        "episodes": 512,
+        "examples": 1091,
+        "excluded": 0,
+        "visits": 35424,
+        "wins": 159
+      }
+    ],
+    "seed": 131,
+    "trace": "aeac0ebc6ad0d2cf67fc80ab756336ece3fb7c7f500b54475ed8341698eeacf7"
+  }
+]

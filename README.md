@@ -24,6 +24,14 @@ We trained six terrain models on Curiosity images and evaluated them on 204 Oppo
 
 Our [comparison tool](terrain-review/bounds.py) calculates the widest possible score difference with both models facing the same labels. Giving them different interpretations would leave three class rankings uncertain. Using a shared interpretation settled all four on these predictions. The [study](terrain-review/README.md) includes a local viewer and a separate reconstruction of all 1,171 native annotation files. Research only, with no navigation use.
 
+## Can one move list prove a chess tactic?
+
+[Try three defenses offline](reply-audit/inspect.html) · [Complete your own line](reply-audit/) · [Check the minimum](reply-audit/repair.md)
+
+Of 140 held-out five-ply chess lines, 71 already covered every defense. Our tool added **258 missing instructions** while keeping every supplied attacking move. A second move generator verified each complete strategy. The recorded lines are valid for their original purpose.
+
+We trained three small policies through self-play. A simple heuristic tied the learned method on successful play. When the task required a complete written proof from one search, learned search covered 87.9% of attempts across 96 equally weighted limits vs 78.1% for the strongest alternative. A different method won with only eight expansions.
+
 ## Which missing finish could change the ranking?
 
 [Inspect the racing audit](lap-audit/) · [Verify a time window](lap-audit/certificate.md) · [Reproduce the controllers](lap-audit/simulation.md)

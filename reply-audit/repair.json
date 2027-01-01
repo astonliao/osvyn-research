@@ -1,0 +1,46 @@
+{
+  "main": {
+    "added": 258,
+    "cases": [
+      {
+        "bound": 49,
+        "index": 4276,
+        "instructions": 49,
+        "mates": 25
+      },
+      {
+        "bound": 33,
+        "index": 5291,
+        "instructions": 33,
+        "mates": 31
+      },
+      {
+        "bound": 63,
+        "index": 6292,
+        "instructions": 63,
+        "mates": 59
+      }
+    ],
+    "failed": [],
+    "initially_complete": 71,
+    "instructions": 678,
+    "longer": 0,
+    "verified": 140
+  },
+  "transfer": {
+    "added": 60,
+    "cases": [
+      {
+        "bound": 30,
+        "index": 2025,
+        "instructions": 30,
+        "mates": 24
+      }
+    ],
+    "failed": [],
+    "initially_complete": 14,
+    "instructions": 165,
+    "longer": 0,
+    "verified": 35
+  }
+}

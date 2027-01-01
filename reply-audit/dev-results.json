@@ -1,0 +1,1584 @@
+{
+  "main": {
+    "affected": 0,
+    "audit": false,
+    "audit_gates": {
+      "groups": false,
+      "material": false,
+      "positive": false
+    },
+    "comparisons": {
+      "hidden": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protected-control": {
+        "change": 0.016666666666666666,
+        "interval": [
+          -0.03571428571428571,
+          0.07547169811320754
+        ]
+      },
+      "protected-fixed": {
+        "change": 0.0,
+        "interval": [
+          -0.04918032786885246,
+          0.05
+        ]
+      },
+      "protected-proof": {
+        "change": 0.18333333333333332,
+        "interval": [
+          0.09523809523809523,
+          0.2833333333333333
+        ]
+      },
+      "protected-puct": {
+        "change": 0.005555555555555556,
+        "interval": [
+          0.0,
+          0.01818181818181818
+        ]
+      },
+      "reverse": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "criteria": {
+      "positive": false,
+      "regression": true,
+      "repeat": false,
+      "size": false,
+      "strong": true
+    },
+    "examples": [],
+    "groups": 50,
+    "methods": {
+      "control": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 174,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 174,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 35769,
+              "check_scans": 2867,
+              "decisions": 260,
+              "expanded": 1732,
+              "visits": 1732
+            },
+            "defenses": 118,
+            "execution": 0,
+            "hidden": 0,
+            "line": 58,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 57,
+            "refuted": 0,
+            "robust": 58,
+            "root": {
+              "actions": 25311,
+              "check_scans": 1904,
+              "decisions": 60,
+              "expanded": 1197,
+              "visits": 1197
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              }
+            ],
+            "second": 82
+          },
+          {
+            "cost": {
+              "actions": 35769,
+              "check_scans": 2867,
+              "decisions": 260,
+              "expanded": 1732,
+              "visits": 1732
+            },
+            "defenses": 118,
+            "execution": 0,
+            "hidden": 0,
+            "line": 58,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 57,
+            "refuted": 0,
+            "robust": 58,
+            "root": {
+              "actions": 25311,
+              "check_scans": 1904,
+              "decisions": 60,
+              "expanded": 1197,
+              "visits": 1197
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              }
+            ],
+            "second": 82
+          },
+          {
+            "cost": {
+              "actions": 35769,
+              "check_scans": 2867,
+              "decisions": 260,
+              "expanded": 1732,
+              "visits": 1732
+            },
+            "defenses": 118,
+            "execution": 0,
+            "hidden": 0,
+            "line": 58,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 57,
+            "refuted": 0,
+            "robust": 58,
+            "root": {
+              "actions": 25311,
+              "check_scans": 1904,
+              "decisions": 60,
+              "expanded": 1197,
+              "visits": 1197
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 40
+              }
+            ],
+            "second": 82
+          }
+        ]
+      },
+      "fixed": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 177,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 177,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 37489,
+              "check_scans": 2994,
+              "decisions": 267,
+              "expanded": 1864,
+              "visits": 12617
+            },
+            "defenses": 125,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 25237,
+              "check_scans": 1884,
+              "decisions": 60,
+              "expanded": 1250,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              }
+            ],
+            "second": 82
+          },
+          {
+            "cost": {
+              "actions": 37489,
+              "check_scans": 2994,
+              "decisions": 267,
+              "expanded": 1864,
+              "visits": 12617
+            },
+            "defenses": 125,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 25237,
+              "check_scans": 1884,
+              "decisions": 60,
+              "expanded": 1250,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              }
+            ],
+            "second": 82
+          },
+          {
+            "cost": {
+              "actions": 37489,
+              "check_scans": 2994,
+              "decisions": 267,
+              "expanded": 1864,
+              "visits": 12617
+            },
+            "defenses": 125,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 25237,
+              "check_scans": 1884,
+              "decisions": 60,
+              "expanded": 1250,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              },
+              {
+                "found": 0,
+                "queried": 24,
+                "visits": 409
+              }
+            ],
+            "second": 82
+          }
+        ]
+      },
+      "proof": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 144,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 144,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 292115,
+              "check_scans": 17762,
+              "decisions": 1671,
+              "expanded": 11320,
+              "visits": 11320
+            },
+            "defenses": 175,
+            "execution": 0,
+            "hidden": 0,
+            "line": 48,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 48,
+            "refuted": 0,
+            "robust": 48,
+            "root": {
+              "actions": 47955,
+              "check_scans": 3170,
+              "decisions": 60,
+              "expanded": 2240,
+              "visits": 2240
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              }
+            ],
+            "second": 1436
+          },
+          {
+            "cost": {
+              "actions": 292115,
+              "check_scans": 17762,
+              "decisions": 1671,
+              "expanded": 11320,
+              "visits": 11320
+            },
+            "defenses": 175,
+            "execution": 0,
+            "hidden": 0,
+            "line": 48,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 48,
+            "refuted": 0,
+            "robust": 48,
+            "root": {
+              "actions": 47955,
+              "check_scans": 3170,
+              "decisions": 60,
+              "expanded": 2240,
+              "visits": 2240
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              }
+            ],
+            "second": 1436
+          },
+          {
+            "cost": {
+              "actions": 292115,
+              "check_scans": 17762,
+              "decisions": 1671,
+              "expanded": 11320,
+              "visits": 11320
+            },
+            "defenses": 175,
+            "execution": 0,
+            "hidden": 0,
+            "line": 48,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 48,
+            "refuted": 0,
+            "robust": 48,
+            "root": {
+              "actions": 47955,
+              "check_scans": 3170,
+              "decisions": 60,
+              "expanded": 2240,
+              "visits": 2240
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              },
+              {
+                "found": 0,
+                "queried": 13,
+                "visits": 26
+              }
+            ],
+            "second": 1436
+          }
+        ]
+      },
+      "protected": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 177,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 177,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 26204,
+              "check_scans": 2308,
+              "decisions": 281,
+              "expanded": 1175,
+              "visits": 1175
+            },
+            "defenses": 101,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 59,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 13874,
+              "check_scans": 1106,
+              "decisions": 60,
+              "expanded": 679,
+              "visits": 679
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              }
+            ],
+            "second": 120
+          },
+          {
+            "cost": {
+              "actions": 26274,
+              "check_scans": 2288,
+              "decisions": 281,
+              "expanded": 1178,
+              "visits": 1178
+            },
+            "defenses": 101,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 59,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 13929,
+              "check_scans": 1089,
+              "decisions": 60,
+              "expanded": 682,
+              "visits": 682
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              }
+            ],
+            "second": 120
+          },
+          {
+            "cost": {
+              "actions": 26237,
+              "check_scans": 2281,
+              "decisions": 281,
+              "expanded": 1167,
+              "visits": 1167
+            },
+            "defenses": 101,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 59,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 13941,
+              "check_scans": 1090,
+              "decisions": 60,
+              "expanded": 671,
+              "visits": 671
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 37
+              }
+            ],
+            "second": 120
+          }
+        ]
+      },
+      "puct": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 176,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 176,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 25502,
+              "check_scans": 2123,
+              "decisions": 238,
+              "expanded": 1240,
+              "visits": 12493
+            },
+            "defenses": 101,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 15088,
+              "check_scans": 1202,
+              "decisions": 60,
+              "expanded": 771,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              }
+            ],
+            "second": 77
+          },
+          {
+            "cost": {
+              "actions": 25797,
+              "check_scans": 2096,
+              "decisions": 231,
+              "expanded": 1284,
+              "visits": 12201
+            },
+            "defenses": 94,
+            "execution": 0,
+            "hidden": 0,
+            "line": 58,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 58,
+            "root": {
+              "actions": 15265,
+              "check_scans": 1185,
+              "decisions": 60,
+              "expanded": 783,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 22,
+                "visits": 407
+              },
+              {
+                "found": 0,
+                "queried": 22,
+                "visits": 407
+              },
+              {
+                "found": 0,
+                "queried": 22,
+                "visits": 407
+              }
+            ],
+            "second": 77
+          },
+          {
+            "cost": {
+              "actions": 25620,
+              "check_scans": 2088,
+              "decisions": 238,
+              "expanded": 1243,
+              "visits": 12493
+            },
+            "defenses": 101,
+            "execution": 0,
+            "hidden": 0,
+            "line": 59,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 59,
+            "root": {
+              "actions": 15294,
+              "check_scans": 1187,
+              "decisions": 60,
+              "expanded": 772,
+              "visits": 5760
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              },
+              {
+                "found": 0,
+                "queried": 23,
+                "visits": 408
+              }
+            ],
+            "second": 77
+          }
+        ]
+      }
+    },
+    "n": 60,
+    "policy": false,
+    "prescribed": {
+      "forced": 60,
+      "multiple": 24,
+      "replies": 125
+    },
+    "seed_changes": [
+      0,
+      1,
+      0
+    ],
+    "subgroups": {
+      "black": {
+        "d": 0,
+        "delta": 0.0,
+        "n": 37
+      },
+      "checking": {
+        "d": 0,
+        "delta": 0.0,
+        "n": 58
+      },
+      "quiet": {
+        "d": 1,
+        "delta": 0.16666666666666666,
+        "n": 2
+      },
+      "white": {
+        "d": 1,
+        "delta": 0.014492753623188406,
+        "n": 23
+      }
+    }
+  },
+  "trace": "13ed68ff02cd998dd43253e2c7f1c84dcee67badf282a5b3d8ec7353522c954f",
+  "transfer": {
+    "affected": 0,
+    "audit": false,
+    "audit_gates": {
+      "groups": false,
+      "material": false,
+      "positive": false
+    },
+    "comparisons": {
+      "hidden": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protected-control": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protected-fixed": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protected-proof": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protected-puct": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "reverse": {
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "criteria": {
+      "positive": false,
+      "regression": true,
+      "repeat": false,
+      "size": false,
+      "strong": true
+    },
+    "examples": [],
+    "groups": 9,
+    "methods": {
+      "control": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 27,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 27,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 2746,
+              "check_scans": 386,
+              "decisions": 35,
+              "expanded": 195,
+              "visits": 195
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1775,
+              "check_scans": 252,
+              "decisions": 9,
+              "expanded": 139,
+              "visits": 139
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2746,
+              "check_scans": 386,
+              "decisions": 35,
+              "expanded": 195,
+              "visits": 195
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1775,
+              "check_scans": 252,
+              "decisions": 9,
+              "expanded": 139,
+              "visits": 139
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2746,
+              "check_scans": 386,
+              "decisions": 35,
+              "expanded": 195,
+              "visits": 195
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1775,
+              "check_scans": 252,
+              "decisions": 9,
+              "expanded": 139,
+              "visits": 139
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          }
+        ]
+      },
+      "fixed": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 27,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 27,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 3194,
+              "check_scans": 424,
+              "decisions": 35,
+              "expanded": 227,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2052,
+              "check_scans": 280,
+              "decisions": 9,
+              "expanded": 155,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 3194,
+              "check_scans": 424,
+              "decisions": 35,
+              "expanded": 227,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2052,
+              "check_scans": 280,
+              "decisions": 9,
+              "expanded": 155,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 3194,
+              "check_scans": 424,
+              "decisions": 35,
+              "expanded": 227,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2052,
+              "check_scans": 280,
+              "decisions": 9,
+              "expanded": 155,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          }
+        ]
+      },
+      "proof": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 27,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 27,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 3583,
+              "check_scans": 420,
+              "decisions": 35,
+              "expanded": 224,
+              "visits": 224
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2619,
+              "check_scans": 286,
+              "decisions": 9,
+              "expanded": 173,
+              "visits": 173
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 3583,
+              "check_scans": 420,
+              "decisions": 35,
+              "expanded": 224,
+              "visits": 224
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2619,
+              "check_scans": 286,
+              "decisions": 9,
+              "expanded": 173,
+              "visits": 173
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 3583,
+              "check_scans": 420,
+              "decisions": 35,
+              "expanded": 224,
+              "visits": 224
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 2619,
+              "check_scans": 286,
+              "decisions": 9,
+              "expanded": 173,
+              "visits": 173
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          }
+        ]
+      },
+      "protected": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 27,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 27,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 2153,
+              "check_scans": 289,
+              "decisions": 35,
+              "expanded": 139,
+              "visits": 139
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1187,
+              "check_scans": 155,
+              "decisions": 9,
+              "expanded": 86,
+              "visits": 86
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2212,
+              "check_scans": 296,
+              "decisions": 35,
+              "expanded": 142,
+              "visits": 142
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1232,
+              "check_scans": 162,
+              "decisions": 9,
+              "expanded": 88,
+              "visits": 88
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2117,
+              "check_scans": 273,
+              "decisions": 35,
+              "expanded": 135,
+              "visits": 135
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 9,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1163,
+              "check_scans": 147,
+              "decisions": 9,
+              "expanded": 83,
+              "visits": 83
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 9
+              }
+            ],
+            "second": 11
+          }
+        ]
+      },
+      "puct": {
+        "execution": 0,
+        "hidden": 0,
+        "line": 27,
+        "opposite": 0,
+        "refuted": 0,
+        "robust": 27,
+        "seeds": [
+          {
+            "cost": {
+              "actions": 2404,
+              "check_scans": 308,
+              "decisions": 35,
+              "expanded": 157,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1362,
+              "check_scans": 171,
+              "decisions": 9,
+              "expanded": 98,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2393,
+              "check_scans": 308,
+              "decisions": 35,
+              "expanded": 156,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1351,
+              "check_scans": 171,
+              "decisions": 9,
+              "expanded": 97,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          },
+          {
+            "cost": {
+              "actions": 2430,
+              "check_scans": 314,
+              "decisions": 35,
+              "expanded": 158,
+              "visits": 1840
+            },
+            "defenses": 15,
+            "execution": 0,
+            "hidden": 0,
+            "line": 9,
+            "lost_after_proof": 0,
+            "opposite": 0,
+            "proven_first": 0,
+            "refuted": 0,
+            "robust": 9,
+            "root": {
+              "actions": 1388,
+              "check_scans": 177,
+              "decisions": 9,
+              "expanded": 99,
+              "visits": 864
+            },
+            "sampled": [
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              },
+              {
+                "found": 0,
+                "queried": 6,
+                "visits": 102
+              }
+            ],
+            "second": 11
+          }
+        ]
+      }
+    },
+    "n": 9,
+    "policy": false,
+    "prescribed": {
+      "forced": 9,
+      "multiple": 6,
+      "replies": 15
+    },
+    "seed_changes": [
+      0,
+      0,
+      0
+    ],
+    "subgroups": {
+      "black": {
+        "d": 0,
+        "delta": 0.0,
+        "n": 5
+      },
+      "checking": {
+        "d": 0,
+        "delta": 0.0,
+        "n": 9
+      },
+      "white": {
+        "d": 0,
+        "delta": 0.0,
+        "n": 4
+      }
+    }
+  }
+}

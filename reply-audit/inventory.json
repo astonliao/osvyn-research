@@ -1,0 +1,62 @@
+{
+  "blocked": 17261,
+  "clocks": 0,
+  "groups": 2141,
+  "mate": {
+    "2": 1936,
+    "4": 1227,
+    "6": 286,
+    "8": 47,
+    "10": 7,
+    "12": 3
+  },
+  "openings": 2141,
+  "split": {
+    "dev": {
+      "digest": "c34d3a45bc7adf4946db2df895608c96670a05eab18795532931aae028387709",
+      "main": {
+        "groups": 50,
+        "positions": 60
+      },
+      "short": {
+        "groups": 0,
+        "positions": 0
+      },
+      "transfer": {
+        "groups": 9,
+        "positions": 9
+      }
+    },
+    "fit": {
+      "digest": "fd74f96645d3304f77105cf47bc80ebbd1b04004677de2b8d157484e026bba89",
+      "main": {
+        "groups": 77,
+        "positions": 86
+      },
+      "short": {
+        "groups": 577,
+        "positions": 1237
+      },
+      "transfer": {
+        "groups": 12,
+        "positions": 13
+      }
+    },
+    "test": {
+      "digest": "9ab42ae636f5c66083f2b0667e8565cc1bf07119301d900ea6b630f82931cedd",
+      "main": {
+        "groups": 112,
+        "positions": 140
+      },
+      "short": {
+        "groups": 0,
+        "positions": 0
+      },
+      "transfer": {
+        "groups": 31,
+        "positions": 35
+      }
+    }
+  },
+  "total": 10000
+}

@@ -1,0 +1,40 @@
+{
+  "main": {
+    "cases": [
+      {
+        "cost": 73,
+        "instructions": 49,
+        "row": 4276
+      },
+      {
+        "cost": 35,
+        "instructions": 33,
+        "row": 5291
+      },
+      {
+        "cost": 67,
+        "instructions": 63,
+        "row": 6292
+      }
+    ],
+    "instructions": 678,
+    "maximum": 73,
+    "minimum_total": 1003,
+    "n": 140,
+    "over96": 0
+  },
+  "transfer": {
+    "cases": [
+      {
+        "cost": 36,
+        "instructions": 30,
+        "row": 2025
+      }
+    ],
+    "instructions": 165,
+    "maximum": 36,
+    "minimum_total": 242,
+    "n": 35,
+    "over96": 0
+  }
+}

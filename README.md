@@ -1,5 +1,13 @@
 # Osvyn Research
 
+## Can a better average hide a worse terrain decision?
+
+[Check a disputed segmentation](terrain-review/limits.md) · [Repeat the cross-rover experiment](terrain-review/) · [See the native mask discrepancy](terrain-review/native.json)
+
+We trained six terrain models on Curiosity images and evaluated them on 204 Opportunity and Spirit images. Local contrast improved average Dice overlap from 0.464 to 0.568, while big-rock overlap fell from 0.098 to 0.039. **The proposed change failed.** The loss persisted even when we let each disputed pixel take any class recorded there.
+
+Our [comparison tool](terrain-review/bounds.py) calculates the widest possible score difference with both models facing the same labels. Giving them different interpretations would leave three class rankings uncertain. Using a shared interpretation settled all four on these predictions. The [study](terrain-review/README.md) includes a local viewer and a separate reconstruction of all 1,171 native annotation files. Research only, with no navigation use.
+
 ## Would your importer turn dogs into cats?
 
 [Run the offline test](label-contract/) · [595 labeled records](label-contract/probe.json) · [Check the minimum](label-contract/proof.md)

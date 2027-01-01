@@ -1,0 +1,27 @@
+{
+  "index": "4639b3c27aa03445b4ccc1870f65f2716ce251b4765cbacaf566f130236d676c",
+  "members": 2335,
+  "metadata": {
+    "dev_motions": 17,
+    "expert_distinct_motions": 89,
+    "expert_frames_sharing_motion": 171,
+    "gap": 8079184,
+    "raw_histogram": {
+      "1": 1,
+      "2": 52,
+      "3": 150,
+      "4": 1
+    },
+    "rover_sols": 40,
+    "rovers": {
+      "1": 141,
+      "2": 63
+    },
+    "shared_keys": 0,
+    "standard_expert": 322,
+    "standard_train": 16064,
+    "train_motions": 69
+  },
+  "rows": "cc42776e1ac56f2ed3a4a7fc554a73425f9b676fd1c44fb71b2d18540c2c7fd6",
+  "selected": "959405fb651a404ecee668c964dce74565288936cc1d7eab0af39c802173aa02"
+}

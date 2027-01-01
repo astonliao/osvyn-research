@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "How much does terrain agreement change a cross-rover comparison?"
+message: "Cite Osvyn Research, the release commit and the upstream data sources."
+authors:
+  - name: Osvyn Research
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/terrain-review"

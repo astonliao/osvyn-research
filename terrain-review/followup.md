@@ -1,0 +1,5 @@
+# Follow-up on the 51 unexpected pixels
+
+After the locked comparison, the strict mask had 51 sampled pixels outside both looser masks. Reconstruction disagreed on one frame only. One of the 204 frames has four raw files. Check if those facts refer to the same image, test whether accepting any three matching votes explains the difference from unanimity, and verify all 204 images at 1,024 by 1,024 using the original annotation files, before any resizing. Verify the reconstructed pixels after the exact same nearest-neighbor reduction against the cached masks. Preserve every original score and report deviations. Never infer a publisher's actual code from a match alone.
+
+For the separate big-rock regression, count false positives and misses from the locked confusion matrices. Inspect the individual seeds and a counterexample on the frame with the greatest loss of correct classifications. Recompute the change when removing the discrepant mask from the strict support only. These diagnostics cannot rescue the original failed class limit.

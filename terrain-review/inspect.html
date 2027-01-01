@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Which terrain counts? · Osvyn Research</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4vh 4vw 6vh;background:#131919;color:#f3f1e9;font:16px/1.45 system-ui,sans-serif}main{margin-top:7vh}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #435051;padding-bottom:16px}
+h1{font-size:clamp(2rem,5vw,4.2rem);line-height:1.04;font-weight:500;letter-spacing:-.05em;margin:0}
+p{max-width:69ch;color:#c4cfc9}b{font-weight:600;color:#f7e9c9}
+section{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}label{display:block;font-size:.86rem;color:#b6c1bc}
+select{font:inherit;width:100%;border-radius:6px;padding:13px 8px;background:#202927;color:white;border:1px solid #57706c;margin-top:6px}
+#tiles{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin:28px 0 14px}
+canvas{display:block;width:100%;image-rendering:pixelated;aspect-ratio:1;border-radius:5px;background:#273331}
+figure{margin:0}figcaption{margin:8px 0;color:#dae4de;font-size:.9rem}
+aside{display:flex;gap:12px;flex-wrap:wrap;color:#cedad5;font-size:.86rem}
+aside i{display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px}
+footer,code{font-size:.8rem;color:#aabbb4;overflow-wrap:anywhere}
+#figures{margin:28px 0 12px;border-top:1px solid #435051;border-bottom:1px solid #435051;padding:22px 0;display:grid;gap:1em;grid-template-columns:repeat(3,1fr)}
+strong{display:block;color:#ffe6a7;font-size:clamp(1.45rem,4vw,2.2rem);font-weight:500;font-variant-numeric:tabular-nums}
+@media(max-width:700px){section{grid-template-columns:1fr;gap:10px}#tiles{grid-template-columns:1fr 1fr;gap:10px}#figures{font-size:13px;gap:6px}main{margin-top:32px}}
+</style>
+<header><b>Osvyn Research</b><small>AI4Mars 0.6</small></header>
+<main><h1>Which terrain counts?</h1>
+<p>Change the required agreement. The rover frame and both predictions stay fixed. The reference can lose pixels, so a better score can mean an easier comparison.</p>
+<section><label>Rover and example<select id="example"></select></label>
+<label>Released agreement mask<select id="agreement"><option>Minimum one</option><option selected>Minimum two</option><option>Minimum three</option></select></label></section>
+<div id="tiles">
+<figure><canvas width="96" height="96"></canvas><figcaption>Rover frame</figcaption></figure>
+<figure><canvas width="96" height="96"></canvas><figcaption>Reference</figcaption></figure>
+<figure><canvas width="96" height="96"></canvas><figcaption>Local contrast</figcaption></figure>
+<figure><canvas width="96" height="96"></canvas><figcaption id="base">Comparison</figcaption></figure></div>
+<aside></aside>
+<div id="figures" aria-live="polite"></div>
+<code id="name"></code>
+<p id="description">Generate the local report with the reproduction command in the guide.</p>
+<p>The two Dice scores pool all 204 test frames and average the four class scores where defined. Coverage counts visible reference pixels in this one example. Dark pixels have no reference class. Predictions cover the whole frame.</p>
+<footer>Source images and labels from Swan, Ono and Atha, AI4Mars v0.6, NASA/JPL-Caltech, DOI 10.5281/zenodo.15995036, CC BY 4.0. Reduced to 96 pixels per side. Osvyn analysis. No navigation use.</footer></main>
+<script>
+const d=/*PAYLOAD*/null;
+if(d){
+const by=id=>document.getElementById(id), example=by('example'), agreement=by('agreement');
+const palette=[[191,134,93],[116,196,186],[255,213,114],[185,148,237],[41,52,53]];
+const control=d.control==='global'?'Global scaling':'Frame scaling';
+by('base').textContent=control;
+for(const c of d.cases)example.add(new Option(c.rover+' · '+c.why));
+['Soil','Bedrock','Sand','Big rock','Unlabeled'].forEach((v,i)=>{
+const label=document.createElement('span'),mark=document.createElement('i');
+mark.style.background='rgb('+palette[i]+')';label.append(mark,v);document.querySelector('aside').append(label)});
+function draw(){
+const frame=d.cases[example.selectedIndex], t=agreement.selectedIndex, ids=[0,t+1,4,5],values=d.stats[t];
+let count=0;
+document.querySelectorAll('canvas').forEach((canvas,i)=>{
+const ctx=canvas.getContext('2d'), pixels=ctx.createImageData(96,96), code=atob(frame.channels[ids[i]]);
+for(let j=0;j<code.length;j++){
+const k=code.charCodeAt(j), rgb=i===0?[k,k,k]:palette[k===255?4:k];
+if(i===1&&k!==255)count++;pixels.data.set([...rgb,255],j*4)}
+ctx.putImageData(pixels,0,0)});
+by('figures').replaceChildren();
+[['Frame coverage',(100*count/9216).toFixed(1)+'%'],['Local Dice',values[0]?.toFixed(3)??'—'],[control+' Dice',values[1]?.toFixed(3)??'—']].forEach(([text,value])=>{
+const cell=document.createElement('div'),digit=document.createElement('strong');digit.textContent=value;cell.append(digit,text);by('figures').append(cell)});
+by('name').textContent=frame.rover+' · Sol '+frame.day+' · '+frame.key;
+by('description').textContent='Examples show the largest loss and gain in correct pixel counts on minimum two, the most disputed pixels, and the largest loss of coverage. The same frame can appear twice.';
+}
+example.onchange=draw;agreement.onchange=draw;draw();
+}
+</script></html>

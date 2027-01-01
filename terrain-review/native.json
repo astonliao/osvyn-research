@@ -1,0 +1,37 @@
+{
+  "added_sample": 0,
+  "changed_sample": 51,
+  "files": 1171,
+  "frames": 204,
+  "mismatches": [
+    {
+      "counts": {
+        "alternative_min3": 0,
+        "min1": 0,
+        "min2": 0,
+        "min3": 6028,
+        "more_than_one": 6028,
+        "more_than_two": 6028
+      },
+      "files": 4,
+      "key": "2n130899732eff1100p1901l0m1"
+    }
+  ],
+  "original": {
+    "frame": 0.4970325624732347,
+    "local": 0.6028544306274062
+  },
+  "pixels": 213909504,
+  "strict_reconstruction": {
+    "frame": 0.4970580749989354,
+    "local": 0.6028903513367827
+  },
+  "totals": {
+    "alternative_min3": 0,
+    "min1": 0,
+    "min2": 0,
+    "min3": 6028,
+    "more_than_one": 6028,
+    "more_than_two": 6028
+  }
+}

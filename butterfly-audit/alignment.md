@@ -1,0 +1,13 @@
+# Why development showed no effect
+
+This is a separate pretest follow-up. In the eight development records the full-frame structural and RGB tests gave **zero** same-record runner-ups among 384 requests. Reviewing the paired thumbnails showed rulers at the right edge of numbered photographs and a horizontally recentered butterfly on white in many alternate files. A detector that ignores nuisance changes may expose relationships hidden from ordinary whole-image retrieval. A shift may also make a wrong object look more convincing.
+
+## Predictions made before running any of these four variants
+
+Keep all original weights, edits, scope withdrawals, ties, gallery records, score rules and budgets fixed. Use the original structural measure in a two-by-two experiment. Ignore either the last eight columns (ruler side) or the first eight (same-sized opposite side). Independently either preserve alignment or minimize distance over horizontal integer displacements from −4 through +4 of each reference photograph, using white outside the frame. Each crop spans seven complete 4-pixel blocks. Count every retained pixel once. Compare right versus left at the same search cost. Comparing registered to stationary involves nine times as many distance evaluations, disclose this separately.
+
+Predict all of the following on the **same** held-out probes.
+
+1. After registration and right-edge removal there will be a same-record runner-up on at least 30% of in-scope probes. Require at least ten percentage points more than each single intervention, with paired lower limits above zero. Here the single interventions are removing the right edge without search, or searching with opposite-side removal. Also report the original full-frame control.
+2. Under that registered right-edge treatment, adding the Mask views will reduce correct reviews by at least five per 100 for the file ratio, upper limit below zero. Grouping will recover at least five per 100 over that file rule with positive lower limit. Check the original stronger promotion gate against every alternative separately. Rerun the certificate prediction. This cannot rescue a failed primary test.
+3. Keep every measured arm even if another works better. Recheck top distances with independent brute force and inspect counterexamples. Report whether the effect holds on different, real photographs as a diagnostic only. Present paired 5,000 name resamples using the same method as the main study. Estimates concern this fixed set of generated changes at thumbnail scale. Removing a strip can remove other content as well. Do not attribute all changes to the physical ruler.

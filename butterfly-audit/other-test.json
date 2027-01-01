@@ -1,0 +1,2282 @@
+{
+  "grid": "0610f5e9364eae5edde93d0d47e6b3f6b0a0e32b7554ea58adfec9a89eb2ff26",
+  "names": 25,
+  "phase": "test",
+  "probes": 33,
+  "rgb": {
+    "all": {
+      "ceiling": 23,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                0,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                4,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                4,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                1,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                1,
+                1,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                0,
+                0,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                3,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                2,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 18,
+          "wrong": 6
+        },
+        "file": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                2,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 4
+        },
+        "five": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                7,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 20,
+          "wrong": 4
+        },
+        "group": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                2,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 4
+        }
+      },
+      "proof": {
+        "candidate_cuts": 1,
+        "complete_positives": 41,
+        "critical_at_best_cut": 0,
+        "disclosed": 0,
+        "distinct_pairs": 2,
+        "negative": 0,
+        "pass": true,
+        "positive": 0
+      },
+      "recovered": [],
+      "review": 33
+    },
+    "base": {
+      "ceiling": 23,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                0,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                4,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                4,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                1,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                1,
+                1,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                0,
+                0,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                3,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                2,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 18,
+          "wrong": 6
+        },
+        "file": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                2,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 4
+        },
+        "five": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                7,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 20,
+          "wrong": 4
+        },
+        "group": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                2,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                2,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                2,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                1,
+                1,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 4
+        }
+      },
+      "recovered": [],
+      "review": 33
+    },
+    "changes": {
+      "all_absolute-base_absolute": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_file-base_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_five-base_five": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_absolute": [
+        9.090909090909093,
+        0.0,
+        21.21212121212121
+      ],
+      "all_group-all_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_five": [
+        3.030303030303024,
+        -3.225806451612904,
+        9.677419354838712
+      ],
+      "all_group-base_group": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false
+  },
+  "structure": {
+    "all": {
+      "ceiling": 29,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                1,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                2,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                4,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                0,
+                0,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                7,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                0,
+                0,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 22,
+          "wrong": 3
+        },
+        "file": {
+          "absent": 10,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                5,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 2
+        },
+        "five": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                0,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                1,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                4,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                1,
+                1
+              ]
+            }
+          },
+          "correct": 22,
+          "wrong": 2
+        },
+        "group": {
+          "absent": 10,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                5,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 2
+        }
+      },
+      "proof": {
+        "candidate_cuts": 1,
+        "complete_positives": 41,
+        "critical_at_best_cut": 0,
+        "disclosed": 0,
+        "distinct_pairs": 0,
+        "negative": 0,
+        "pass": false,
+        "positive": 0
+      },
+      "recovered": [],
+      "review": 33
+    },
+    "base": {
+      "ceiling": 29,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 8,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                1,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                1,
+                1
+              ],
+              "Colias eurytheme": [
+                2,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                4,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                0,
+                0,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                7,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                0,
+                0,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 22,
+          "wrong": 3
+        },
+        "file": {
+          "absent": 10,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                5,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 2
+        },
+        "five": {
+          "absent": 9,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                0,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                1,
+                1,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                4,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                6,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                1,
+                1
+              ]
+            }
+          },
+          "correct": 22,
+          "wrong": 2
+        },
+        "group": {
+          "absent": 10,
+          "by": {
+            "scientific": {
+              "Agrias claudina": [
+                0,
+                0,
+                1
+              ],
+              "Agrias narcissus": [
+                0,
+                1,
+                1
+              ],
+              "Asterocampa celtis": [
+                1,
+                1,
+                1
+              ],
+              "Boloria bellona": [
+                1,
+                1,
+                2
+              ],
+              "Caligo atreus": [
+                1,
+                2,
+                1
+              ],
+              "Colias eurytheme": [
+                0,
+                2,
+                2
+              ],
+              "Danaus plexippus": [
+                1,
+                2,
+                2
+              ],
+              "Erynnis horatius": [
+                1,
+                1,
+                1
+              ],
+              "Erynnis juvenalis": [
+                1,
+                1,
+                1
+              ],
+              "Heliconius charithonia": [
+                1,
+                2,
+                1
+              ],
+              "Limenitis archippus": [
+                1,
+                1,
+                1
+              ],
+              "Limenitis arthemis": [
+                2,
+                4,
+                2
+              ],
+              "Lycaena hyllus": [
+                0,
+                0,
+                1
+              ],
+              "Lycaena phlaeas": [
+                1,
+                1,
+                1
+              ],
+              "Morpho didius": [
+                0,
+                0,
+                1
+              ],
+              "Papilio cresphontes": [
+                0,
+                0,
+                1
+              ],
+              "Papilio polyxenes": [
+                3,
+                5,
+                4
+              ],
+              "Poanes viator": [
+                0,
+                0,
+                1
+              ],
+              "Polygonia comma": [
+                2,
+                2,
+                2
+              ],
+              "Speyeria adiaste clemencei": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria atlantis": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria cybele": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria nokomis coerulescens": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa atalanta": [
+                1,
+                1,
+                1
+              ],
+              "Vanessa cardui": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          "correct": 21,
+          "wrong": 2
+        }
+      },
+      "recovered": [],
+      "review": 33
+    },
+    "changes": {
+      "all_absolute-base_absolute": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_file-base_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_five-base_five": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_absolute": [
+        -3.030303030303024,
+        -20.0,
+        13.15789473684211
+      ],
+      "all_group-all_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_five": [
+        -3.030303030303024,
+        -21.42857142857143,
+        2.857142857142861
+      ],
+      "all_group-base_group": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false
+  }
+}

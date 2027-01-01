@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "When a second photograph hides the source"
+message: "Cite Osvyn Research, the exact commit and Smithsonian Open Access."
+authors:
+  - name: Osvyn Research
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/butterfly-audit"

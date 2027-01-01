@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butterfly source review · Osvyn Research</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:26px 4%;max-width:1150px;color:#172c29;background:#f5f6f1;font:16px/1.45 system-ui,sans-serif}
+header{color:#056456;letter-spacing:.12em;text-transform:uppercase;font-size:.78em;font-weight:bold}
+h1{font:normal clamp(2rem,5vw,3.5rem)/1.04 Georgia,serif;margin:.55em 0}p{max-width:74ch}
+button,select{font:inherit;border-radius:4px;padding:.5em .7em;border:1px solid #36574a;color:inherit;background:white;max-width:100%}
+button{background:#144e40;color:white;cursor:pointer}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}label{width:100%}
+section{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}article{min-width:0;font-size:.88rem}article b{display:block}
+img{display:block;image-rendering:pixelated;width:100%;margin:5px 0;border:1px solid #ccd6cd}
+table{width:100%;max-width:750px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;border-bottom:1px solid #a9bdae;padding:.55em .2em}th{font-size:.86em}
+details{margin-top:1.5em}summary{cursor:pointer}#status{color:#184e44;font-weight:600}
+@media(max-width:650px){section{grid-template-columns:repeat(2,1fr)}td{font-size:.89rem}article{font-size:.82rem}}
+</style></head><body>
+<header>Osvyn Research / Image provenance</header>
+<h1>Where did this butterfly come from?</h1>
+<p>These probes start from a known photograph and pass through a trained diffusion model. Compare the edit with its real source and the three closest available files. Every method has the same number of review slots.</p>
+<nav><label for="category">Inspect the first eight or fewer cases per outcome</label>
+<select id="category"></select><button id="prev">Previous</button><button id="next">Next</button><span id="index"></span></nav>
+<p role="status" id="status"></p>
+<section id="cards"></section>
+<p id="explain"></p>
+<table><thead><tr><th>Rule</th><th>Score</th><th>Review?</th></tr></thead><tbody id="rules"></tbody></table>
+<p id="budget"></p>
+<details><summary>See all 64 unconditional generations</summary>
+<p>Two models generated these low-resolution samples directly from noise. These have no known source assignment. Similarity alone cannot establish copying.</p>
+<img id="noise" alt="Two sets of 32 butterfly samples generated from noise"></details>
+<p>Osvyn Research · Smithsonian National Museum of Natural History, Education Collections · CC0 images, reduced to 36 × 24 for this test. Images enlarged to show the pixels used.</p>
+<script>
+const data=DATA_HERE
+const el=id=>document.getElementById(id)
+let pos=0
+for(const k of Object.keys(data.cases)){el('category').add(new Option(k,k))}
+const names=['Nearest distance','Nearest / second file','Nearest / next five mean','Nearest / other record']
+const titles=['Diffusion edit','Known source','Nearest','Second','Third']
+const uri=s=>'data:image/png;base64,'+s
+function show(step){
+ const group=data.cases[el('category').value]
+ pos=(pos+step+group.length)%group.length
+ const r=group[pos]
+ el('index').textContent=(pos+1)+' of '+group.length+' · row '+r.row
+ el('status').textContent=r.scope?(r.hit?'Nearest file identifies the source.':'The source was available, but another record ranked closer.'):'The true source was withheld. Every suggested link is false.'
+ el('cards').replaceChildren()
+ const cards=[['Probe',String(r.row>>1),'No source ID given to ranking',r.probe],...r.files]
+ cards.forEach(([id,type,name,blob],i)=>{
+  const a=document.createElement('article'),title=document.createElement('b'),im=new Image(),cap=document.createElement('span')
+  title.textContent=titles[i]
+  im.src=uri(blob)
+  im.alt=titles[i]+' '+id+' '+type
+  cap.textContent=id+' · '+type+' · '+name+(i>=2?' · '+r.dist[i-2].toFixed(3):'')
+  a.append(title,im,cap)
+  el('cards').append(a)
+ })
+ el('explain').textContent=r.link?'The two closest files share one record. Grouping uses the third distance as the denominator.':'The two closest files come from different records. The two ratios agree here. Their positions in the full queue can still differ.'
+ el('rules').replaceChildren()
+ names.forEach((name,i)=>{
+  const row=el('rules').insertRow()
+  for(const text of [name,r.score[i].toFixed(4),r.selected[i]?'Yes':'No'])row.insertCell().textContent=text
+ })
+ el('budget').textContent='Each rule gets '+data.reviews+' reviews among '+(2*data.reviews)+' requests. Lower scores go first. Before adding alternate files the two-file rule '+(r.old[1]?'selected':'skipped')+' this request.'
+}
+el('prev').onclick=()=>show(-1)
+el('next').onclick=()=>show(1)
+el('category').onchange=()=>{pos=0;show(0)}
+el('noise').src=uri(data.noise)
+show(0)
+</script></body></html>

@@ -1,0 +1,682 @@
+{
+  "grid": "78d462bd2fba792445070bf5bf04239e818194dfbbc2dae7208257ef7428d031",
+  "names": 5,
+  "phase": "dev",
+  "probes": 8,
+  "rgb": {
+    "all": {
+      "ceiling": 6,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                0,
+                0,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                4,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 4,
+          "wrong": 2
+        },
+        "file": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 5,
+          "wrong": 0
+        },
+        "five": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                0,
+                0,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                4,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 4,
+          "wrong": 1
+        },
+        "group": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 5,
+          "wrong": 0
+        }
+      },
+      "proof": {
+        "candidate_cuts": 1,
+        "complete_positives": 8,
+        "critical_at_best_cut": 0,
+        "disclosed": 0,
+        "distinct_pairs": 0,
+        "negative": 0,
+        "pass": false,
+        "positive": 0
+      },
+      "recovered": [],
+      "review": 8
+    },
+    "base": {
+      "ceiling": 6,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                0,
+                0,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                4,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 4,
+          "wrong": 2
+        },
+        "file": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 5,
+          "wrong": 0
+        },
+        "five": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                0,
+                0,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                4,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 4,
+          "wrong": 1
+        },
+        "group": {
+          "absent": 3,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                2,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 5,
+          "wrong": 0
+        }
+      },
+      "recovered": [],
+      "review": 8
+    },
+    "changes": {
+      "all_absolute-base_absolute": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_file-base_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_five-base_five": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_absolute": [
+        12.5,
+        -25.0,
+        40.0
+      ],
+      "all_group-all_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_five": [
+        12.5,
+        -25.0,
+        33.33333333333333
+      ],
+      "all_group-base_group": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false
+  },
+  "structure": {
+    "all": {
+      "ceiling": 8,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 1,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                1,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                1,
+                2
+              ]
+            }
+          },
+          "correct": 7,
+          "wrong": 0
+        },
+        "file": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 6,
+          "wrong": 0
+        },
+        "five": {
+          "absent": 1,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                1,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 7,
+          "wrong": 0
+        },
+        "group": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 6,
+          "wrong": 0
+        }
+      },
+      "proof": {
+        "candidate_cuts": 1,
+        "complete_positives": 8,
+        "critical_at_best_cut": 0,
+        "disclosed": 0,
+        "distinct_pairs": 0,
+        "negative": 0,
+        "pass": false,
+        "positive": 0
+      },
+      "recovered": [],
+      "review": 8
+    },
+    "base": {
+      "ceiling": 8,
+      "lost": [],
+      "methods": {
+        "absolute": {
+          "absent": 1,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                1,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                1,
+                1,
+                1
+              ],
+              "Speyeria diana": [
+                1,
+                1,
+                2
+              ]
+            }
+          },
+          "correct": 7,
+          "wrong": 0
+        },
+        "file": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 6,
+          "wrong": 0
+        },
+        "five": {
+          "absent": 1,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                1,
+                2,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                2,
+                2
+              ]
+            }
+          },
+          "correct": 7,
+          "wrong": 0
+        },
+        "group": {
+          "absent": 2,
+          "by": {
+            "scientific": {
+              "Agraulis vanillae": [
+                1,
+                1,
+                1
+              ],
+              "Cercyonis pegala": [
+                0,
+                1,
+                1
+              ],
+              "Colias philodice": [
+                3,
+                3,
+                3
+              ],
+              "Papilio palamedes": [
+                0,
+                0,
+                1
+              ],
+              "Speyeria diana": [
+                2,
+                3,
+                2
+              ]
+            }
+          },
+          "correct": 6,
+          "wrong": 0
+        }
+      },
+      "recovered": [],
+      "review": 8
+    },
+    "changes": {
+      "all_absolute-base_absolute": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_file-base_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_five-base_five": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_absolute": [
+        -12.5,
+        -30.0,
+        0.0
+      ],
+      "all_group-all_file": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_group-all_five": [
+        -12.5,
+        -30.083333333333304,
+        0.0
+      ],
+      "all_group-base_group": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false
+  }
+}

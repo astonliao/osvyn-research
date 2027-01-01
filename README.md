@@ -16,6 +16,14 @@ We trained six terrain models on Curiosity images and evaluated them on 204 Oppo
 
 Our [comparison tool](terrain-review/bounds.py) calculates the widest possible score difference with both models facing the same labels. Giving them different interpretations would leave three class rankings uncertain. Using a shared interpretation settled all four on these predictions. The [study](terrain-review/README.md) includes a local viewer and a separate reconstruction of all 1,171 native annotation files. Research only, with no navigation use.
 
+## Can a second photograph hide the first?
+
+[Verify a review list](butterfly-audit/certificate.md) · [Reproduce two diffusion models and the source audit](butterfly-audit/)
+
+We generated 792 controlled edits of held-out Smithsonian images. With the original full images, adding 41 alternate files left 547 correct reviews unchanged. After excluding one edge and allowing small shifts, the same gallery change reduced correct reviews from **507 to 378**. Grouping files by specimen recovered 504. A simpler five-neighbor rule reached 502. The lesson is to test the interaction between alignment and alternate files. Known-source edits cannot establish memorization.
+
+Osvyn's verifier checked the exact grouped list with 35 trusted pair statements among 122 potential comparisons. Publishing the complete list of 41 matches is a strong alternative if the auditor can trust completeness.
+
 ## Would your importer turn dogs into cats?
 
 [Run the offline test](label-contract/) · [595 labeled records](label-contract/probe.json) · [Check the minimum](label-contract/proof.md)

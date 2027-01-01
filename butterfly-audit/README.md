@@ -60,3 +60,7 @@ python3 -m venv .venv
 Open `result/inspect.html` for the original comparison and `result/registered.html` for the follow-up. Both work offline. Reuse the verified cache with `--offline` and a new output directory. That mode skips the live rights check. For a tiny example without training or downloads follow [the certificate guide](certificate.md).
 
 The command retrains both networks, regenerates the samples, checks all 16 main rankings and separately reconstructs 192 complete distance rows per partition, then compares all reports exactly. Inspect [fit](fit.json), [development](dev.json), [reserved](test.json), [real photographs](other-test.json), [registration](alignment-test.json), [frozen measures](design.md) and [limitations on the population](sources.md). In full reports a subgroup triple gives correct reviewed, total reviewed and positive opportunities. Differences are percentage points with lower and upper limits. [MIT](LICENSE) applies to the original code.
+
+### Reader correction
+
+The first public online replay stopped on shard 45 because two media entries outside the selected families had external identifiers and no local media name. The corrected reader filters unrelated families before interpreting their media. It still requires every selected ID, CC0 declaration and pinned byte digest. No model, population, comparison or reported score changed. Use this revision for downloads.

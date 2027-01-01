@@ -86,6 +86,10 @@ def confirm():
                 fields = x['indexedStructured']
                 if 'Lepidoptera' not in fields.get('tax_order',[]):
                     continue
+                # Unrelated families can have external media without a local ID.
+                family = fields.get('tax_family',[])
+                if len(family)!=1 or family[0] not in FAMILIES:
+                    continue
                 d = x['descriptiveNonRepeating']
                 usnm = [v['content'] for v in x['freetext'].get('identifier',[]) if v.get('label')=='USNM Number']
                 for m in d.get('online_media',{}).get('media',[]):

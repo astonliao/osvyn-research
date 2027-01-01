@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Preserving false-positive budgets across candidate score exports"
+message: "Cite Osvyn Research, the exact commit and the LUNA16 challenge and TCIA LIDC-IDRI data."
+authors:
+  - name: Osvyn Research
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/nodule-review"

@@ -1,0 +1,81 @@
+{
+  "assignments": "c840fc6f97bb6c0ae9ffc9b87c18ba2ed8193daa00c08c68e46362699ea02677",
+  "carried": 0,
+  "dev": {
+    "candidates": 30433,
+    "patients": 32,
+    "scans": 32
+  },
+  "fit": {
+    "candidates": 119714,
+    "patients": 146,
+    "scans": 146
+  },
+  "held": {
+    "candidates": 150408,
+    "patients": 178,
+    "scans": 178
+  },
+  "patients": 356,
+  "planes": {
+    "0": {
+      "candidates": 79135,
+      "images": 89,
+      "outside": 0,
+      "padded": [
+        42,
+        472,
+        510
+      ],
+      "receipt": "ac19adb7e6ad8a0f62c7500f26834a65e11d8b694c9087f46d48e32c87c897f0",
+      "reflected": 0,
+      "sha256": "1a4017bd97b3af05b962f32c7eed0c8dff5471471ba4234c9a486d57fffaf139",
+      "size": 6811924508
+    },
+    "1": {
+      "candidates": 71012,
+      "images": 89,
+      "outside": 0,
+      "padded": [
+        2,
+        2068,
+        2198
+      ],
+      "receipt": "01596ec628946e4e1bf5f936cea072b0a0a62e17c2a2b2c03e6b4f8ed7d555d1",
+      "reflected": 2,
+      "sha256": "9af1b985ace9aa81b150d597fa56246786783d5a78b0016036f4e8b63776988a",
+      "size": 6334778552
+    },
+    "2": {
+      "candidates": 74458,
+      "images": 89,
+      "outside": 0,
+      "padded": [
+        52,
+        936,
+        915
+      ],
+      "receipt": "ac19b88cc37245f0d723c846312adc326817a9ee791dc9bc1a614067c55e4c85",
+      "reflected": 4,
+      "sha256": "fd0b3da2fbf31c2c4e80a15384984ce1ce110baf8aaa17740bdc56ae33be4001",
+      "size": 7257937108
+    },
+    "3": {
+      "candidates": 75950,
+      "images": 89,
+      "outside": 0,
+      "padded": [
+        8,
+        300,
+        269
+      ],
+      "receipt": "6e4e185421125806bbab73f26503692b5fc2e434a204e291231d5da4fa70e822",
+      "reflected": 4,
+      "sha256": "584d366ffeeca2cf086aa16e8bac5e8e3575ae807e3a051c93a836ebe0a31fba",
+      "size": 6896620114
+    }
+  },
+  "scans": 356,
+  "total": 27301260282,
+  "unique_volumes": 356
+}

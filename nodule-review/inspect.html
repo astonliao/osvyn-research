@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CT decision audit · Osvyn Research</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px max(5vw,16px);max-width:1000px;background:#f6f6ef;color:#122d33;font:17px/1.45 system-ui}header{font-weight:620;font-size:14px;border-bottom:2px solid;padding-bottom:14px;letter-spacing:.04em}
+h1,h2{font:normal clamp(36px,5vw,60px)/1.07 Georgia;margin:35px 0 15px;letter-spacing:-.03em}h2{font-size:32px}p{max-width:64ch}
+form{display:flex;gap:18px;flex-wrap:wrap;margin:30px 0}label{display:grid;gap:9px;font-weight:600;font-size:15px}
+select,input{display:block;min-height:40px;font:inherit;accent-color:#006354}select{color:#15363f;background:white;border:1px solid #89a19c;padding:6px 12px;border-radius:4px}
+article{border-top:1px solid #c4cac3;padding:16px 0}b{font-variant-numeric:tabular-nums}strong{font-size:24px}small{color:#475958;display:block;margin:6px 0}
+.track{margin-top:8px;height:14px;background:#dde2db}.bar{height:100%;background:#42677a}article:first-child .bar{background:#00755f}
+aside{background:#e2ece6;border-left:4px solid #006354;padding:18px;margin:12px 0 32px}section{border-top:2px solid;margin-top:36px}
+#lead{font-size:21px}footer{font-size:14px;margin:32px 0}input{width:100%;cursor:pointer}option{font-size:16px}
+</style>
+<header>OSVYN RESEARCH &nbsp; / &nbsp; LUNA16</header>
+<h1>How many marks get through?</h1>
+<p>Three ways to sample the same CT candidates. Each filter faced the same 247 reference nodules on 178 held-out scans. Adjust the false-mark budget or round the scores and see which findings change.</p>
+<form><label>False marks per scan<select id="rate"></select></label>
+<label>Saved score<select id="format"><option>Full precision</option><option>3 decimals</option><option>2 decimals</option><option>1 decimal</option><option>Whole number</option><option>Cap first, then 2 decimals</option></select></label></form>
+<div id="bars" aria-live="polite"></div>
+<aside id="note"></aside>
+<section><h2>How fragile is the lead?</h2>
+<p>Exploratory stress test. Return to full precision and a budget of one false mark per scan. Remove the same scans from both methods and choose each cutoff again. The search finds the smallest lead possible for each number of removals.</p>
+<label>Scans removed <output id="num"></output><input type="range" min="0" value="0" id="k"></label>
+<aside aria-live="polite"><b id="lead"></b><p id="case"></p><div id="gate"></div></aside>
+<small>The margin and three-point tests can have different worst sets. This deliberate selection measures sensitivity to missing records. It cannot estimate the probability that records go missing.</small></section>
+<footer>Source · LUNA16 and LIDC-IDRI. Aggregate research only. No diagnosis or use in care. All calculations are local.</footer>
+<script>
+const data={"table":{"sphere":[{"hit":[82,94,112,125,144,161,177],"fp":[22,44,89,178,356,712,1424],"kept":17800},{"hit":[82,94,111,125,144,161,177],"fp":[22,44,89,177,356,712,1422],"kept":17482},{"hit":[82,93,111,124,143,161,177],"fp":[20,42,89,173,340,698,1382],"kept":15092},{"hit":[58,87,109,124,137,156,172],"fp":[10,35,70,154,304,563,1235],"kept":9219},{"hit":[0,0,0,0,127,127,127],"fp":[0,0,0,0,218,218,218],"kept":431},{"hit":[82,93,111,124,143,161,177],"fp":[20,42,89,173,340,698,1382],"kept":17800}],"multiview":[{"hit":[66,75,85,108,122,143,157],"fp":[22,44,89,178,356,712,1424],"kept":17800},{"hit":[65,75,84,108,122,143,157],"fp":[22,43,89,178,354,711,1421],"kept":17525},{"hit":[64,74,83,107,122,139,157],"fp":[22,40,82,174,338,680,1397],"kept":15495},{"hit":[46,70,83,108,108,123,144],"fp":[7,29,89,178,178,374,752],"kept":9850},{"hit":[0,0,0,0,121,121,121],"fp":[0,0,0,0,264,264,264],"kept":457},{"hit":[64,74,83,107,122,139,157],"fp":[22,40,82,174,338,680,1397],"kept":17800}],"axial":[{"hit":[37,45,57,69,84,107,131],"fp":[22,44,89,178,356,712,1424],"kept":17800},{"hit":[37,45,57,69,84,107,131],"fp":[22,43,89,177,355,708,1415],"kept":17590},{"hit":[37,44,56,69,82,107,131],"fp":[21,43,85,171,342,697,1370],"kept":16371},{"hit":[15,37,37,60,76,99,123],"fp":[2,28,28,109,247,558,1142],"kept":10047},{"hit":[0,0,0,0,0,85,85],"fp":[0,0,0,0,0,378,378],"kept":503},{"hit":[37,44,56,69,82,107,131],"fp":[21,43,85,171,342,697,1370],"kept":17800}]},"rows":[{"lead":{"example":{"multiview":108,"references":247,"sphere":125},"minimum":17},"removed":0,"target":{"example":{"multiview":108,"references":247,"sphere":125},"minimum":959}},{"lead":{"example":{"multiview":107,"references":244,"sphere":122},"minimum":15},"removed":1,"target":{"example":{"multiview":109,"references":246,"sphere":124},"minimum":762}},{"lead":{"example":{"multiview":107,"references":239,"sphere":120},"minimum":13},"removed":2,"target":{"example":{"multiview":109,"references":241,"sphere":122},"minimum":577}},{"lead":{"example":{"multiview":106,"references":234,"sphere":117},"minimum":11},"removed":3,"target":{"example":{"multiview":106,"references":235,"sphere":117},"minimum":395}},{"lead":{"example":{"multiview":110,"references":236,"sphere":120},"minimum":10},"removed":4,"target":{"example":{"multiview":110,"references":236,"sphere":120},"minimum":292}},{"lead":{"example":{"multiview":110,"references":234,"sphere":119},"minimum":9},"removed":5,"target":{"example":{"multiview":107,"references":236,"sphere":116},"minimum":192}},{"lead":{"example":{"multiview":101,"references":223,"sphere":109},"minimum":8},"removed":6,"target":{"example":{"multiview":110,"references":235,"sphere":118},"minimum":95}},{"lead":{"example":{"multiview":107,"references":227,"sphere":113},"minimum":6},"removed":7,"target":{"example":{"multiview":111,"references":233,"sphere":117},"minimum":-99}},{"lead":{"example":{"multiview":105,"references":223,"sphere":110},"minimum":5},"removed":8,"target":{"example":{"multiview":111,"references":232,"sphere":116},"minimum":-196}},{"lead":{"example":{"multiview":103,"references":218,"sphere":107},"minimum":4},"removed":9,"target":{"example":{"multiview":111,"references":231,"sphere":115},"minimum":-293}},{"lead":{"example":{"multiview":106,"references":221,"sphere":108},"minimum":2},"removed":10,"target":{"example":{"multiview":108,"references":224,"sphere":110},"minimum":-472}},{"lead":{"example":{"multiview":106,"references":220,"sphere":107},"minimum":1},"removed":11,"target":{"example":{"multiview":106,"references":221,"sphere":107},"minimum":-563}},{"lead":{"example":{"multiview":103,"references":212,"sphere":103},"minimum":0},"removed":12,"target":{"example":{"multiview":106,"references":217,"sphere":106},"minimum":-651}}],"rates":[0.125,0.25,0.5,1.0,2.0,4.0,8.0]},el=id=>document.getElementById(id)
+data.rates.forEach(r=>el('rate').add(new Option(String(r),String(r))))
+el('rate').selectedIndex=3
+function show(){
+ const j=el('rate').selectedIndex, f=el('format').selectedIndex
+ let html='',diff=[]
+ for(const [key,name] of [['sphere','Spherical'],['multiview','Three planes'],['axial','Axial']]){
+  const a=data.table[key][f], n=a.hit[j]
+  diff.push(n)
+  html+='<article><b>'+name+'</b> &nbsp; <strong>'+n+'</strong> / 247 · '+(100*n/247).toFixed(1)+'%'+
+   '<div class="track"><div class="bar" style="width:'+100*n/247+'%"></div></div><small>'+a.fp[j]+' false marks · '+a.kept+' marks after the per-scan cap</small></article>'
+ }
+ el('bars').innerHTML=html
+ el('note').textContent='Spherical minus three planes is '+(diff[0]-diff[1])+' hits. The budget allows up to '+Math.floor(data.rates[j]*178)+' false marks. Scores tied at a boundary stay together. Rounding can empty slots at the cap or leave some of the budget unused.'
+}
+function stress(){
+ const x=data.rows[+el('k').value], v=x.lead.example
+ el('num').textContent=x.removed+' of 178'
+ el('lead').textContent='Worst lead in hits · '+x.lead.minimum
+ el('case').textContent='One verified example gives '+v.sphere+' spherical hits and '+v.multiview+' three-plane hits on '+v.references+' remaining reference nodules.'
+ el('gate').textContent=x.target.minimum>=0?'Every such removal preserves the three-point gain.':'Some removal of this size breaks the three-point gain.'
+}
+el('k').max=data.rows.length-1
+el('k').oninput=stress
+el('rate').onchange=el('format').onchange=show
+show()
+stress()
+</script></html>

@@ -1,5 +1,13 @@
 # Osvyn Research
 
+## How many missing scans could erase a model’s lead?
+
+[Check a score export](nodule-review/export.md) · [Inspect the experiment](nodule-review/) · [Test your own comparison](nodule-review/robustness.md)
+
+We changed where a filter samples a CT volume and held the number of samples and model budget fixed. On 178 unseen scans a spherical filter found **125 of 247 reference nodules compared with 108** for the stronger control. Both produced 178 false marks. The filter also missed 12 references the control found.
+
+Then we asked how much that lead depends on individual records. Our exact search removes the same scans from both methods and chooses both cutoffs again. Any 11 removals preserve a lead. A particular set of 12 gives a tie. The [offline viewer](nodule-review/inspect.html) shows the entire removal curve. This is an internal LUNA16 benchmark on supplied candidate locations, for research only. It has no clinical use.
+
 ## How much can a near copy change a test score?
 
 [Fix a split](mri-review/split.md) · [Inspect the MRI experiment](mri-review/) · [Verify a model comparison](mri-review/guide.md)

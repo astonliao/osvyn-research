@@ -1,0 +1,2 @@
+# Exact environment CPython 3.9.6 and Apple clang 21.0.0 on arm64 macOS
+numpy==2.0.2

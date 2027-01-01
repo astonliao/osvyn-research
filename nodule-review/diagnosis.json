@@ -1,0 +1,284 @@
+{
+  "after_cap": 219,
+  "arms": 3,
+  "blend": {
+    "added": 10,
+    "additional_misses": 4,
+    "hit": [
+      91,
+      101,
+      115,
+      131,
+      146,
+      167,
+      178
+    ],
+    "restored": 8
+  },
+  "deletions": [
+    {
+      "lead": {
+        "example": {
+          "multiview": 108,
+          "references": 247,
+          "sphere": 125
+        },
+        "minimum": 17
+      },
+      "removed": 0,
+      "target": {
+        "example": {
+          "multiview": 108,
+          "references": 247,
+          "sphere": 125
+        },
+        "minimum": 959
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 107,
+          "references": 244,
+          "sphere": 122
+        },
+        "minimum": 15
+      },
+      "removed": 1,
+      "target": {
+        "example": {
+          "multiview": 109,
+          "references": 246,
+          "sphere": 124
+        },
+        "minimum": 762
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 107,
+          "references": 239,
+          "sphere": 120
+        },
+        "minimum": 13
+      },
+      "removed": 2,
+      "target": {
+        "example": {
+          "multiview": 109,
+          "references": 241,
+          "sphere": 122
+        },
+        "minimum": 577
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 106,
+          "references": 234,
+          "sphere": 117
+        },
+        "minimum": 11
+      },
+      "removed": 3,
+      "target": {
+        "example": {
+          "multiview": 106,
+          "references": 235,
+          "sphere": 117
+        },
+        "minimum": 395
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 110,
+          "references": 236,
+          "sphere": 120
+        },
+        "minimum": 10
+      },
+      "removed": 4,
+      "target": {
+        "example": {
+          "multiview": 110,
+          "references": 236,
+          "sphere": 120
+        },
+        "minimum": 292
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 110,
+          "references": 234,
+          "sphere": 119
+        },
+        "minimum": 9
+      },
+      "removed": 5,
+      "target": {
+        "example": {
+          "multiview": 107,
+          "references": 236,
+          "sphere": 116
+        },
+        "minimum": 192
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 101,
+          "references": 223,
+          "sphere": 109
+        },
+        "minimum": 8
+      },
+      "removed": 6,
+      "target": {
+        "example": {
+          "multiview": 110,
+          "references": 235,
+          "sphere": 118
+        },
+        "minimum": 95
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 107,
+          "references": 227,
+          "sphere": 113
+        },
+        "minimum": 6
+      },
+      "removed": 7,
+      "target": {
+        "example": {
+          "multiview": 111,
+          "references": 233,
+          "sphere": 117
+        },
+        "minimum": -99
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 105,
+          "references": 223,
+          "sphere": 110
+        },
+        "minimum": 5
+      },
+      "removed": 8,
+      "target": {
+        "example": {
+          "multiview": 111,
+          "references": 232,
+          "sphere": 116
+        },
+        "minimum": -196
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 103,
+          "references": 218,
+          "sphere": 107
+        },
+        "minimum": 4
+      },
+      "removed": 9,
+      "target": {
+        "example": {
+          "multiview": 111,
+          "references": 231,
+          "sphere": 115
+        },
+        "minimum": -293
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 106,
+          "references": 221,
+          "sphere": 108
+        },
+        "minimum": 2
+      },
+      "removed": 10,
+      "target": {
+        "example": {
+          "multiview": 108,
+          "references": 224,
+          "sphere": 110
+        },
+        "minimum": -472
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 106,
+          "references": 220,
+          "sphere": 107
+        },
+        "minimum": 1
+      },
+      "removed": 11,
+      "target": {
+        "example": {
+          "multiview": 106,
+          "references": 221,
+          "sphere": 107
+        },
+        "minimum": -563
+      }
+    },
+    {
+      "lead": {
+        "example": {
+          "multiview": 103,
+          "references": 212,
+          "sphere": 103
+        },
+        "minimum": 0
+      },
+      "removed": 12,
+      "target": {
+        "example": {
+          "multiview": 106,
+          "references": 217,
+          "sphere": 106
+        },
+        "minimum": -651
+      }
+    }
+  ],
+  "draws": 5000,
+  "loss": {
+    "below_budget": 12,
+    "missing_candidate": 0,
+    "recovered": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      8,
+      10
+    ],
+    "strict_cap": 0
+  },
+  "reachable": 243,
+  "scans": 178
+}

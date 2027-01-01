@@ -1,0 +1,27 @@
+{
+  "illustration": {
+    "alternate_false": 548420,
+    "available": 551065,
+    "capped_alternate_false": 88084,
+    "capped_detections": 244,
+    "capped_false": 87140,
+    "detected": 1120,
+    "eligible": 88606,
+    "false": 543159,
+    "ignored": 6555,
+    "multi_reference": 0,
+    "positive_centers": 1351,
+    "references": 1186
+  },
+  "people": 887,
+  "scans": 888,
+  "v2": {
+    "available": 754975,
+    "detected": 1166,
+    "label_discrepancies": 0,
+    "labeled": 1557,
+    "multi_reference": 0,
+    "positive_centers": 1557,
+    "references": 1186
+  }
+}

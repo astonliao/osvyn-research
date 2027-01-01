@@ -1,0 +1,11 @@
+{
+  "bytes": 445888021,
+  "md5": "a12282530d8f4b762f2fc8bb014a292e",
+  "pieces": {
+    "directory": "1216628cba5f4497270adbd4eebfcef2f4157d3b82c77727e7dd1205f9521f90",
+    "header": "c8c33e4df086313ba5ebe1d97b69c1c278b142b864c4eb4b63bd38d76e8e1533",
+    "trial": "b029804d271d81ca5d0a34d5cba98994f40c9252d307b0795a63993fb16385e8"
+  },
+  "sha256": "8acd3d82106b07d434d556c5bc4111be9804831401070592a5f5121de132ab54",
+  "url": "https://zenodo.org/records/7955278/files/racing_data.zip"
+}

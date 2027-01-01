@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Which missing finish can change a racing result?"
+message: "Cite Osvyn Research, the exact commit and the Kaufmann racing data supplement (10.5281/zenodo.7955278)."
+authors:
+  - name: Osvyn Research
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/astonliao/osvyn-research"
+url: "https://github.com/astonliao/osvyn-research/tree/main/lap-audit"

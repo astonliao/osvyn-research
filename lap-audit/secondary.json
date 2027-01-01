@@ -1,0 +1,30 @@
+{
+  "digest": "ad4d46d2276d05868fb43c26d12c27e98d175caae6b9c35cfcab0ebfea5f9234",
+  "duplicate_ticks": [
+    [
+      186,
+      11,
+      11
+    ]
+  ],
+  "inferred": {
+    "center": 7,
+    "n": 51,
+    "point": 0,
+    "wider": 7
+  },
+  "recorded": {
+    "center": 431,
+    "n": 432,
+    "point": 432,
+    "wider": 432
+  },
+  "wide_only": [
+    {
+      "file": 99,
+      "k": 7,
+      "lateral": -0.72792464952657,
+      "vertical": -0.11771910805831687
+    }
+  ]
+}

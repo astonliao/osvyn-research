@@ -1,0 +1,518 @@
+{
+  "4": {
+    "0": {
+      "change_percent": 0.47761627926812267,
+      "common": 432,
+      "common_gap": 0.04730537487882715,
+      "completion_points": 0.0,
+      "family": {
+        "eight": {
+          "change_percent": 0.22965647829862323,
+          "common": 144,
+          "common_gap": 0.022931248289116524,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 71961,
+            "mean_score": 9.985021306169784,
+            "mean_successful": 9.985021306169784,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 72127,
+            "mean_score": 10.007952554458901,
+            "mean_successful": 10.007952554458901,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "high": {
+          "change_percent": 0.34236475321027804,
+          "common": 144,
+          "common_gap": 0.03915215184816892,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 82404,
+            "mean_score": 11.435800993253228,
+            "mean_successful": 11.435800993253228,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 82686,
+            "mean_score": 11.474953145101397,
+            "mean_successful": 11.474953145101397,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "long": {
+          "change_percent": 0.9626987863589065,
+          "common": 144,
+          "common_gap": 0.07983272449919594,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 59789,
+            "mean_score": 8.292596358320276,
+            "mean_successful": 8.292596358320276,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 60363,
+            "mean_score": 8.372429082819469,
+            "mean_successful": 8.372429082819469,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        }
+      },
+      "gained": 0,
+      "intervals": [
+        [
+          0.33524384316349465,
+          0.6294144380019601
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.03319691596372273,
+          0.062311203702888514
+        ]
+      ],
+      "lost": 0,
+      "original": {
+        "active": 214154,
+        "mean_score": 9.904472885914426,
+        "mean_successful": 9.904472885914426,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      },
+      "paired_n": 432,
+      "pass": false,
+      "retimed": {
+        "active": 215176,
+        "mean_score": 9.951778260793251,
+        "mean_successful": 9.951778260793251,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      }
+    },
+    "1": {
+      "change_percent": -28.126140666786547,
+      "common": 275,
+      "common_gap": 0.33220530641169976,
+      "completion_points": 36.342592592592595,
+      "family": {
+        "eight": {
+          "change_percent": -18.000405457753253,
+          "common": 110,
+          "common_gap": 0.34336051288331754,
+          "completion_points": 23.61111111111111,
+          "gained": 34,
+          "lost": 0,
+          "original": {
+            "active": 73629,
+            "mean_score": 14.81971900245104,
+            "mean_successful": 11.982177603208639,
+            "success": 110,
+            "terminations": {
+              "1": 110,
+              "2": 34
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 87565,
+            "mean_score": 12.152109494310146,
+            "mean_successful": 12.152109494310146,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "high": {
+          "change_percent": -29.650121650494988,
+          "common": 82,
+          "common_gap": 0.4470416118586223,
+          "completion_points": 43.05555555555556,
+          "gained": 62,
+          "lost": 0,
+          "original": {
+            "active": 60860,
+            "mean_score": 16.957898410805868,
+            "mean_successful": 11.63338257507371,
+            "success": 82,
+            "terminations": {
+              "1": 82,
+              "2": 62
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 85958,
+            "mean_score": 11.929860902634573,
+            "mean_successful": 11.929860902634573,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "long": {
+          "change_percent": -35.88837636945169,
+          "common": 83,
+          "common_gap": 0.20396856233307828,
+          "completion_points": 42.361111111111114,
+          "gained": 61,
+          "lost": 0,
+          "original": {
+            "active": 57660,
+            "mean_score": 16.002739487377667,
+            "mean_successful": 10.125234773281749,
+            "success": 83,
+            "terminations": {
+              "1": 83,
+              "2": 61
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 73948,
+            "mean_score": 10.259616110724705,
+            "mean_successful": 10.259616110724705,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        }
+      },
+      "gained": 157,
+      "intervals": [
+        [
+          -32.40269625131796,
+          -23.731268808676226
+        ],
+        [
+          29.62962962962963,
+          43.51851851851852
+        ],
+        [
+          0.2648492057153408,
+          0.4018851974533228
+        ]
+      ],
+      "lost": 0,
+      "original": {
+        "active": 192149,
+        "mean_score": 15.926785633544856,
+        "mean_successful": 11.317714158877738,
+        "success": 275,
+        "terminations": {
+          "1": 275,
+          "2": 157
+        }
+      },
+      "paired_n": 432,
+      "pass": true,
+      "retimed": {
+        "active": 247471,
+        "mean_score": 11.44719550255648,
+        "mean_successful": 11.44719550255648,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      }
+    },
+    "pass": false
+  },
+  "8": {
+    "0": {
+      "change_percent": 0.4776196259503429,
+      "common": 432,
+      "common_gap": 0.047305685094169166,
+      "completion_points": 0.0,
+      "family": {
+        "eight": {
+          "change_percent": 0.22965809706452234,
+          "common": 144,
+          "common_gap": 0.02293139916356775,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 71961,
+            "mean_score": 9.985016621087274,
+            "mean_successful": 9.985016621087274,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 72127,
+            "mean_score": 10.007948020250838,
+            "mean_successful": 10.007948020250838,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "high": {
+          "change_percent": 0.3423659810870783,
+          "common": 144,
+          "common_gap": 0.039152278711666585,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 82404,
+            "mean_score": 11.435797034316233,
+            "mean_successful": 11.435797034316233,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 82686,
+            "mean_score": 11.474949313027897,
+            "mean_successful": 11.474949313027897,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "long": {
+          "change_percent": 0.9627072062051045,
+          "common": 144,
+          "common_gap": 0.07983337740727316,
+          "completion_points": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "original": {
+            "active": 59788,
+            "mean_score": 8.292591651200853,
+            "mean_successful": 8.292591651200853,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 60362,
+            "mean_score": 8.372425028608127,
+            "mean_successful": 8.372425028608127,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        }
+      },
+      "gained": 0,
+      "intervals": [
+        [
+          0.3352465953926381,
+          0.6294156450378985
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.033196933533592404,
+          0.06231163878414234
+        ]
+      ],
+      "lost": 0,
+      "original": {
+        "active": 214153,
+        "mean_score": 9.904468435534787,
+        "mean_successful": 9.904468435534787,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      },
+      "paired_n": 432,
+      "pass": false,
+      "retimed": {
+        "active": 215175,
+        "mean_score": 9.951774120628958,
+        "mean_successful": 9.951774120628958,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      }
+    },
+    "1": {
+      "change_percent": -28.12615001262635,
+      "common": 275,
+      "common_gap": 0.33220406515192025,
+      "completion_points": 36.342592592592595,
+      "family": {
+        "eight": {
+          "change_percent": -18.000418107411797,
+          "common": 110,
+          "common_gap": 0.3433583369301699,
+          "completion_points": 23.61111111111111,
+          "gained": 34,
+          "lost": 0,
+          "original": {
+            "active": 73629,
+            "mean_score": 14.81971935771049,
+            "mean_successful": 11.982178068275543,
+            "success": 110,
+            "terminations": {
+              "1": 110,
+              "2": 34
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 87565,
+            "mean_score": 12.15210791097756,
+            "mean_successful": 12.15210791097756,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "high": {
+          "change_percent": -29.650138576205855,
+          "common": 82,
+          "common_gap": 0.44703959750429995,
+          "completion_points": 43.05555555555556,
+          "gained": 62,
+          "lost": 0,
+          "original": {
+            "active": 60860,
+            "mean_score": 16.95789801040847,
+            "mean_successful": 11.633381871936836,
+            "success": 82,
+            "terminations": {
+              "1": 82,
+              "2": 62
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 85958,
+            "mean_score": 11.929857750710703,
+            "mean_successful": 11.929857750710703,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        },
+        "long": {
+          "change_percent": -35.88837460037172,
+          "common": 83,
+          "common_gap": 0.2039693236036962,
+          "completion_points": 42.361111111111114,
+          "gained": 61,
+          "lost": 0,
+          "original": {
+            "active": 57660,
+            "mean_score": 16.0027400769352,
+            "mean_successful": 10.125235796128539,
+            "success": 83,
+            "terminations": {
+              "1": 83,
+              "2": 61
+            }
+          },
+          "paired_n": 144,
+          "retimed": {
+            "active": 73948,
+            "mean_score": 10.259616771800882,
+            "mean_successful": 10.259616771800882,
+            "success": 144,
+            "terminations": {
+              "1": 144
+            }
+          }
+        }
+      },
+      "gained": 157,
+      "intervals": [
+        [
+          -32.402708005627304,
+          -23.73128073019795
+        ],
+        [
+          29.62962962962963,
+          43.51851851851852
+        ],
+        [
+          0.2648489048993017,
+          0.4018848964447794
+        ]
+      ],
+      "lost": 0,
+      "original": {
+        "active": 192149,
+        "mean_score": 15.926785815018059,
+        "mean_successful": 11.31771444395563,
+        "success": 275,
+        "terminations": {
+          "1": 275,
+          "2": 157
+        }
+      },
+      "paired_n": 432,
+      "pass": true,
+      "retimed": {
+        "active": 247471,
+        "mean_score": 11.447194144496384,
+        "mean_successful": 11.447194144496384,
+        "success": 432,
+        "terminations": {
+          "1": 432
+        }
+      }
+    },
+    "pass": false
+  },
+  "digest": "a569f65ddddeb1b03512b8a33a65a455b74d8e92fb501e1fe6bda27747176b97",
+  "pass": false
+}

@@ -1,0 +1,3 @@
+# CPython 3.11.15, standard library only
+# Apple clang 21.0.0 (clang-2100.3.34.2) using C++17, -O2 and -ffp-contract=off
+# Exact replay platform was macOS arm64. Other compilers and math libraries may differ.

@@ -16,6 +16,14 @@ We trained six terrain models on Curiosity images and evaluated them on 204 Oppo
 
 Our [comparison tool](terrain-review/bounds.py) calculates the widest possible score difference with both models facing the same labels. Giving them different interpretations would leave three class rankings uncertain. Using a shared interpretation settled all four on these predictions. The [study](terrain-review/README.md) includes a local viewer and a separate reconstruction of all 1,171 native annotation files. Research only, with no navigation use.
 
+## Which missing finish could change the ranking?
+
+[Inspect the racing audit](lap-audit/) · [Verify a time window](lap-audit/certificate.md) · [Reproduce the controllers](lap-audit/simulation.md)
+
+We reconstructed 115 three-lap times from 186 autonomous drone logs. **51 depended on an inferred finish. Only one could change the fastest time.** The recording ends about 25 cm before the gate plane. We show the exact timing margin and what remains unknown. This concerns the available evidence for a timing rule, with no claim about an official result.
+
+In a separate simulator, lengthening demanding segments recovered all 157 misses by a learned controller. The conventional tracker was faster. On one unseen course, excluding incomplete records reversed the apparent winner. The study includes an offline viewer for all 483 real lap endings and a tool for deciding which simulated records to check first.
+
 ## Can a second photograph hide the first?
 
 [Verify a review list](butterfly-audit/certificate.md) · [Reproduce two diffusion models and the source audit](butterfly-audit/)

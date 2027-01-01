@@ -1,5 +1,13 @@
 # Osvyn Research
 
+## How much can a near copy change a test score?
+
+[Fix a split](mri-review/split.md) · [Inspect the MRI experiment](mri-review/) · [Verify a model comparison](mri-review/guide.md)
+
+All 484 labeled files had different image digests. Our first split still placed 43 extremely similar pairs across training and evaluation. We identified a larger set of possible relationships, then kept each group together with **108 moves, the minimum at those split sizes**. This concerns our partition of public training data. Image similarities cannot establish patient identity.
+
+We trained eight small U-Nets. In a separate controlled test, access to a near copy raised average overlap by .024, below our .030 target. In the main comparison, reversing two label meanings left two region scores unchanged on every case and reversed the average ranking. The [offline exercise](mri-review/lab.html) explores which imports need verification. Research only, with no clinical use.
+
 ## Can a better average hide a worse terrain decision?
 
 [Check a disputed segmentation](terrain-review/limits.md) · [Repeat the cross-rover experiment](terrain-review/) · [See the native mask discrepancy](terrain-review/native.json)

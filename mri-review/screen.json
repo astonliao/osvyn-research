@@ -1,0 +1,110 @@
+{
+  "added_edges": 0,
+  "after": {
+    "by_split": [
+      156,
+      42,
+      94
+    ],
+    "crossing_links": 0,
+    "development_exposed_to_fit": 0,
+    "evaluation_exposed_to_fit": 0,
+    "mixed_groups": 0
+  },
+  "all_native": {
+    "exact_support": 174,
+    "lower_than_98": 149,
+    "max_support_change": 482981,
+    "median_support_change": 3.0,
+    "minimum_all_plane_cosine": 0.8888654514184824,
+    "pairs": 401,
+    "support_positions": 35712000,
+    "zero_difference": 174
+  },
+  "assignment": {
+    "bound": 107,
+    "families": 292,
+    "moved": 108,
+    "sizes": [
+      256,
+      64,
+      164
+    ]
+  },
+  "assignment_digest": "f723788af792c0c8961c1f11335914415fe92907bc2bf1da756dced56d0f04f5",
+  "before": {
+    "by_split": [
+      192,
+      58,
+      131
+    ],
+    "crossing_links": 231,
+    "development_exposed_to_fit": 23,
+    "evaluation_exposed_to_fit": 81,
+    "mixed_groups": 85
+  },
+  "comparisons": 116886,
+  "complete_signal_equal": 0,
+  "cross_pairs": 68864,
+  "direct_checks": 401,
+  "dt": 14,
+  "fd": 13,
+  "ft": 43,
+  "grid_digest": "e6f3b4b45c743f02267e5e7d28314a7688024d42da5f6133b46e405e2f42bdad",
+  "group_sensitivity": {
+    "2048": 292,
+    "256": 296,
+    "3000": 292
+  },
+  "groups_by_size": {
+    "1": 168,
+    "2": 106,
+    "3": 5,
+    "4": 1,
+    "5": 2,
+    "6": 4,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": 1
+  },
+  "images": 484,
+  "independent_check": "reverse retention maximum",
+  "low_support_distance": 401,
+  "minimum_strongest": 0.9999994603929425,
+  "native_digest": "d7032d38c20b1ffa3cbb3a46c857fb0935a5946ab43adff85f0930a030223cd0",
+  "nearest_lower": 0.9984072362318784,
+  "original_stop": 134,
+  "proof": {
+    "excludes_bound": true,
+    "forced": [
+      203,
+      33,
+      96
+    ],
+    "tied_sizes": {
+      "2": 68,
+      "6": 1,
+      "10": 1
+    }
+  },
+  "retained_image_digest": "6fd748b25ce213b9c25efdb45c8633d0a7001e257f4b8452f540cf397a6ec9ed",
+  "strongest": 114,
+  "strongest_native": {
+    "exact_support": 109,
+    "lower_than_98": 0,
+    "max_support_change": 417,
+    "median_support_change": 0.0,
+    "minimum_all_plane_cosine": 0.9999995943846568,
+    "pairs": 114,
+    "support_positions": 35712000,
+    "zero_difference": 109
+  },
+  "support_gap": [
+    1753,
+    3235
+  ],
+  "total_edges": 401,
+  "unique_in_strongest": 228,
+  "worst_byte_change": 2
+}

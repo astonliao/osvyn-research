@@ -1,0 +1,1041 @@
+{
+  "change": {
+    "adopt": false,
+    "by_region": [
+      0.0049391701928617705,
+      -0.0045523752130191076,
+      0.0005251620374303952
+    ],
+    "by_seed": [
+      -0.003828997351861374,
+      -0.0008103471055503908
+    ],
+    "by_volume": [
+      -0.0003872166382841158,
+      7.067837608942806e-05,
+      -0.0031853039895368696,
+      0.004717784941428715
+    ],
+    "checks": {
+      "effect": false,
+      "positive_interval": false,
+      "positive_seeds": false,
+      "stable_groups": true,
+      "stable_regions": true
+    },
+    "interval": [
+      -0.007520276881089139,
+      0.010165776217351829
+    ],
+    "loss_rate_interval": [
+      0.40625,
+      0.65625
+    ],
+    "losses": 34,
+    "mean": 0.0003039856724243537,
+    "minimum_paired_change": -0.0666396835700363,
+    "region_interval": [
+      [
+        -0.0017223208359452545,
+        -0.017984493466997913,
+        -0.00998642555097924
+      ],
+      [
+        0.01386509181432321,
+        0.008878521780043802,
+        0.013809711066568028
+      ]
+    ],
+    "wins": 30
+  },
+  "digests": {
+    "empty": "be1e731fcf57c53aa34054415cc08d5bf257012ed29fac1a3f687fbb275058db",
+    "flat": "a10aa563f6e1bb67804510997bb088ae62d42313cf4564bacb44984c1c6b906f",
+    "flat-17": "467864ded21614a4e6eb48ca85ab378512b542505f81e99e83154bbbb4e20a4d",
+    "flat-53": "2c2e9ade0e90ea476039bb65753b2314a51768d4270f972e82183d2261ec6cff",
+    "nested": "09dd9ddcc6da3e8a7ac446a2d2349add843fc0daa92436daa8d8e575b7247557",
+    "nested-17": "706e6244a540bb6b62e23e829a467fdaaf8ea6d828647538e361a41c9891fac1",
+    "nested-53": "de07d11580ac609cb5aab2e5bce510068ded0f10d80dea9f655de8aacbf25b4e",
+    "reference": "db520046f019297bb752f34ef57e979dd5c4175e82594c85bf0cb2781ff55e19"
+  },
+  "family": {
+    "adopt": false,
+    "columns": [
+      "mean",
+      "whole",
+      "core",
+      "enhancing",
+      "loss_fraction",
+      "changed_flat",
+      "changed_nested"
+    ],
+    "equal": [
+      0.0023197257596009463,
+      0.005223494751243084,
+      -0.006053502986842023,
+      0.007789185514401775,
+      0.5119047619047619,
+      -0.563013982350825,
+      -0.554848026226961
+    ],
+    "equal_interval": [
+      [
+        -0.008470755295946208,
+        -0.0032928375315418807,
+        -0.024789190277006528,
+        -0.005726304269292243,
+        0.38095238095238093,
+        -0.6416329579913188,
+        -0.6286311711119328
+      ],
+      [
+        0.01654808672474162,
+        0.017606353294515518,
+        0.01207649700258881,
+        0.026222653080694658,
+        0.6547619047619048,
+        -0.4780005289434808,
+        -0.47487112497243794
+      ]
+    ],
+    "families": 42,
+    "interval": [
+      [
+        -0.007761713712498266,
+        -0.002469421557547215,
+        -0.020296259700915927,
+        -0.012721994458412163,
+        0.4067796610169492,
+        -0.6864212949086187,
+        -0.6638183329016296
+      ],
+      [
+        0.010832366754811052,
+        0.014691520919259075,
+        0.010038443802176356,
+        0.016667319899775466,
+        0.6610169491525424,
+        -0.5413976101098442,
+        -0.5308678450358243
+      ]
+    ],
+    "largest": 6,
+    "mean": [
+      0.00030398567242435144,
+      0.0049391701928617705,
+      -0.0045523752130191076,
+      0.0005251620374303952,
+      0.53125,
+      -0.6212699497146761,
+      -0.6019613965069344
+    ],
+    "review": {
+      "fraction_intervals": [
+        [
+          0.03225806451612903,
+          0.03225806451612903,
+          0.03225806451612903,
+          0.0
+        ],
+        [
+          0.8484991423670667,
+          1.0,
+          0.9718502797607561,
+          0.5394736842105263
+        ]
+      ],
+      "n": 5000
+    }
+  },
+  "full_private_report_sha256": "dc03ed294c1e83c0f40394b1c315f5d25cbe796f14f5bee111d27e6483c54371",
+  "models": {
+    "empty": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.020833333333333332,
+          "n": 16,
+          "regions": [
+            0.0,
+            0.0,
+            0.0625
+          ]
+        },
+        {
+          "mean": 0.0,
+          "n": 16,
+          "regions": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean": 0.020833333333333332,
+          "n": 16,
+          "regions": [
+            0.0,
+            0.0,
+            0.0625
+          ]
+        },
+        {
+          "mean": 0.0,
+          "n": 16,
+          "regions": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "mean": 0.010416666666666666,
+      "regions": {
+        "code1": {
+          "dice": 0.0,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 64,
+          "overlap": 0,
+          "pooled": 0.0,
+          "predicted_voxels": 0,
+          "present": 0.0,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.0,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 64,
+          "overlap": 0,
+          "pooled": 0.0,
+          "predicted_voxels": 0,
+          "present": 0.0,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.0,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 64,
+          "overlap": 0,
+          "pooled": 0.0,
+          "predicted_voxels": 0,
+          "present": 0.0,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.03125,
+          "empty": 2,
+          "false_calls": 0,
+          "missed": 62,
+          "overlap": 0,
+          "pooled": 0.0,
+          "predicted_voxels": 0,
+          "present": 0.0,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.0,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 64,
+          "overlap": 0,
+          "pooled": 0.0,
+          "predicted_voxels": 0,
+          "present": 0.0,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.0,
+      "worst_group_region": 0.0,
+      "worst_region": 0.0
+    },
+    "flat": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.7094183644687441,
+          "n": 16,
+          "regions": [
+            0.8197255301143554,
+            0.7016262686767241,
+            0.6069032946151524
+          ]
+        },
+        {
+          "mean": 0.8259737566394265,
+          "n": 16,
+          "regions": [
+            0.8534833613723407,
+            0.8368491517532242,
+            0.7875887567927147
+          ]
+        },
+        {
+          "mean": 0.844783038418805,
+          "n": 16,
+          "regions": [
+            0.89263630999977,
+            0.8138110102490559,
+            0.827901795007589
+          ]
+        },
+        {
+          "mean": 0.8009196691143399,
+          "n": 16,
+          "regions": [
+            0.8823740937906572,
+            0.789402482264575,
+            0.7309824312877875
+          ]
+        }
+      ],
+      "mean": 0.7952737071603287,
+      "regions": {
+        "code1": {
+          "dice": 0.73904054381232,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 27109,
+          "pooled": 0.772589309887855,
+          "predicted_voxels": 35524,
+          "present": 0.73904054381232,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.515286957644844,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 3816,
+          "pooled": 0.6023202588588115,
+          "predicted_voxels": 5849,
+          "present": 0.515286957644844,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7854222282358948,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 15361,
+          "pooled": 0.8349730934391477,
+          "predicted_voxels": 18285,
+          "present": 0.7854222282358948,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.738344069425811,
+          "empty": 2,
+          "false_calls": 1,
+          "missed": 0,
+          "overlap": 10024,
+          "pooled": 0.8310740786800979,
+          "predicted_voxels": 12436,
+          "present": 0.7460325877943855,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8620548238192809,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 46638,
+          "pooled": 0.8719746473343243,
+          "predicted_voxels": 53809,
+          "present": 0.8620548238192809,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.7094183644687441,
+      "worst_group_region": 0.6069032946151524,
+      "worst_region": 0.7383440694258108
+    },
+    "flat-17": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.7214334432961844,
+          "n": 16,
+          "regions": [
+            0.7990843211313768,
+            0.7339005784929705,
+            0.6313154302642061
+          ]
+        },
+        {
+          "mean": 0.8223367387501529,
+          "n": 16,
+          "regions": [
+            0.8350019072671414,
+            0.8383987481870296,
+            0.7936095607962874
+          ]
+        },
+        {
+          "mean": 0.8019218456040864,
+          "n": 16,
+          "regions": [
+            0.8746521157579205,
+            0.779233991820065,
+            0.7518794292342735
+          ]
+        },
+        {
+          "mean": 0.7913207387843695,
+          "n": 16,
+          "regions": [
+            0.8719130722559073,
+            0.7803714336626276,
+            0.7216777104345737
+          ]
+        }
+      ],
+      "mean": 0.7842531916086983,
+      "regions": {
+        "code1": {
+          "dice": 0.709568764759409,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 27011,
+          "pooled": 0.7438792652364298,
+          "predicted_voxels": 37969,
+          "present": 0.709568764759409,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.5043596586356807,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 3963,
+          "pooled": 0.5882876864840793,
+          "predicted_voxels": 6651,
+          "present": 0.5043596586356807,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7829761880406731,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 15530,
+          "pooled": 0.8228468487561925,
+          "predicted_voxels": 19238,
+          "present": 0.7829761880406731,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.7246205326823352,
+          "empty": 2,
+          "false_calls": 2,
+          "missed": 0,
+          "overlap": 9983,
+          "pooled": 0.8225261596770207,
+          "predicted_voxels": 12587,
+          "present": 0.7479953885753136,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8451628541030866,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 47257,
+          "pooled": 0.8563455318069385,
+          "predicted_voxels": 57207,
+          "present": 0.8451628541030866,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.7214334432961844,
+      "worst_group_region": 0.6313154302642061,
+      "worst_region": 0.724620532682335
+    },
+    "flat-53": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.6799305212758616,
+          "n": 16,
+          "regions": [
+            0.8161992305413729,
+            0.6493075566186512,
+            0.5742847766675606
+          ]
+        },
+        {
+          "mean": 0.8054978507110366,
+          "n": 16,
+          "regions": [
+            0.8412357819385033,
+            0.8117566442476174,
+            0.7635011259469892
+          ]
+        },
+        {
+          "mean": 0.819107377862171,
+          "n": 16,
+          "regions": [
+            0.8897291273276653,
+            0.8099838366198217,
+            0.7576091696390252
+          ]
+        },
+        {
+          "mean": 0.7951437914610123,
+          "n": 16,
+          "regions": [
+            0.8765652789540643,
+            0.7787947153240863,
+            0.7300713801048866
+          ]
+        }
+      ],
+      "mean": 0.7749198853275203,
+      "regions": {
+        "code1": {
+          "dice": 0.7282442276651135,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 26015,
+          "pooled": 0.7629591612288291,
+          "predicted_voxels": 33542,
+          "present": 0.7282442276651135,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.5017149954008728,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 3692,
+          "pooled": 0.5798193953670986,
+          "predicted_voxels": 5913,
+          "present": 0.5017149954008728,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7624606882025442,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 15113,
+          "pooled": 0.8231257318700471,
+          "predicted_voxels": 18212,
+          "present": 0.7624606882025442,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.7063666130896153,
+          "empty": 2,
+          "false_calls": 2,
+          "missed": 0,
+          "overlap": 9867,
+          "pooled": 0.8227299257900442,
+          "predicted_voxels": 12299,
+          "present": 0.7291526328666998,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8559323546904014,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 45453,
+          "pooled": 0.8664646002516299,
+          "predicted_voxels": 51754,
+          "present": 0.8559323546904014,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.6799305212758616,
+      "worst_group_region": 0.5742847766675606,
+      "worst_region": 0.7063666130896155
+    },
+    "nested": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.70903114783046,
+          "n": 16,
+          "regions": [
+            0.8156503895721992,
+            0.7006768822374401,
+            0.610766171681741
+          ]
+        },
+        {
+          "mean": 0.8260444350155159,
+          "n": 16,
+          "regions": [
+            0.8587540859099184,
+            0.8324717777666735,
+            0.7869074413699562
+          ]
+        },
+        {
+          "mean": 0.8415977344292681,
+          "n": 16,
+          "regions": [
+            0.8991431626716774,
+            0.8066864167851964,
+            0.8189636238309302
+          ]
+        },
+        {
+          "mean": 0.8056374540557686,
+          "n": 16,
+          "regions": [
+            0.8944283378947754,
+            0.783644335302193,
+            0.7388396889703377
+          ]
+        }
+      ],
+      "mean": 0.795577692832753,
+      "regions": {
+        "code1": {
+          "dice": 0.7316230731174803,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 26730,
+          "pooled": 0.7617229243549007,
+          "predicted_voxels": 35530,
+          "present": 0.7316230731174803,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.47868128086856565,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 4006,
+          "pooled": 0.5544636678200692,
+          "predicted_voxels": 7628,
+          "present": 0.47868128086856565,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7808698530228757,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 16043,
+          "pooled": 0.8192728015524461,
+          "predicted_voxels": 20655,
+          "present": 0.7808698530228757,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.7388692314632412,
+          "empty": 2,
+          "false_calls": 1,
+          "missed": 0,
+          "overlap": 10251,
+          "pooled": 0.8295702840495266,
+          "predicted_voxels": 13027,
+          "present": 0.7465746905427006,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8669939940121426,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 48006,
+          "pooled": 0.8780487804878049,
+          "predicted_voxels": 56185,
+          "present": 0.8669939940121426,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.70903114783046,
+      "worst_group_region": 0.610766171681741,
+      "worst_region": 0.7388692314632415
+    },
+    "nested-17": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.7108177021892778,
+          "n": 16,
+          "regions": [
+            0.7967196408450239,
+            0.7145520113191514,
+            0.6211814544036582
+          ]
+        },
+        {
+          "mean": 0.8194295536601196,
+          "n": 16,
+          "regions": [
+            0.8289712748107521,
+            0.8386020707850734,
+            0.7907153153845337
+          ]
+        },
+        {
+          "mean": 0.8160090392547316,
+          "n": 16,
+          "regions": [
+            0.8834352369233165,
+            0.7680569942598962,
+            0.7965348865809825
+          ]
+        },
+        {
+          "mean": 0.7754404819232193,
+          "n": 16,
+          "regions": [
+            0.8705581506759219,
+            0.7252123373774986,
+            0.7305509577162376
+          ]
+        }
+      ],
+      "mean": 0.780424194256837,
+      "regions": {
+        "code1": {
+          "dice": 0.6963265798536475,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 25951,
+          "pooled": 0.7192428147778609,
+          "predicted_voxels": 37509,
+          "present": 0.6963265798536475,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.4715078312348063,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 4112,
+          "pooled": 0.5146755116089868,
+          "predicted_voxels": 9157,
+          "present": 0.4715078312348063,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7616058534354048,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 16176,
+          "pooled": 0.78984375,
+          "predicted_voxels": 22451,
+          "present": 0.7616058534354048,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.7347456535213529,
+          "empty": 2,
+          "false_calls": 1,
+          "missed": 0,
+          "overlap": 10217,
+          "pooled": 0.8179816660662104,
+          "predicted_voxels": 13294,
+          "present": 0.7423180939575258,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8449210758137536,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 48403,
+          "pooled": 0.8557663407648379,
+          "predicted_voxels": 59960,
+          "present": 0.8449210758137536,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.7108177021892778,
+      "worst_group_region": 0.6211814544036582,
+      "worst_region": 0.7347456535213531
+    },
+    "nested-53": {
+      "cases": 64,
+      "cuts": [
+        527.0,
+        675.5,
+        1136.0
+      ],
+      "groups": [
+        {
+          "mean": 0.6890250352489034,
+          "n": 16,
+          "regions": [
+            0.8077806129807292,
+            0.6671698953720038,
+            0.5921245973939769
+          ]
+        },
+        {
+          "mean": 0.8003703317325735,
+          "n": 16,
+          "regions": [
+            0.8514112928258692,
+            0.7927212209605481,
+            0.7569784814113033
+          ]
+        },
+        {
+          "mean": 0.8139008237358806,
+          "n": 16,
+          "regions": [
+            0.8858115809029565,
+            0.7984007755863143,
+            0.7574901147183708
+          ]
+        },
+        {
+          "mean": 0.7931419621705231,
+          "n": 16,
+          "regions": [
+            0.8914927779332876,
+            0.7737496208132909,
+            0.7141834877649902
+          ]
+        }
+      ],
+      "mean": 0.7741095382219699,
+      "regions": {
+        "code1": {
+          "dice": 0.7151530723860032,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 26130,
+          "pooled": 0.7480996893654179,
+          "predicted_voxels": 35204,
+          "present": 0.7151530723860032,
+          "reference_voxels": 34653
+        },
+        "code2": {
+          "dice": 0.4466993476932262,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 3930,
+          "pooled": 0.5304359562694021,
+          "predicted_voxels": 7996,
+          "present": 0.4466993476932262,
+          "reference_voxels": 6822
+        },
+        "core": {
+          "dice": 0.7580103781830393,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 15853,
+          "pooled": 0.8038842828528688,
+          "predicted_voxels": 20932,
+          "present": 0.7580103781830393,
+          "reference_voxels": 18509
+        },
+        "enhancing": {
+          "dice": 0.7051941703221604,
+          "empty": 2,
+          "false_calls": 2,
+          "missed": 0,
+          "overlap": 10037,
+          "pooled": 0.8152540307842261,
+          "predicted_voxels": 12936,
+          "present": 0.7279423693648108,
+          "reference_voxels": 11687
+        },
+        "whole": {
+          "dice": 0.8591240661607107,
+          "empty": 0,
+          "false_calls": 0,
+          "missed": 0,
+          "overlap": 47584,
+          "pooled": 0.8707204157441124,
+          "predicted_voxels": 56136,
+          "present": 0.8591240661607107,
+          "reference_voxels": 53162
+        }
+      },
+      "worst_group": 0.6890250352489034,
+      "worst_group_region": 0.5921245973939769,
+      "worst_region": 0.7051941703221605
+    }
+  },
+  "stress": {
+    "any_permutation": {
+      "b_minus_a": 0.0003039856724243548,
+      "certified_now": false,
+      "costs": {
+        "boot_cost_fraction": [
+          [
+            0.03125,
+            0.03125,
+            0.03125
+          ],
+          [
+            0.84375,
+            0.984375,
+            0.96875
+          ]
+        ],
+        "boot_count": 5000,
+        "boot_paired_saving_fraction": [
+          0.0,
+          0.53125
+        ],
+        "disagreement": 61,
+        "full": 64,
+        "optimal": 21,
+        "passed": true,
+        "random_mean": 60.837,
+        "random_range": [
+          53.0,
+          64.0
+        ],
+        "saved_vs_best": 35,
+        "width": 56
+      },
+      "global_gaps": [
+        0.0003039856724243548,
+        0.00674017007500501,
+        0.012592263613101255,
+        0.02169508627814184,
+        0.012970990637226605,
+        0.015637628899686538
+      ],
+      "global_reversal": false,
+      "guaranteed_margin": 4.957687436864604e-05,
+      "interval": [
+        -0.009458733782804707,
+        0.029982245085599327
+      ],
+      "lead": "B",
+      "minimum_to_certify": 21,
+      "minimum_to_erase": 1,
+      "one_global_key": 0,
+      "previous_margin": -3.6595986223777683e-05,
+      "residual": -0.0014798152599641704
+    },
+    "only_23": {
+      "b_minus_a": 0.0003039856724243548,
+      "certified_now": false,
+      "global_gaps": [
+        0.0003039856724243548,
+        0.00674017007500501
+      ],
+      "global_reversal": false,
+      "guaranteed_margin": 0.0001149212722841749,
+      "interval": [
+        -0.0038742770124224404,
+        0.010918432759851805
+      ],
+      "lead": "B",
+      "minimum_to_certify": 11,
+      "minimum_to_erase": 1,
+      "one_global_key": 0,
+      "previous_margin": -2.2504909736064563e-05,
+      "residual": -0.0005104899583208995
+    },
+    "swap_effect": [
+      {
+        "changed_enhancing": 63,
+        "difference": -0.6212699497146763,
+        "interval": [
+          -0.6811476541740786,
+          -0.557832309391618
+        ],
+        "original": 0.738344069425811,
+        "swapped": 0.11707411971113457,
+        "unchanged_whole_core": 64
+      },
+      {
+        "changed_enhancing": 63,
+        "difference": -0.6019613965069344,
+        "interval": [
+          -0.6570038962749202,
+          -0.5428780100071469
+        ],
+        "original": 0.7388692314632412,
+        "swapped": 0.13690783495630693,
+        "unchanged_whole_core": 64
+      }
+    ],
+    "swap_gate": true,
+    "vocabulary": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ]
+  },
+  "verification": {
+    "checked": 64,
+    "dynamic_programs": 2,
+    "grids": true,
+    "mappings": 384
+  }
+}

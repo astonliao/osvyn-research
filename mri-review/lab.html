@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Can you trust the lead? · Osvyn Research</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122237;background:#f5f6f2;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,92%);margin:auto;padding:24px 0 56px}
+header,section,footer{padding:18px 0;border-top:1px solid #a7afb2}
+header,button,label,select{font-weight:600}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+header span,small,footer{color:#485760}small{font-size:14px}
+h1{font:normal clamp(2.5rem,6vw,4.4rem)/1.03 Georgia,serif;letter-spacing:-.045em;margin:26px 0 20px}
+h2{font-size:1.3rem;line-height:1.3;margin:0 0 12px}p{max-width:73ch;margin:8px 0 18px}
+output{display:block;padding:20px 24px;background:#142a38;color:#f6fbf7;border-radius:8px;font-variant-numeric:tabular-nums}
+output strong{font-size:1.4rem;line-height:1.3;display:block;color:#8de3c0}
+#meter{margin:22px 0 7px;position:relative;height:14px;background:#526573;border-radius:8px}
+#meter:after{content:"";width:2px;height:24px;position:absolute;left:50%;top:-5px;background:white}
+#bar{position:absolute;height:100%;background:#79d5b1;border-radius:6px;min-width:3px;transition:left .14s,width .14s}
+@media(prefers-reduced-motion:reduce){#bar{transition:none}}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:34px;margin-top:24px}
+#choices{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));margin-bottom:16px}
+select,button{border-radius:5px;background:#fff;border:1px solid #8a9b9d;padding:11px 9px;font-size:1rem;color:inherit;cursor:pointer}
+select{display:block;width:100%;margin-top:6px}button{margin:0 6px 6px 0}
+button:first-of-type{background:#164e46;color:#fff;border-color:#164e46}
+button:focus-visible,select:focus-visible{outline:3px solid #b15c14;outline-offset:2px}
+#axis{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#dbe6ed}
+footer{font-size:14px}#next{color:#124f48;font-weight:650}
+@media(max-width:650px){.row{grid-template-columns:1fr;gap:0}output{padding:17px}main{padding-top:12px}}
+</style>
+<main>
+<header>Osvyn Research <span>Multimodal MRI &nbsp; / &nbsp; Review experiment</span></header>
+<h1>Can you trust the lead?</h1>
+<p>Two models segmented the same 164 held-out scans. Imagine five imports may each use a different label key. How many keys must you confirm before one model wins under every remaining interpretation?</p>
+<output aria-live="polite">
+<strong id="decision"></strong>
+<div id="summary"></div>
+<div id="meter"><div id="bar"></div></div>
+<div id="axis"><span>Flat loss ahead</span><span>Nested loss ahead</span></div>
+</output>
+<div class="row">
+<section>
+<h2>What stays fixed</h2>
+<p>With the archive key, the flat model scored <b id="flat"></b> and the nested model scored <b id="nested"></b> on average Dice. Higher means more overlap with reference masks. The predictions never change here.</p>
+<small>Each import has 32 or 33 scans. The groups and alternate keys are simulated. No patient images are included.</small>
+</section>
+<section>
+<h2>Check an import</h2>
+<p id="next"></p>
+<div id="choices"></div>
+<button id="accept">Confirm next as 123</button>
+<button id="fault">Try 132 for all</button>
+<button id="all">Confirm all as 123</button>
+<button id="clear">Reset</button>
+<p><b>123</b> keeps the archive meanings. <b>132</b> exchanges labels 2 and 3. Each digit tells you how to read the corresponding incoming code. A question mark leaves all six possibilities open.</p>
+<small>Suggestions minimize the expected number of checks if each import independently has a 90% chance of using 123 and 2% for each other key. These are assumptions. The possible score range uses every remaining key regardless of probability.</small>
+</section></div>
+<footer>Zero on the bar means a tie. Differences are in mean Dice points on a 0 to 1 scale. Even a guaranteed lead in this exercise says nothing about performance on new people. If an import mixes keys or a mask has a drawing error, this guarantee does not apply. Research only. Source data from Medical Segmentation Decathlon Task01 under CC BY-SA 4.0. Osvyn Research computed the results and built this exercise.</footer>
+</main>
+<script>
+const source={"flat": 0.7735243062381635, "nested": 0.7678567714289714, "rows": [[-2109080516, 956517722, -62090608, 4203634125, 2520785751, 3720912246], [553786327, 1891808621, 1207189584, 3421256452, 1410207778, 2286252352], [1092157504, 1595241583, 2488695720, 4185393517, 1690616532, 2884230250], [-3440395761, -1771838607, -936324396, 1215355084, -849818616, -366696290], [-1764002363, 905708610, 131063721, 4179244792, 1275434603, 2653904700]]};
+const names=['123','132','213','231','312','321'],rows=source.rows,weights=[45,1,1,1,1,1];
+const get=id=>document.getElementById(id);
+get('flat').textContent=source.flat.toFixed(4);
+get('nested').textContent=source.nested.toFixed(4);
+function range(state){
+ let low=0,high=0;
+ state.forEach((k,i)=>{low+=k<0?Math.min(...rows[i]):rows[i][k];high+=k<0?Math.max(...rows[i]):rows[i][k]});
+ return [low,high];
+}
+const cache=new Map();
+function policy(state){
+ const key=state.join(',');
+ if(cache.has(key))return cache.get(key);
+ const [lo,hi]=range(state),unknown=state.filter(i=>i<0).length;
+ if(lo>0||hi<0||lo===hi)return [0,-1];
+ let best=Infinity,action=-1;
+ state.forEach((v,i)=>{
+  if(v>=0)return;
+  let cost=50**unknown;
+  weights.forEach((w,k)=>{const sub=[...state];sub[i]=k;cost+=w*policy(sub)[0]});
+  if(cost<best){action=i;best=cost}
+ });
+ cache.set(key,[best,action]);
+ return [best,action];
+}
+const inputs=rows.map((r,i)=>{
+ const label=document.createElement('label');
+ label.textContent='Import '+(i+1);
+ const field=document.createElement('select');
+ ['?',...names].forEach((n,j)=>field.add(new Option(n,j-1)));
+ field.addEventListener('change',redraw);
+ label.append(field);get('choices').append(label);
+ return field;
+});
+const max=Math.max(...range([-1,-1,-1,-1,-1]).map(Math.abs))*1.06||1;
+const format=n=>(n>0?'+':'')+(n/1e12).toFixed(5);
+let next;
+function redraw(){
+ const state=inputs.map(s=>Number(s.value)),[lo,hi]=range(state),[cost,i]=policy(state);
+ const remain=state.filter(k=>k<0).length;
+ next=i;
+ get('decision').textContent=lo>0?'Nested loss wins':hi<0?'Flat loss wins':lo===hi?'Exact tie':'The winner is unresolved';
+ get('summary').textContent='Nested minus flat '+(lo===hi?format(lo):format(lo)+' to '+format(hi))+' · '+(6**remain).toLocaleString('en-US')+' possible key '+(remain===0?'assignment':'assignments');
+ get('bar').style.left=(50+50*lo/max)+'%';
+ get('bar').style.width=(50*(hi-lo)/max)+'%';
+ get('next').textContent=i<0?'No further checks needed under these assumptions.':'Check import '+(i+1)+' next. Expected checks remaining under the stated assumptions are '+(cost/(50**remain)).toFixed(2)+'.';
+ get('accept').disabled=i<0;
+ get('accept').hidden=i<0;
+}
+get('accept').onclick=()=>{if(next>=0){inputs[next].value='0';redraw()}};
+for(const [id,value] of [['clear','-1'],['all','0'],['fault','1']])get(id).onclick=()=>{inputs.forEach(f=>f.value=value);redraw()};
+redraw();
+</script>
+</html>

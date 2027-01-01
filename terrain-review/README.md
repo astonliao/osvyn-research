@@ -67,3 +67,14 @@ Use a clean CPython 3.9.6 environment and command-line curl. We tested on Apple 
 The command runs tests, reads real images and labels, trains six networks, checks exact results, recomputes bounds, writes a self-contained **trial/view.html**, and audits the 1,171 full-size annotation files. A different numerical stack or changed source may fail exact comparison. This is an internal reproduction. The viewer uses resized examples from [AI4Mars](https://doi.org/10.5281/zenodo.15995036), credited to Swan, Ono and Atha, NASA/JPL-Caltech, CC BY 4.0.
 
 The evaluation adopts the [SEAL](https://scale.com/blog/leaderboard) principle of specifying comparison conditions and [counterexample testing](https://deepmind.google/blog/identifying-and-eliminating-bugs-in-learned-predictive-models/). The result applies to the stated sample, masks and architectures. It establishes neither real-world driving performance nor superiority over other systems.
+
+### Recover from interrupted downloads
+
+In our signed-out replay the archive returned HTTP failures at batches 45, 61 and 63. Waiting and resuming from the last verified file recovered them. If transfers are unreliable, prepare the selected inputs first.
+
+```sh
+python3 -B prefetch.py rover-cache
+python3 -B reproduce.py trial rover-cache
+```
+
+The [optional helper](prefetch.py) adds waits of 90, 180 and 300 seconds if curl exhausts its own retries. It reads the existing batches and checks the full selected digest. It stops immediately on an integrity mismatch. Use a fresh cache if its contents are damaged. The full-resolution check fetches the original masks separately. If that download alone fails after training, use `python3 -B prefetch.py --native trial rover-cache` to verify the stored models and write trial/native-retry.json without refitting. The output path must be unused. To test the retry behavior locally run `python3 -B test_retry.py`.

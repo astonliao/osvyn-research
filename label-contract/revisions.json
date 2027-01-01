@@ -1,0 +1,12 @@
+{
+  "datasets/pcuenq/coco2017-instances": "0d2b1478a7c692d6227612841b28512da3def874",
+  "datasets/nyu-mll/glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "facebook/bart-large-mnli": "d7645e127eaf1aefc7862fd59a17a5aa8558b8ce",
+  "FacebookAI/roberta-large-mnli": "2a8f12d27941090092df78e4ba6f0928eb5eac98",
+  "distilbert/distilbert-base-uncased-finetuned-sst-2-english": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "textattack/bert-base-uncased-MRPC": "d421614df8fbeb22d6826a24d6397809fdc1e3ff",
+  "ultralytics/ultralytics": "38c8245141683d6725f8aea46110bbcf4d24bd3d",
+  "facebookresearch/detectron2": "8b61e102e7708427e039ecd9691bf159f4d34e5d",
+  "tensorflow/models": "2dd332f51fda25f291331af4dca125f5fb9674d6",
+  "pytorch/vision": "4174d08e42fb04453a373a1208bb086913347adf"
+}

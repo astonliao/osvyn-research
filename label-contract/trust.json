@@ -1,0 +1,30 @@
+{
+  "version": "1",
+  "task": "sentiment",
+  "concepts": {
+    "bad": [
+      "negative",
+      "adverse"
+    ],
+    "good": [
+      "positive"
+    ]
+  },
+  "nodes": {
+    "source": {
+      "0": "bad",
+      "1": "good"
+    },
+    "destination": {
+      "4": "good",
+      "5": "bad"
+    }
+  },
+  "routes": {
+    "transfer": [
+      "source",
+      "destination"
+    ]
+  },
+  "outputs": {}
+}

@@ -1,0 +1,323 @@
+{
+  "auc23": {
+    "action": "hold for publisher clarification",
+    "class_counts": {
+      "0": 5753,
+      "1": 941
+    },
+    "conflicts": 6694,
+    "description": {
+      "0": "Is a nodule",
+      "1": "Is not a nodule"
+    },
+    "description_positive": 5753,
+    "dictionary": {
+      "0": "Not a nodule",
+      "1": "Is a nodule"
+    },
+    "dictionary_positive": 941,
+    "identity": {
+      "all_fixed": false,
+      "exact": false,
+      "fixed": true,
+      "graph": false,
+      "normalized": false,
+      "numeric": true
+    },
+    "port": "lung-nodule-malignancy-risk",
+    "witnesses": [
+      [
+        "meaning",
+        "destination",
+        "0",
+        "present",
+        "absent"
+      ],
+      [
+        "meaning",
+        "destination",
+        "1",
+        "absent",
+        "present"
+      ],
+      [
+        "output",
+        "binary",
+        "destination",
+        "1"
+      ]
+    ]
+  },
+  "coco": {
+    "annotations": 36781,
+    "approved": {
+      "allow": {
+        "all_fixed": true,
+        "exact": true,
+        "fixed": true,
+        "graph": true,
+        "normalized": true,
+        "numeric": true
+      },
+      "impact": {
+        "correct": 36781,
+        "first": null,
+        "images_empty": 48,
+        "images_with_silent_error": 0,
+        "invalid": 0,
+        "paired_silent_rate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "valid_but_wrong": 0
+      }
+    },
+    "common_mode_allowed": {
+      "all_fixed": true,
+      "exact": true,
+      "fixed": true,
+      "graph": true,
+      "normalized": true,
+      "numeric": true
+    },
+    "faults": {
+      "dictionary": {
+        "all_fixed": false,
+        "exact": false,
+        "fixed": true,
+        "graph": false,
+        "normalized": false,
+        "numeric": true
+      },
+      "extra": {
+        "all_fixed": false,
+        "exact": true,
+        "fixed": true,
+        "graph": false,
+        "normalized": true,
+        "numeric": true
+      },
+      "second": {
+        "all_fixed": false,
+        "exact": true,
+        "fixed": true,
+        "graph": false,
+        "normalized": true,
+        "numeric": true
+      },
+      "swaps_allowed": {
+        "all_fixed": 0,
+        "exact": 0,
+        "fixed": 0,
+        "graph": 0,
+        "normalized": 0,
+        "numeric": 3160
+      },
+      "task": {
+        "all_fixed": false,
+        "exact": true,
+        "fixed": true,
+        "graph": false,
+        "normalized": true,
+        "numeric": true
+      }
+    },
+    "identity": {
+      "allow": {
+        "all_fixed": false,
+        "exact": false,
+        "fixed": false,
+        "graph": false,
+        "normalized": false,
+        "numeric": false
+      },
+      "impact": {
+        "correct": 0,
+        "first": [
+          "16",
+          "18",
+          "dog",
+          "16",
+          "bird"
+        ],
+        "images_empty": 48,
+        "images_with_silent_error": 4771,
+        "invalid": 13162,
+        "paired_silent_rate": [
+          0.6421521981457818,
+          0.6313984815086946,
+          0.6527253469487521
+        ],
+        "valid_but_wrong": 23619
+      }
+    },
+    "images": 5000,
+    "plus_one": {
+      "allow": {
+        "all_fixed": false,
+        "exact": false,
+        "fixed": false,
+        "graph": false,
+        "normalized": false,
+        "numeric": false
+      },
+      "impact": {
+        "correct": 15824,
+        "first": [
+          "16",
+          "18",
+          "dog",
+          "17",
+          "cat"
+        ],
+        "images_empty": 48,
+        "images_with_silent_error": 4105,
+        "invalid": 1768,
+        "paired_silent_rate": [
+          0.5217095783148908,
+          0.5084535191487063,
+          0.5357718909756964
+        ],
+        "valid_but_wrong": 19189
+      }
+    }
+  },
+  "gates": {
+    "accepts": true,
+    "counterexample": true,
+    "detects": true,
+    "holds": true,
+    "numeric_error": true
+  },
+  "holds": {
+    "all_fixed": 0,
+    "exact": 2,
+    "fixed": 0,
+    "graph": 0,
+    "normalized": 0,
+    "numeric": 0
+  },
+  "language": {
+    "FacebookAI/roberta-large-mnli": {
+      "action": "compare",
+      "aligned": {
+        "all_fixed": true,
+        "exact": false,
+        "fixed": true,
+        "graph": true,
+        "normalized": true,
+        "numeric": true
+      },
+      "changed": 2,
+      "dataset": {
+        "0": "entailment",
+        "1": "neutral",
+        "2": "contradiction"
+      },
+      "digest": "8257a87d5b4677a17c727ffcd4d1bbc9f0dd4b6ec4e0e2a5af30f94a5e253464",
+      "identity": {
+        "all_fixed": false,
+        "exact": false,
+        "fixed": false,
+        "graph": false,
+        "normalized": false,
+        "numeric": true
+      },
+      "map": {
+        "0": "2",
+        "1": "1",
+        "2": "0"
+      },
+      "model": {
+        "0": "CONTRADICTION",
+        "1": "NEUTRAL",
+        "2": "ENTAILMENT"
+      },
+      "task": "mnli"
+    },
+    "distilbert/distilbert-base-uncased-finetuned-sst-2-english": {
+      "action": "compare",
+      "aligned": {
+        "all_fixed": true,
+        "exact": false,
+        "fixed": true,
+        "graph": true,
+        "normalized": true,
+        "numeric": true
+      },
+      "changed": 0,
+      "dataset": {
+        "0": "negative",
+        "1": "positive"
+      },
+      "digest": "582122c8f414793d131e10022ce9ba04e3811a9da6389137ee2f18665b4f4d15",
+      "identity": {
+        "all_fixed": true,
+        "exact": false,
+        "fixed": true,
+        "graph": true,
+        "normalized": true,
+        "numeric": true
+      },
+      "map": {
+        "0": "0",
+        "1": "1"
+      },
+      "model": {
+        "0": "NEGATIVE",
+        "1": "POSITIVE"
+      },
+      "task": "sst2"
+    },
+    "facebook/bart-large-mnli": {
+      "action": "compare",
+      "aligned": {
+        "all_fixed": true,
+        "exact": true,
+        "fixed": true,
+        "graph": true,
+        "normalized": true,
+        "numeric": true
+      },
+      "changed": 2,
+      "dataset": {
+        "0": "entailment",
+        "1": "neutral",
+        "2": "contradiction"
+      },
+      "digest": "a0f9bcb245b680a96ccae0ad8d155f267ec3e3c971ef4a4937e52ea9ba368a86",
+      "identity": {
+        "all_fixed": false,
+        "exact": false,
+        "fixed": false,
+        "graph": false,
+        "normalized": false,
+        "numeric": true
+      },
+      "map": {
+        "0": "2",
+        "1": "1",
+        "2": "0"
+      },
+      "model": {
+        "0": "contradiction",
+        "1": "neutral",
+        "2": "entailment"
+      },
+      "task": "mnli"
+    },
+    "textattack/bert-base-uncased-MRPC": {
+      "action": "hold opaque",
+      "dataset": {
+        "0": "not_equivalent",
+        "1": "equivalent"
+      },
+      "digest": "5898841c59dce93a7f961a09657d232bd9b52c19941becbea631bee08250b43a",
+      "inverse_present": false,
+      "model": null,
+      "task": "mrpc"
+    }
+  },
+  "valid_transfers": 4
+}

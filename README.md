@@ -1,5 +1,13 @@
 # Osvyn Research
 
+## Would your importer turn dogs into cats?
+
+[Run the offline test](label-contract/) · [595 labeled records](label-contract/probe.json) · [Check the minimum](label-contract/proof.md)
+
+Adding one to each compact category number would silently give 19,189 of 36,781 COCO validation annotations a different valid meaning. We selected the **smallest set of whole images that covers all 80 classes twice**. It takes 40 images, compared with 45 and 48 for the greedy methods. The test uses only annotation IDs, image IDs and categories. Losing any one image still leaves an example of every fixed class substitution. The proof is independently checkable with Python. An error specific to one untested object can escape.
+
+We also found [conflicting class definitions](label-contract/README.md) between a public lung-nodule dataset description and its downloadable dictionary. Their readings differ for all 6,694 entries. We recommend holding that conversion pending clarification. The tool also checks explicit mappings across multiple routes. A complete set of separately reviewed tables tied it on the controlled errors.
+
 ## Does a good outline guarantee a good measurement?
 
 [Check the source files, reproduce two U-Nets or inspect what the review queue missed](retina-review/)

@@ -1,0 +1,26 @@
+{
+  "version": "1",
+  "nodes": {
+    "source": {
+      "task": "sentiment",
+      "labels": {
+        "0": "negative",
+        "1": "POSITIVE"
+      }
+    },
+    "destination": {
+      "task": "customer-retention",
+      "labels": {
+        "4": "positive",
+        "5": "adverse"
+      }
+    }
+  },
+  "routes": {
+    "transfer": {
+      "0": "5",
+      "1": "4"
+    }
+  },
+  "outputs": {}
+}

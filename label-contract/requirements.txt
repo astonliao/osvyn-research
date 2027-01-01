@@ -1,0 +1,2 @@
+# CPython 3.11.15 and command-line curl for public source downloads. No third-party packages.
+# Optional optimizer generation only, see proof.md.
